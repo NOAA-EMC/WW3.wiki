@@ -1,4 +1,4 @@
-Welcome to the WW3-Docs wiki!
+Welcome to the WAVEWATCH III&trade; Developer wiki!
 
 Here you will find information about development of the WAVEWATCH III&trade; modeling framework, including an overview, latest development news (or news in development), a quick-start guide, general rules of developer etiquette, and links to technical documents.
 
