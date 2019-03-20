@@ -1,2 +1,2 @@
-* [WAVEWATCH III &reg; v6.0.7 manual](files/manual.pdf) (Download Only)
-* [WAVEWATCH III &reg; v6.0.7 vDeveloper Guide](files/guide.pdf) (Download Only)
+* [WAVEWATCH III &reg; Manual v6.0.7](files/manual.pdf) (Download Only)
+* [WAVEWATCH III &reg; Developer Guide v6.0.7](files/guide.pdf) (Download Only)
