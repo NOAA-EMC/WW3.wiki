@@ -1,14 +1,18 @@
-## Quick Start
+## Quick Start for Developers
 
 There are three essential things you need to know to get started with WW3:
 * [[What is WW3|About WW3]].
 * [What is GitHub](https://guides.github.com/introduction/flow/).
 
-Given you know what WW3 and GitHub, this is a quick-start guide to cloning and building WW3.
+Given you know what WW3 and GitHub, this is a quick-start guide for developers to forking, cloning and building WW3.
 
 Note that the WW3 package has **two parts** that need to be combined if you want to run the regression tests: the GitHub repo itself and a binary data file bundle that needs to be obtained from our ftp site. To do that follow the steps below.
 
 ### Step 1 _Create a GitHub Account_ 
+* As a developer, you are required to use the GitHub workflow to make changes to the code,
+* You are also required to work from a `fork` of a trusted repository, rather than its `clone`,
+  - You can only create forks using the GitHub web interface,
+  - All subsequent development work is made off `feature` branches created from your WW3 fork.
 
 ### Step 2 _Fork the WW3 Repo_
 
