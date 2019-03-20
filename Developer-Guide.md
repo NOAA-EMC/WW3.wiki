@@ -73,7 +73,15 @@ Using `git push` to upstream repos will fail, and should not be attempted.
 
 ## 4. Creating a `feature` Branch for Development Work
 
-Adding new or modifying existing features of WW3 requires development work done in a `feature` branch. This involves the following development cycle:
+Adding new or modifying existing features of WW3 requires development work done in a `feature` branch. This involves the development cycle steps below.
+
+Before you get started, please note some rules of engagement here:
+* Send the repository managers an email indicating what you are planning to develop,
+* Create one `feature` branch for every single feature or bugfix you will be working on. Do not bundle all features in a single branch,
+  - This creates a situation where undeveloped features will get in the way of reintegrating mature work,
+  - Pull requests with more than one feature per branch will likely be returned.
+
+The development cycle steps:
 
 * Create and checkout a feature branch  
 `git checkout -b <branch name>`
