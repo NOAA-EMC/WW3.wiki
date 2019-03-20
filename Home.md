@@ -1,6 +1,8 @@
 Welcome to the WAVEWATCH III&reg; Developer wiki!
 
-Here you will find information about development of the WAVEWATCH III&reg; modeling framework, including an overview, latest development news (or news in development), a quick-start guide, general rules of developer etiquette, and links to technical documents.
+This page and most of this wiki is intended for code developers (eg, people who will actually change the code to add features or improve existing ones). If you are a user and would simply like to download our latest software version please visit our [[WAVEWATCH III&reg; User Guide]] page.
+
+This wiki provides information information for developers of the WAVEWATCH III&reg; modeling framework, including an overview of the package, latest development news (or news in development), a quick-start guide for developers, general rules of developer etiquette, and links to technical documents.
 
 WAVEWATCH III&reg; is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
 
