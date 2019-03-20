@@ -13,4 +13,6 @@ WAVEWATCH III&trade; is a community wave modeling framework that includes the la
 
 [[Previous Release Tags]]
 
+[[Trusted WW3 Repositories]]
+
 You may also refer to our [[FAQs page]].
