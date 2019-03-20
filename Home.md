@@ -11,8 +11,8 @@ WAVEWATCH III&reg; is a community wave modeling framework that includes the late
 
 [[Latest Public Release]]
 
-[[Previous Release Tags]]
+Previous Release Tags (Coming Soon)
 
-[[Trusted Institutional Forks of WW3 Repositories]]
+Trusted Institutional Forks of WW3 Repositories (Coming Soon)
 
 You may also refer to our [[FAQs page]].
