@@ -9,5 +9,6 @@ WAVEWATCH III&trade; is a community wave modeling framework that includes the la
 | [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | [[/images/tech_docs.png]] | [[/images/news_icon.jpeg]] |
 | The Community Wave Modeling Framework WAVEWATCH III&trade; | Guidelines for contributing development back to WW3 |  Brief steps to clone, build and run WW3 | References and technical documentation | Latest news about model development |
 
+[[Public Releases]]
 
 You may also refer to our [[FAQs page]].
