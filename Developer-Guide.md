@@ -24,7 +24,11 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 ## 1. Fork the WW3 GitHub Repo
 
 * Create and account on github.com,
-* On `github.com` navigate to `https://github.com/NOAA-EMC/WW3` or to one of the institutional repos `https://github.com/<Institutional>/WW3`,
+* On `github.com` choose one of the WW3 trusted repositories
+  - NOAA-EMC WW3 authoritative repo  
+  `https://github.com/NOAA-EMC/WW3`
+  - _Placeholder for Institutional repo_  
+  `https://github.com/<Institutional>/WW3`,
 * Locate and click  the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
 
 This creates a full copy of the WW3 repo under your user account.
