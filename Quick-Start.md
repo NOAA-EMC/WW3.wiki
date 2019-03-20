@@ -25,7 +25,7 @@ Note that the WW3 package has **two parts** that need to be combined if you want
 
 `sh model/bin/ww3_from_ftp.sh`
 
-### Step 3 _Set up your model environment_
+### Step 5 _Set up your model environment_
 `./model/bin/w3_setup model -c <comp> -s <switch>`
 
 ### Good Getting-Started Ideas 
