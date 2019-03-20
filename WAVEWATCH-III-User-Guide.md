@@ -7,6 +7,6 @@ As a user of the WAVEWATCH III&reg; community wave modeling framework, you will 
 | [[About WW3]] | [[ User Guide ]] |  [[User Quick Start]] | [[Manual]] |
 |:------------------:|:-----------------:|:----------------------:|:------------------:|
 | [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | [[/images/tech_docs.png]] |
-| The Community Wave Modeling Framework WAVEWATCH III&reg; | Guidelines for contributing development back to WW3 |  Brief steps to clone, build and run WW3 | References and technical documentation |
+| The Community Wave Modeling Framework WAVEWATCH III&reg; | Guidelines for WW3 Users |  Brief steps to clone, build and run WW3 | Download the WW3 Manual |
 
 [[Latest Public Release]]
