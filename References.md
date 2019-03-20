@@ -16,7 +16,7 @@ Abdolali, A., A.&nbsp;Roland, A.&nbsp;V. der Westhuysen, Z.&nbsp;Ma, and A.&nbsp
   wavewatch iii model over large scale resolved bathymetries, modeling of
   storm-induced hurricanes inundation through a comprehensive flexible coupling
   framework, 98th AMS Annual Meeting - American Meteorological
-  Society, aUSTIN, TX, USA.
+  Society, Austin, TX, USA.
 
 <br>
 </td></tr><tr><td width="20%" valign="top">
@@ -25,7 +25,7 @@ Abdolali, A., A.&nbsp;Roland, A.&nbsp;V. der Westhuysen, Z.&nbsp;Ma, and A.&nbsp
 Abdolali, A., A.&nbsp;Roland, A.&nbsp;V. der Westhuysen, A.&nbsp;Chawla, S.&nbsp;Moghimi, and
   S.&nbsp;Vinogradov (2019), On the comparison of implicit with explicit schemes in
   wave watch iii, 99th AMS Annual Meeting - American Meteorological
-  Society, pHOENIX, AZ, USA.
+  Society, Phoenix, AZ, USA.
 
 <br>
 </td></tr><tr><td width="20%" valign="top">
@@ -1780,7 +1780,7 @@ Sikiri'c, M.&nbsp;D., D.&nbsp;Ivankovi'c, A.&nbsp;Roland, S.&nbsp;Ivatek-Sahdan,
 Smith, J.&nbsp;M., T.&nbsp;Hesser, M.&nbsp;A. Bryant, A.&nbsp;Roland, A.&nbsp;Chawla, A.&nbsp;Abdolali,
   H.&nbsp;Alves, and A.&nbsp;V.&nbsp;D. Westhuysen (2018), Validation of unstructured
   wavewatch iii for nearshore waves, Proceeding of 36th International
-  Conference on Coastal Engineering (ICCE2018), ASCE, bALTIMORE, MD, USA.
+  Conference on Coastal Engineering (ICCE2018), ASCE, Baltimore, MD, USA.
 
 <br>
 </td></tr><tr><td width="20%" valign="top">
