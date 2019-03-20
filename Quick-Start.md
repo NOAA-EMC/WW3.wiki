@@ -8,11 +8,18 @@ Given you know what WW3 and GitHub, this is a quick-start guide to cloning and b
 
 Note that the WW3 package has **two parts** that need to be combined if you want to run the regression tests: the GitHub repo itself and a binary data file bundle that needs to be obtained from our ftp site. To do that follow the steps below.
 
-### Step 1 _Clone the WW3 Repo_
+### Step 1 _Create a GitHub Account_ 
 
-`git clone https://github.com/NCEP-EMC/WW3`
+### Step 2 _Fork the WW3 Repo_
 
-### Step 2 _Download and expand large/binary/netcdf files_
+* On `github.com` navigate to `https://github.com/NOAA-EMC/WW3` or to one of the institutional repos `https://github.com/<Institutional>/WW3`,
+* Locate and click  the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
+
+### Step 3 _Clone your fork to a local copy_
+
+`git clone https://github.com/<your username>/WW3`
+
+### Step 4 _Download and expand large/binary/netcdf files_
 
 `cd WW3`
 
