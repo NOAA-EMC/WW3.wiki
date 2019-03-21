@@ -111,7 +111,7 @@ The development cycle steps:
 * Push changes to your GitHub fork  
 `git push origin <branch name>`
 
-## 5. Reintegrate to Main Repo: Merge to `develop` and Open a Pull Request
+## 5. Reintegrate to Main Repo: Open a Pull Request
 
 Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main repo code managers. This should happen when you made changes in one of your `feature` branches that are mature and could become part of the WW3 package. When you get to that point, follow the guidelines [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):
 
