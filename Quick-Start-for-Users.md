@@ -1,5 +1,11 @@
 ## Quick Start for Users
 
+Users may access and install the WAVEWATCH III&reg; software package in two ways:
+* Clone the WW3 GitHub repo, or
+* Download the [tar bundle](Install tar file).
+
+## Installing from the GitHub clone
+
 Note that the WW3 package has **two parts** that need to be combined if you want to run the regression tests: the GitHub repo itself and a binary data file bundle that needs to be obtained from our ftp site. To do that follow the steps below.
 
 ### Step 1: _Clone the repo and checkout the Public Release_
