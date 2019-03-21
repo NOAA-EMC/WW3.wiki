@@ -24,6 +24,7 @@ Run the command without options to see usage.
 ### Step 4: _Compile the code_
 
 `cd model/bin`
+
 `./w3_automake`
 
 ## Frequently-Asked Questions
