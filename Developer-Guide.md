@@ -84,6 +84,10 @@ Before you get started, please note some rules of engagement here:
 
 The development cycle steps:
 
+* Make sure you are on the `develop` branch
+  `git branch`
+  - If not, set the current branch to `develop` 
+  `git checkout develop`
 * Create and checkout a feature branch  
 `git checkout -b <branch name>`
 * Make changes to the files,
