@@ -1,1 +1,1 @@
-This page is under construction.  For now, please see the [[Quick Start for Users]]. 
+Users guide information can currently be found in the [[Manual]] or on the [[Quick Start for Users]]. 
