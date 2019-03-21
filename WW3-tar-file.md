@@ -12,4 +12,4 @@ Run the install script:
 
 `./install_ww3_tar`
 
-A complete set of instructions on how to compile the code for applications from this point on is provided in Section 5 of the [manual](files/manual.pdf).
+A complete set of instructions on how to compile the code for applications from this point on is provided in Section 5 of the [manual](files/manual.pdf)(clicking link download the manual.pdf).
