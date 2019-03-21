@@ -105,8 +105,8 @@ The development cycle steps:
   `git status`
   - Add files indicated by `status`  
   `git add <some files>`
-  - Commit changes locally  
-  `git commit -m "Branch <branch name>: [description of changes and files affected]`
+  - Commit changes locally (use a commite message in the form "Branch <branchname>: [description of changes]" 
+  `git commit -m "Branch <branch name>: [description of changes and files affected]"`
 * Push changes to your GitHub fork  
 `git push origin <branch name>`
 
