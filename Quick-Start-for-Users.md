@@ -2,7 +2,7 @@
 
 Users may access and install the WAVEWATCH III&reg; software package in two ways:
 * Clone the WW3 GitHub repo, or
-* Download the [tar bundle](Install tar file).
+* Download the [[tar bundle|WW3 tar file]].
 
 ## Installing from the GitHub clone
 
