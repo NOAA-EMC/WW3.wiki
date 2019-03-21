@@ -88,8 +88,8 @@ The development cycle steps:
   `git branch`
   - If not, set the current branch to `develop` 
   `git checkout develop`
-* Create and checkout a feature branch  
-`git checkout -b <branch name>`
+* Create and checkout a feature branch from `develop`
+`git checkout -b <branch name> develop`
 * Make changes to the files,
   - Make sure to check out the [[Coding Best Practices]] for WW3 developer etiquette,
 * Test your changes using the `regtests`
@@ -110,7 +110,7 @@ The development cycle steps:
 * Push changes to your GitHub fork  
 `git push origin <branch name>`
 
-## 5. Reintegrate to Main Repo: Open a Pull Request
+## 5. Reintegrate to Main Repo: Merge to `develop` and Open a Pull Request
 
 Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main repo code managers. This should happen when you made changes in one of your `feature` branches that are mature and could become part of the WW3 package. When you get to that point, follow the guidelines [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):
 
