@@ -86,7 +86,7 @@ The development cycle steps:
 
 * Make sure you are on the `develop` branch
   `git branch`
-  - If not, set the current branch to `develop` 
+  - If not, set the current branch to `develop`  
   `git checkout develop`
 * Create and checkout a feature branch from `develop`
 `git checkout -b <branch name> develop`
