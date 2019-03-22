@@ -1,4 +1,4 @@
-Welcome to the WAVEWATCH III<sup>&reg;</sup>; Developer Portal!
+Welcome to the WAVEWATCH III<sup>&reg;</sup> Developer Portal!
 
 This page is intended for **code developers** (eg, people who will actually change the code to add features or improve existing ones). If you are a **user** and would simply like to download our latest software version please check out our [[WAVEWATCH III User Guide]].
 
