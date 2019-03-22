@@ -1,4 +1,4 @@
-Welcome to the WAVEWATCH III<sup>&reg;</sup>; User Guide!
+Welcome to the WAVEWATCH III<sup>&reg;</sup> User Guide!
 
 This page is intended for users, eg people who will be using WAVEWATCH III<sup>&reg;</sup>; for applications, but will not be making changes to the code. If you are a developer, please refer back to our [Development Portal](Home).
 
