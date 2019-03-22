@@ -1,15 +1,15 @@
-Welcome to the WAVEWATCH III&reg; Developer Portal!
+Welcome to the WAVEWATCH III<sup>&reg;</sup>; Developer Portal!
 
 This page is intended for **code developers** (eg, people who will actually change the code to add features or improve existing ones). If you are a **user** and would simply like to download our latest software version please check out our [[WAVEWATCH III User Guide]].
 
-This wiki provides information for developers of the WAVEWATCH III&reg; modeling framework, including an overview of the package, latest development news (or news in development), a quick-start guide for developers, general rules of developer etiquette, and links to technical documents.
+This wiki provides information for developers of the WAVEWATCH III<sup>&reg;</sup>; modeling framework, including an overview of the package, latest development news (or news in development), a quick-start guide for developers, general rules of developer etiquette, and links to technical documents.
 
-WAVEWATCH III&reg; is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
+WAVEWATCH III<sup>&reg;</sup>; is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
 
 | [[About WW3]] | [[ Developer Guide ]] |  [[Quick Start]] | [[Tech Docs]] | [[WW3 News]] |
 |:------------------:|:-----------------:|:----------------------:|:------------------:|:------------------:|
 | [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | [[/images/tech_docs.png]] | [[/images/news_icon.jpeg]] |
-| The Community Wave Modeling Framework WAVEWATCH III&reg; | Guidelines for contributing development back to WW3 |  Brief steps to clone, build and run WW3 | References and technical documentation | Latest news about model development |
+| The Community Wave Modeling Framework WAVEWATCH III<sup>&reg;</sup>; | Guidelines for contributing development back to WW3 |  Brief steps to clone, build and run WW3 | References and technical documentation | Latest news about model development |
 
 [Latest Public Release WAVEWATCH-III.v6.07](https://github.com/NOAA-EMC/WW3/releases/tag/6.07)
 
