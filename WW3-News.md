@@ -1,7 +1,7 @@
 ***
 # _**Watching Waves: Latest WW3 Code Development News**_
 
-**WAVEWATCH III<sup>&reg;</sup>; version (6.07)** is the new public version via **GitHub** based on the
+**WAVEWATCH III<sup>&reg;</sup> version (6.07)** is the new public version via **GitHub** based on the
 previous official model release (version 5.16). The following are new features
 added and code-structure modifications made in WAVEWATCH III 6.07 since
 the previous release.

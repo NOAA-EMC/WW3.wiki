@@ -1,6 +1,6 @@
 ## Quick Start for Users
 
-Users may access and install the WAVEWATCH III<sup>&reg;</sup>; software package in two ways:
+Users may access and install the WAVEWATCH III<sup>&reg;</sup> software package in two ways:
 * Clone the WW3 GitHub repo, or
 * Download the [[tar bundle|WW3 tar file]].
 
