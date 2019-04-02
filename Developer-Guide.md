@@ -88,7 +88,7 @@ The development cycle steps:
   `git branch`
   - If not, set the current branch to `develop`  
   `git checkout develop`
-* Create and checkout a feature branch from `develop`
+* Create and checkout a feature branch from `develop`  
 `git checkout -b <branch name> develop`
 * Make changes to the files,
   - Make sure to check out the [[Coding Best Practices]] for WW3 developer etiquette,
