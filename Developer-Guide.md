@@ -4,7 +4,7 @@ This guide will take you through the main steps and practical actions that shoul
 
 ## WW3 GitFlow Rationale
 
-At the root of the GitFlow model is the use of two reference branches, `master` and `develop`. The `master` branch is where stable developments that have been extensively tested are reintegrated, resulting in tags that reflect new releases or updates to an existing release. The `develop` branch is where all the development action is undertaken: it is the integration branch for development work done in `feature` branches. 
+At the root of the GitFlow model is the use of two reference branches, `master` and `develop`. The `master` branch is where stable developments that have been extensively tested are reintegrated, resulting in tags that reflect new releases or updates to an existing release. The `develop` branch is a faster moving branch for completed development: it is the integration branch for development work done in `feature` or `bug fix` branches. 
 
 WW3 will have one authoritative repository at NCEP with gold copies of the WW3 `master` and `develop` branches. These are managed by NCEP code managers and will be used to produce public releases, and as the central reference to all copies of the code used in development. Our GitFlow model will also have **institutional** repositories with synced copies of the NCEP `master` and `develop` branches.
 
