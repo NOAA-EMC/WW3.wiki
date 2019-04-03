@@ -39,6 +39,10 @@ You can now navigate to your GitHub dashboard and choose the newly-created fork.
 
 `git clone https://github.com/<username>/WW3.git` 
 
+If you are [GitHub help for using ssh](https://help.github.com/en/articles/connecting-to-github-with-ssh):
+
+`git clone ssh://git@github.com/<username>/WW3.git`
+
 ## 3. Add Remotes
 
 Remotes are GitHub repositories that are linked to your local copy. A first remote `origin` is automatically created when you clone a repo. In this case, that links your local copy to the fork you created in your GitHub account. You can keep your local copy synced with your fork and vice-versa by simply using commands such as `git pull` to sync the local copy with the fork, or `git push` the way around. We will also want to keep the local copy and your fork synced with changes made in the repository your forked from. 
