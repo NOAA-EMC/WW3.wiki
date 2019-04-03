@@ -12,6 +12,10 @@ Note that the WW3 package has **two parts** that need to be combined if you want
 
 `git clone -b 6.07 https://github.com/NOAA-EMC/WW3`
 
+If you are [GitHub help for using ssh](https://help.github.com/en/articles/connecting-to-github-with-ssh):
+
+`git clone -b 6.07 ssh://git@github.com/NOAA-EMC/WW3`
+
 `cd WW3`
 
 Note the "-b 6.07" checks out the public release v6.07. 
