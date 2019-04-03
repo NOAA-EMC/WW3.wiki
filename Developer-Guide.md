@@ -39,7 +39,7 @@ You can now navigate to your GitHub dashboard and choose the newly-created fork.
 
 `git clone https://github.com/<username>/WW3.git` 
 
-If you are [GitHub help for using ssh](https://help.github.com/en/articles/connecting-to-github-with-ssh):
+If you are [using ssh](https://help.github.com/en/articles/connecting-to-github-with-ssh):
 
 `git clone ssh://git@github.com/<username>/WW3.git`
 
