@@ -40,7 +40,7 @@ Note that the WW3 package has **two parts** that need to be combined if you want
   * See the "Overview" for instructions on how to sign up for the development group email list & info on the monthly development call (info on this sent through email list not through GitHub),
   * See the wiki tab for more in-depth information on any topic. Feel free to update/add to the wiki pages.  
   * We use the Roadmap to track upcoming versions,
-  * Use [Issues](https://github.com/ajhenrique/WW3/issues) to keep track of bugs and developments.
+  * Use [Issues](https://github.com/NOAA-EMC/WW3/issues) to keep track of bugs and developments.
 
 ## Frequently-Asked Questions
 
