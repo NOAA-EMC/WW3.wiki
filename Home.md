@@ -11,9 +11,10 @@ WAVEWATCH III<sup>&reg;</sup> is a community wave modeling framework that includ
 | [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | [[/images/tech_docs.png]] | [[/images/news_icon.jpeg]] |
 | The Community Wave Modeling Framework WAVEWATCH III<sup>&reg;</sup> | Guidelines for contributing development back to WW3 |  Brief steps to clone, build and run WW3 | References and technical documentation | Latest news about model development |
 
-[Latest Public Release](https://github.com/NOAA-EMC/WW3/releases/latest)
+[Latest Public Release v6.07.1 19 April 2019](https://github.com/NOAA-EMC/WW3/releases/latest)
 
-Previous Release Tags (Coming Soon)
+Previous Release Tags
+[v6.07](https://github.com/NOAA-EMC/WW3/releases/tag/6.07)
 
 Trusted Institutional Forks of WW3 Repositories (Coming Soon)
 
