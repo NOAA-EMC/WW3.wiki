@@ -10,15 +10,15 @@ Note that the WW3 package has **two parts** that need to be combined if you want
 
 ### Step 1: _Clone the repo and checkout the Public Release_
 
-`git clone -b 6.07 https://github.com/NOAA-EMC/WW3`
+`git clone -b 6.07.1 https://github.com/NOAA-EMC/WW3`
 
 If you are [using ssh](https://help.github.com/en/articles/connecting-to-github-with-ssh):
 
-`git clone -b 6.07 ssh://git@github.com/NOAA-EMC/WW3`
+`git clone -b 6.07.1 ssh://git@github.com/NOAA-EMC/WW3`
 
 `cd WW3`
 
-Note the "-b 6.07" checks out the public release v6.07. 
+Note the "-b 6.07.1" checks out the public release v6.07. 
 
 ### Step 2: _Download and expand large/binary/netcdf files_
 
