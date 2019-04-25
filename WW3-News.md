@@ -1,7 +1,8 @@
 ***
 # _**Watching Waves: Latest WW3 Code Development News**_
 
-## 25 April 2019 New versions of `master` and `develop` have been pushed to the NOAA-EMC repo this week, please update your forks accordingly!
+## 25 April 2019  
+## New versions of `master` and `develop` have been pushed to the NOAA-EMC repo this week, please update your forks accordingly!
 ### [WAVEWATCH-III.v6.07.1](https://github.com/NOAA-EMC/WW3/releases/tag/6.07.1) becomes the [latest release tag](https://github.com/NOAA-EMC/WW3/tree/6.07.1), and includes only hotfixes:
 * Bugfix in ww3_ounf.ftn: NBIPART check against NOSWLL. See #2.
 * Updating link files for grib compile, change to ww3_uprstr for clean compile with OMPH OMPG flags,
