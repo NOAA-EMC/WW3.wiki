@@ -1,4 +1,3 @@
-@ajhenrique
 ***
 # _**Watching Waves: Latest WW3 Code Development News**_
 
