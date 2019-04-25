@@ -10,7 +10,7 @@
 * DB1 depth-breaking_bugfix: added proper scaling coefficients for radian freq. [radHz]. See #7.
 ### The [develop branch](https://github.com/NOAA-EMC/WW3/tree/develop) was also updated with Hotfixes and opened development for WAVEWATCH III<sup>&reg;</sup> v7.
 
- 
+## 21 March 2019
 
 **WAVEWATCH III<sup>&reg;</sup> version (6.07)** is the new public version via **GitHub** based on the
 previous official model release (version 5.16). The following are new features
