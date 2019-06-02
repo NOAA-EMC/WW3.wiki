@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-This page is to collect frequently asked questions from WW3 users (hopefully with answers).  After compiling the list we can work on finding a public place to host this. 
+This page is a collection of frequently asked questions from WW3 users and developers.
 
 ## How to cite WAVEWATCH III
 
@@ -32,9 +32,11 @@ ww3_shel           0000000000404D69  Unknown               Unknown  Unknown
 </pre>
 _what do I do?_
 
+First, add traceback flags in the comp. (This will either be comp.<compiler> or in cmplr.env depending on which you are using).    Then you should get a line number of the program so that you can then traceback the error to. 
+
 ### Linking error when compiling (most likely this is more of a development group FAQ than users group): 
 
-Okay so here gx_outp was not compiling and giving the following error:  
+Here gx_outp was not compiling and giving the following error:  
 
 
 <pre>
@@ -86,6 +88,3 @@ So you need to add the variable flx into the make_makefile for the appropriate p
                  IO='w3iogrmd w3iopomd'
                 aux='constants w3servmd w3timemd w3arrymd w3dispmd w3gsrumd' ;;
 </pre>
-
-
-I will commit this, but this is how to fix this issue in the future.
