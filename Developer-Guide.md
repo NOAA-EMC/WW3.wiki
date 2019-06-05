@@ -288,7 +288,7 @@ The following steps should be taken s part of the matrix comprehensive regressio
 
 The regression test matrix usually needs 14 hrs on NCEP’s R&D computer with 24 cores. If there is wall time limit (i.e.), the matrix is resubmitted. The submit script automatically skips tests that have been completed, and resumes the rest. This can be done in several steps if needed.
 
-During runtime, a matrix log file is stored in _**matrix.out**_. This log file can be checked for compilation or other runtime errors by using a command such as “_**grep nri error matrix.out**_”. In case errors are found, which can be labeled “error”, “Error” and “ERROR” within _**matrix.out**_, the code manager/developer should debug the problem and repeat the process until a successful outcome is achieved.
+During runtime, a matrix log file is stored in a file determined by the wrapper script (default: _**matrix.out**_). This log file can be checked for compilation or other runtime errors by using a command such as “_**grep nri error matrix.out**_”. In case errors are found, which can be labeled “error”, “Error” and “ERROR” within _**matrix.out**_, the code manager/developer should debug the problem and repeat the process until a successful outcome is achieved.
 
 After a successful matrix run, regression test outputs for the new feature/bugfix branch should be compared with the develop branch matrix outputs. The following steps are available:
 
