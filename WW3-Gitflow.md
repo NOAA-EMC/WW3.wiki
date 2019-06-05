@@ -24,7 +24,7 @@ This is not a new idea, we have followed some of them and many code development 
 
 Figure 1: A Git Flow branching Strategy taken from Vincent Driessen’s blog
 
-### So how does it work ? 
+### So how does it work? 
 
 In Figure 1 we started from a release version 0.1 in the master, from which a develop branch was created. You can alternatively start from a develop branch and then create a master at the end of the development process. Either way is fine as long as there is a starting point. 
 
@@ -52,7 +52,7 @@ With that in mind the following naming convention is proposed:
 * **RB[name]** for release branches,
 * **HF[name]** for hotfix branches.
 
-### Sounds like too much work, is all this really necessary ?
+### Sounds like too much work, is all this really necessary?
 
 Past experience in working with different repositories has shown that while in spirit many repositories follow this process, some are more disciplined than others. And even in those cases where repositories are disciplined, with time, indiscipline sinks in. This is understandable as there are multiple constraints and deadlines that are enforced upon scientists. 
 
