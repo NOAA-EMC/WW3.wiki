@@ -154,3 +154,145 @@ Depending on if the code managers accept your new features/changes, you may eith
 
 
 Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any questions or suggestions that may improve our collaboration.
+
+## 7. Regression Testing in WAVEWATCH III
+A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new master or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below).
+
+The following regression tests are available under retests directory:
+
+ww3_tp1.1 1D propagation around the world along the equator (no land).
+ 
+ww3_tp1.2 1D propagation, along meridian (no land). 
+
+ww3_tp1.3 1D propagation, shoaling test. 
+
+ww3_tp1.4 1D propagation, spectral refraction (x).
+ 
+ww3_tp1.5 1D propagation, spectral refraction (y).
+ 
+ww3_tp1.6 1D propagation, wave blocking by current.
+ 
+ww3_tp1.7 1D propagation, IG wave generation. 
+
+ww3_tp1.8 1D propagation, wave breaking on a beach.
+ 
+ww3_tp1.9 1D propagation, Beji and Battjes (1993) barred flume case. 
+
+ww3_tp2.1 2D propagation under angle with grid. 
+
+ww3_tp2.2 2D propagation over half the globe without land (with directional spread). 
+
+ww3_tp2.3 2D propagation, GSE test. 
+
+ww3_tp2.4 2D propagation, East Pacific curvilinear grid test. 
+
+ww3_tp2.5 2D propagation, Arctic Grid, curvilinear grid test.
+ 
+ww3_tp2.6 2D propagation, Limon Harbor unstructured grid test. 
+
+ww3_tp2.7 Reflection on a 2D unstructured grid.
+
+ww3_tp2.8 Tidal constituents on a 2D regular grid. 
+
+ww3_tp2.9 Tests for obstruction grids. 
+
+ww3_tp2.10 Tests for SMC grid. 
+
+ww3_tp2.11 Tests for rotated grid. 
+
+ww3_tp2.12 Test for system tracking. 
+
+ww3_tp2.13 Test for propagation under angle with grid (tripole) 
+
+ww3_tp2.14 Test for toy-model using OASIS coupler. 
+
+ww3_tp2.15 Test for space-time extremes parameters. 
+
+ww3_tp2.16 Test for two-dimensional SMC propagation with Arctic pole handling 
+
+ww3_tp2.17 Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes 
+
+ww3_ts1 Source term test, time limited growth. 
+
+ww3_ts2 Source term test, fetch limited growth. 
+
+ww3_ts3 Source term test, hurricane with single moving grid. 
+
+ww3_ts4 Source term test, unresolved obstacles. 
+
+ww3_tic1.1 Wave-ice interaction, 1D test of S_{ice}. 
+
+ww3_tic1.2 Wave-ice interaction, 1D test of “shoaling” effect. 
+
+ww3_tic1.3 Wave-ice interaction, 1D test of refraction effect. 
+
+ww3_tic1.4 Wave-ice interaction, 1D test with ice floes and ice thickness. 
+
+ww3_tic2.1 Wave-ice interaction, 2D test of S_ice. 
+
+ww3_tic2.2 Wave-ice interaction, 2D test with non-uniform ice. 
+
+ww3_tic2.3 Wave-ice interaction, 2D test with uniform ice with increasing thickness. 
+
+ww3_tbt1.1 Wave-mud interaction, 1D test of S_mud. 
+
+ww3_tbt2.1 Wave-mud interaction, 2D test of S_mud. 
+
+ww3_tpt1.1 Tests for alternative spectral partitioning methods. 
+
+ww3_ta1 ww3_uprstrt, update the restart file of homogeneous conditions (1 point model) 
+
+mww3_test 01 Test for expanded grid mask with wetting and drying, etc. 
+
+mww3_test 02 Two-way nesting test with single inner grid. 
+
+mww3_test 03 Overlapping grids and two-way nesting tests (6-grid version with beach in high-resolution grids.) 
+
+mww3_test 04 Current or sea-mount test for two-way nesting with stationary swell conditions. 
+
+mww3_test 05 Three nested hurricane grids with moving grids test. 
+
+mww3_test 06 Tests for irregular grid(s) w/ ww3_multi. 
+
+mww3_test 07 Tests for unstructured grid(s) w/ ww3_multi. 
+
+mww3_test 08 Tests with wind and ice input. 
+
+
+The above tests are contained in directories with the indicated tags. A description of each test is summarized in the info _**info**_ file and required materials are in the _**input**_ directory. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
+
+_**./model/bin/ww3_from_ftp.sh**_
+
+Regression tests are run using the _**run_test**_ script in the _**regtests/bin**_ directory. How to run this script, including options, is shown by running _**run_test -h**_.
+
+The Matrix: Comprehensive Regression Testing
+
+A matrix of regression tests can be prepared in order to run a full suit of regression tests with different compiler options and HPC environment. This framework provides a way to run a larger set of regression tests, using a wider range of configurations. The practice is encouraged to ensure that changes made to the code will not affect configurations used in more common applications.
+
+The list of required test can be modified in _**regtests/bin/matrix.base**_. Up to this point, there are two matrix_\<machine\> (_**matrix_zeus_HLT**_ and _**matrix_datarmor**_) in _**regtests/bin/**_ to generate a matrix for the selected tests, defined in matrix.base. So far, these scripts are compatible with supercomputers used at NCEP and Ifremer/Datamor. Trusted institutions are being encouraged to create their own versions of the matrix, which we will add to the bin directory for future. The matrix_* scripts generate a batch-queue-ready script with the required modules for compilers, corresponding NetCDF and MPI libraries, and paths to METIS/PARMETIS/NC4, as well as the number of required cores used to execute the tests. 
+
+As part of the development framework in WAVEWATCH III, prior to reintegrating feature/bugfix branches to the master or develop branches via a pull request, code managers at trusted institutions should check proposed code changes, comparing a matrix run made with the new branch with the stable develop branch, to ensure reproducibility of results and compilation. A set of scripts is available to assist in this process.
+
+The following steps should be taken s part of the matrix comprehensive regression testing procedure:
+
+1. Clone the branch in _**<Home>**_  (i.e. bf_branch or develop).
+2. Make sure that the Develop/Master is merged into it to ensure the latest updates are reflected. 
+3. Download the large binary files from ftp site by executing _**./model/bin/ww3_from_ftp.sh**_
+4. load required modules, required for _**w3_setup**_ (i.e. compiler, MPI and NetCDF)
+5. set path to _**model/bin**_ and _**model/exe**_ directories. 
+6. execute _**w3_setup \<Home\>/model**_ to set the WW3 environment variables. 
+7. Edit the matrix_\<machine\> to select the test list, required modules, set path and compiler option. 
+8. generate matrix by executing matrix_\<machine\>.
+9. Submit the _**matrix**_. 
+
+
+The regression test matrix usually needs 14 hrs on NCEP’s R&D computer with 24 cores. If there is wall time limit (i.e.), the matrix is resubmitted. The submit script automatically skips tests that have been completed, and resumes the rest. This can be done in several steps if needed.
+
+During runtime, a matrix log file is stored in _**matrix.out**_. This log file can be checked for compilation or other runtime errors by using a command such as “_**grep nri error matrix.out**_”. In case errors are found, which can be labeled “error”, “Error” and “ERROR” within _**matrix.out**_, the code manager/developer should debug the problem and repeat the process until a successful outcome is achieved.
+
+After a successful matrix run, regression test outputs for the new feature/bugfix branch should be compared with the develop branch matrix outputs. The following steps are available:
+
+1. edit the path to the Develop regression test in _**./bin/matrix.comp**_
+2. execute _**./bin/matrix.comp all**_, which compares all the regression tests and generates summary and full comparison.
+
+If the differences are justified as a consequence of the new developments/changes in the feature branch, the code is ready for a pull request to the NOAA-EMC repo, or if from the latter, for a new release tag. If differences are unexpected, the proposed changes should be debugged until a successful outcome is attained.
