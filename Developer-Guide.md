@@ -4,11 +4,11 @@ This guide will take you through the main steps and practical actions that shoul
 
 ## WW3 GitFlow Rationale
 
-At the root of the GitFlow model is the use of two reference branches, `master` and `develop`. The `master` branch is where stable developments that have been extensively tested are reintegrated, resulting in tags that reflect new releases or updates to an existing release. The `develop` branch is a faster moving branch for completed development: it is the integration branch for development work done in `feature` or `bug fix` branches. 
+GitFlow is a branching style where there are two main branches, `master` and `develop`.  The `master` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bug fix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
 
-WW3 will have one authoritative repository at NCEP with gold copies of the WW3 `master` and `develop` branches. These are managed by NCEP code managers and will be used to produce public releases, and as the central reference to all copies of the code used in development. Our GitFlow model will also have **institutional** repositories with synced copies of the NCEP `master` and `develop` branches.
+WW3 has one authoritative repository (NOAA-EMC: https://github.com/NOAA-EMC/WW3). This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the the code. In addition to the authoritative repository, there will be trusted **institutional** forks.  Updates to the `master` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
 
-Developers will `fork` either the NCEP authoritative repo or one of the institutional GitHub repos using their own GitHub accounts. Development work will be made by each developer in their fork, by creating one or more branches from their fork's `develop` branch, reflecting features to be added to the code (thus `feature` branches). Once a `feature` branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a `pull` request to the code manager of the `origin` of their `fork` and that starts the process of merging back new feature into the authoritative repo.
+To contribute to WW3, developers will fork the authoritative repo or one of the institutional GitHub repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a  feature or bug fix branch created from the develop branch.  Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative or institutional forks to start the process of reintegration.   
 
 ## Development Workflow
 
@@ -77,41 +77,34 @@ Using `git push` to upstream repos will fail, and should not be attempted.
 
 ## 4. Creating a `feature` Branch for Development Work
 
-Adding new or modifying existing features of WW3 requires development work done in a `feature` branch. This involves the development cycle steps below.
+Adding new or modifying existing features of WW3 should be done in a `feature` branch. This involves the development cycle steps below.
 
 Before you get started, please note some rules of engagement here:
 * Send the managers of the repo you forked from an email indicating what you are planning to develop,
   - NCEP WW3 Repo [code manager email](mailto:NCEP.List.WAVEWATCH@noaa.gov),
-* Create one `feature` branch for every single feature or bugfix you will be working on. Do not bundle all features in a single branch,
+* Create one `feature` branch for every single feature or single bugfix you will be working on. Do not bundle all features or bugfixes in a single branch,
   - This creates a situation where undeveloped features will get in the way of reintegrating mature work,
-  - Pull requests with more than one feature per branch will likely be returned.
+  - Pull requests with more than one feature per branch will be returned.
 
 The development cycle steps:
 
-* Make sure you are on the `develop` branch
-  `git branch`
-  - If not, set the current branch to `develop`  
-  `git checkout develop`
-* Create and checkout a feature branch from `develop`  
-`git checkout -b <branch name> develop`
+* Create a checkout a feature branch from the `develop` branch
+`git checkout -b feature/<branch name> develop`
 * Make changes to the files,
   - Make sure to check out the [[Coding Best Practices]] for WW3 developer etiquette,
 * Test your changes using the `regtests`
   - To ensure regression tests work, you need to download large files that are not part of the WW3 GitHub repo,
-  - In you local copy, follow these steps:  
-  `cd WW3`  
+  - In you local copy from the top level directory, run the script:  
   `sh model/bin/ww3_from_ftp.sh`
   - Make note of the added files and ensure they are remain untracked (eg, do not use `git add` for these files),
-  - Set up your model environment  
-  `./model/bin/w3_setup model -c <comp> -s <switch>`
 * Frequently commit your changes to the branch.
   - Check changes made  
   `git status`
   - Add files indicated by `status`  
   `git add <some files>`
   - Commit changes locally,
-    - Use a commit message in the form "Branch `branchname`>: [description of changes]":  
-    `git commit -m "Branch <branch name>: [description of changes and files affected]"`
+    - Use a commit message in the form "`branchname`>: [description of changes]":  
+    `git commit -m "<branch name>: [description of changes and files affected]"`
 * Push changes to your GitHub fork  
 `git push origin <branch name>`
 
@@ -136,7 +129,7 @@ For more information about draft pull requests, see [About pull requests](https:
 
 ## 6. Clean up after your pull request is merged.
 
-Depending on if the code managers accept your new features/changes, you may either restart the development cycle, or have completed your work on that feature. If the work is complete, then its time to **clean up**!
+Depending on if the code managers accept your new features/changes, you may either restart the development cycle, or have completed your work on that feature. If the work is complete and your changes are reintegrated, then its time to **clean up**!
 
 1. Update your local clone from the upstream `develop` branch (see [Sync with upstream remote](#sync-with-the-main-repo)). 
 
