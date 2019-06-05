@@ -11,7 +11,7 @@ WW3 has one authoritative repository part of the NOAA-EMC organization. This rep
 * Authoritative repo: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
   + Code Managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
 * Trusted institutional repositories
-  + [Ifremer (UMR-Lops)](https://github.com/umr-lops/WW3)
+  + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
   + [ERDC/USACE](https://github.com/erdc/WW3)
     - Code Manager: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
