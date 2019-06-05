@@ -6,9 +6,25 @@ This guide will take you through the main steps and practical actions that shoul
 
 GitFlow is a branching style where there are two main branches, `master` and `develop`.  The `master` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bug fix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
 
-WW3 has one authoritative repository (NOAA-EMC: https://github.com/NOAA-EMC/WW3). This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the the code. In addition to the authoritative repository, there will be trusted **institutional** forks.  Updates to the `master` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
+WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted repos. 
 
-To contribute to WW3, developers will fork the authoritative repo or one of the institutional GitHub repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a  feature or bug fix branch created from the develop branch.  Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative or institutional forks to start the process of reintegration.   
+* Authoritative repo: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
+  + Code Managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
+* Trusted repos
+  + [Ifremer](https://github.com/umr-lops/WW3)
+    - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
+  + [ERDC/USACE](https://github.com/erdc/WW3)
+    - Code Manager: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
+  + [UK MetOffice](https://github.com/ukmo-waves/WW3)
+    - Code Manager: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)
+
+All development will be made by forks out of one of these trusted repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
+
+Updates to the `master` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
+
+To contribute to WW3, developers will fork the authoritative repo or one of the institutional GitHub repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate with the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
+
+Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative or institutional forks to start the process of reintegration.   
 
 ## Development Workflow
 
@@ -18,18 +34,20 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 2. Clone the forked repository to your local system.
 3. Add a Git remote for the original repository.
 4. Create a feature branch, make changes, commit and push changes to your GitHub fork.
-5. Open a pull request from the new branch to the original repo.
-6. Clean up after your pull request is merged.
+5. Communicate with the repository code manager to indicate what is being developed.
+6. Open a pull request from the new branch to the original repo.
+7. Clean up after your pull request is merged.
 
 ## 1. Fork the WW3 GitHub Repo
 
 * Create and account on github.com,
 * On `github.com` choose one of the WW3 trusted repositories
-  - NOAA-EMC WW3 authoritative repo  
-  `https://github.com/NOAA-EMC/WW3`
-  - _Placeholder for Institutional repo_  
-  `https://github.com/<Institutional>/WW3`,
-* Locate and click  the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
+  + Authoritative repo: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
+  + Trusted repos:
+    - [Ifremer](https://github.com/umr-lops/WW3)
+    - [ERDC/USACE](https://github.com/erdc/WW3)
+    - [UK MetOffice](https://github.com/ukmo-waves/WW3)
+* Locate and click the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
 
 This creates a full copy of the WW3 repo under your user account.
 
@@ -81,7 +99,11 @@ Adding new or modifying existing features of WW3 should be done in a `feature` b
 
 Before you get started, please note some rules of engagement here:
 * Send the managers of the repo you forked from an email indicating what you are planning to develop,
-  - NCEP WW3 Repo [code manager email](mailto:NCEP.List.WAVEWATCH@noaa.gov),
+  + Auth repo code managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
+  + Trusted repos code managers:
+    - Ifremer: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
+    - ERDC/USACE: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
+    - UK MetOffice: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)  
 * Create one `feature` branch for every single feature or single bugfix you will be working on. Do not bundle all features or bugfixes in a single branch,
   - This creates a situation where undeveloped features will get in the way of reintegrating mature work,
   - Pull requests with more than one feature per branch will be returned.
@@ -144,7 +166,6 @@ Depending on if the code managers accept your new features/changes, you may eith
 4. Push the deletion of the feature branch to your GitHub repo,
 
 `git push --delete origin <branch name>`
-
 
 Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any questions or suggestions that may improve our collaboration.
 
