@@ -6,11 +6,11 @@ This guide will take you through the main steps and practical actions that shoul
 
 GitFlow is a branching style where there are two main branches, `master` and `develop`.  The `master` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bug fix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
 
-WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted repos. 
+WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted institutional repos. 
 
-* Authoritative repo: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
+* Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
   + Code Managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
-* Trusted institutional repositories
+* Trusted institutional repositories:
   + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
   + [ERDC/USACE](https://github.com/erdc/WW3)
@@ -18,11 +18,11 @@ WW3 has one authoritative repository part of the NOAA-EMC organization. This rep
   + [UK MetOffice](https://github.com/ukmo-waves/WW3)
     - Code Manager: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)
 
-All development will be made by forks out of one of these trusted repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
+All development will be made by forks out of one of these trusted institutional repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
 
 Updates to the `master` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
 
-To contribute to WW3, developers will fork the authoritative repo or one of the institutional GitHub repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate with the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
+To contribute to WW3, developers will fork the authoritative repo or one of the trusted institutional repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate with the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
 
 Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative or institutional forks to start the process of reintegration.   
 
@@ -34,7 +34,7 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 2. Clone the forked repository to your local system.
 3. Add a Git remote for the original repository.
 4. Create a feature branch, make changes, commit and push changes to your GitHub fork.
-5. Communicate with the repository code manager to indicate what is being developed.
+5. Communicate with the source repository code manager to indicate what is being developed.
 6. Open a pull request from the new branch to the original repo.
 7. Clean up after your pull request is merged.
 
@@ -42,7 +42,7 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 
 * Create and account on github.com,
 * On `github.com` choose one of the WW3 trusted repositories
-  + Authoritative repo: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
+  + Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
   + Trusted institutional repositories:
     - [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - [ERDC/USACE](https://github.com/erdc/WW3)
@@ -99,8 +99,8 @@ Adding new or modifying existing features of WW3 should be done in a `feature` b
 
 Before you get started, please note some rules of engagement here:
 * Send the managers of the repo you forked from an email indicating what you are planning to develop,
-  + Auth repo code managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
-  + Trusted repos code managers:
+  + Authoritative repository code managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
+  + Trusted institutional repository code managers:
     - Ifremer: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
     - ERDC/USACE: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
     - UK MetOffice: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)  
@@ -116,9 +116,9 @@ The development cycle steps:
   - Make sure to check out the [[Coding Best Practices]] for WW3 developer etiquette,
 * Test your changes using the `regtests`
   - To ensure regression tests work, you need to download large files that are not part of the WW3 GitHub repo,
-  - In you local copy from the top level directory, run the script:  
+  - In your local copy from the top level directory, run the script:  
   `sh model/bin/ww3_from_ftp.sh`
-  - Make note of the added files and ensure they are remain untracked (eg, do not use `git add` for these files),
+  - Make note of the added files and ensure they remain untracked (eg, do not use `git add` for these files),
 * Frequently commit your changes to the branch.
   - Check changes made  
   `git status`
@@ -174,103 +174,57 @@ A series of regression tests are prepared to check the WW3 with different option
 
 The following regression tests are available under retests directory:
 
-ww3_tp1.1 1D propagation around the world along the equator (no land).
- 
-ww3_tp1.2 1D propagation, along meridian (no land). 
-
-ww3_tp1.3 1D propagation, shoaling test. 
-
-ww3_tp1.4 1D propagation, spectral refraction (x).
- 
-ww3_tp1.5 1D propagation, spectral refraction (y).
- 
-ww3_tp1.6 1D propagation, wave blocking by current.
- 
-ww3_tp1.7 1D propagation, IG wave generation. 
-
-ww3_tp1.8 1D propagation, wave breaking on a beach.
- 
-ww3_tp1.9 1D propagation, Beji and Battjes (1993) barred flume case. 
-
-ww3_tp2.1 2D propagation under angle with grid. 
-
-ww3_tp2.2 2D propagation over half the globe without land (with directional spread). 
-
-ww3_tp2.3 2D propagation, GSE test. 
-
-ww3_tp2.4 2D propagation, East Pacific curvilinear grid test. 
-
-ww3_tp2.5 2D propagation, Arctic Grid, curvilinear grid test.
- 
-ww3_tp2.6 2D propagation, Limon Harbor unstructured grid test. 
-
-ww3_tp2.7 Reflection on a 2D unstructured grid.
-
-ww3_tp2.8 Tidal constituents on a 2D regular grid. 
-
-ww3_tp2.9 Tests for obstruction grids. 
-
-ww3_tp2.10 Tests for SMC grid. 
-
-ww3_tp2.11 Tests for rotated grid. 
-
-ww3_tp2.12 Test for system tracking. 
-
-ww3_tp2.13 Test for propagation under angle with grid (tripole) 
-
-ww3_tp2.14 Test for toy-model using OASIS coupler. 
-
-ww3_tp2.15 Test for space-time extremes parameters. 
-
-ww3_tp2.16 Test for two-dimensional SMC propagation with Arctic pole handling 
-
-ww3_tp2.17 Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes 
-
-ww3_ts1 Source term test, time limited growth. 
-
-ww3_ts2 Source term test, fetch limited growth. 
-
-ww3_ts3 Source term test, hurricane with single moving grid. 
-
-ww3_ts4 Source term test, unresolved obstacles. 
-
-ww3_tic1.1 Wave-ice interaction, 1D test of S_{ice}. 
-
-ww3_tic1.2 Wave-ice interaction, 1D test of “shoaling” effect. 
-
-ww3_tic1.3 Wave-ice interaction, 1D test of refraction effect. 
-
-ww3_tic1.4 Wave-ice interaction, 1D test with ice floes and ice thickness. 
-
-ww3_tic2.1 Wave-ice interaction, 2D test of S_ice. 
-
-ww3_tic2.2 Wave-ice interaction, 2D test with non-uniform ice. 
-
-ww3_tic2.3 Wave-ice interaction, 2D test with uniform ice with increasing thickness. 
-
-ww3_tbt1.1 Wave-mud interaction, 1D test of S_mud. 
-
-ww3_tbt2.1 Wave-mud interaction, 2D test of S_mud. 
-
-ww3_tpt1.1 Tests for alternative spectral partitioning methods. 
-
-ww3_ta1 ww3_uprstrt, update the restart file of homogeneous conditions (1 point model) 
-
-mww3_test 01 Test for expanded grid mask with wetting and drying, etc. 
-
-mww3_test 02 Two-way nesting test with single inner grid. 
-
-mww3_test 03 Overlapping grids and two-way nesting tests (6-grid version with beach in high-resolution grids.) 
-
-mww3_test 04 Current or sea-mount test for two-way nesting with stationary swell conditions. 
-
-mww3_test 05 Three nested hurricane grids with moving grids test. 
-
-mww3_test 06 Tests for irregular grid(s) w/ ww3_multi. 
-
-mww3_test 07 Tests for unstructured grid(s) w/ ww3_multi. 
-
-mww3_test 08 Tests with wind and ice input. 
+| Test Label | Description |
+| :------------- | :---------------------------------------------------------- |
+| ww3_tp1.1 1D | propagation around the world along the equator (no land). |
+| ww3_tp1.2 1D | propagation, along meridian (no land). |
+| ww3_tp1.3 1D | propagation, shoaling test. |
+| ww3_tp1.4 1D | propagation, spectral refraction (x). |
+| ww3_tp1.5 1D | propagation, spectral refraction (y). |
+| ww3_tp1.6 1D | propagation, wave blocking by current. |
+| ww3_tp1.7 1D | propagation, IG wave generation. |
+| ww3_tp1.8 1D | propagation, wave breaking on a beach. |
+| ww3_tp1.9 1D | propagation, Beji and Battjes (1993) barred flume case. |
+| ww3_tp2.1 2D | propagation under angle with grid. |
+| ww3_tp2.2 2D | propagation over half the globe without land (with directional spread). |
+| ww3_tp2.3 2D | propagation, GSE test. |
+| ww3_tp2.4 2D | propagation, East Pacific curvilinear grid test. |
+| ww3_tp2.5 2D | propagation, Arctic Grid, curvilinear grid test. |
+| ww3_tp2.6 2D | propagation, Limon Harbor unstructured grid test. |
+| ww3_tp2.7 | Reflection on a 2D unstructured grid. |
+| ww3_tp2.8 | Tidal constituents on a 2D regular grid. |
+| ww3_tp2.9 | Tests for obstruction grids. |
+| ww3_tp2.10 | Tests for SMC grid. |
+| ww3_tp2.11 | Tests for rotated grid. |
+| ww3_tp2.12 | Test for system tracking. |
+| ww3_tp2.13 | Test for propagation under angle with grid (tripole) |
+| ww3_tp2.14 | Test for toy-model using OASIS coupler. |
+| ww3_tp2.15 | Test for space-time extremes parameters. |
+| ww3_tp2.16 | Test for two-dimensional SMC propagation with Arctic pole handling |
+| ww3_tp2.17 | Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes |
+| ww3_ts1 | Source term test, time limited growth. |
+| ww3_ts2 | Source term test, fetch limited growth. |
+| ww3_ts3 | Source term test, hurricane with single moving grid. |
+| ww3_ts4 | Source term test, unresolved obstacles. |
+| ww3_tic1.1 | Wave-ice interaction, 1D test of S_{ice}. |
+| ww3_tic1.2 | Wave-ice interaction, 1D test of “shoaling” effect. |
+| ww3_tic1.3 | Wave-ice interaction, 1D test of refraction effect. |
+| ww3_tic1.4 | Wave-ice interaction, 1D test with ice floes and ice thickness. |
+| ww3_tic2.1 | Wave-ice interaction, 2D test of S_ice. |
+| ww3_tic2.2 | Wave-ice interaction, 2D test with non-uniform ice. |
+| ww3_tic2.3 | Wave-ice interaction, 2D test with uniform ice with increasing thickness. |
+| ww3_tbt1.1 | Wave-mud interaction, 1D test of S_mud. |
+| ww3_tbt2.1 | Wave-mud interaction, 2D test of S_mud. |
+| ww3_tpt1.1 | Tests for alternative spectral partitioning methods. |
+| ww3_ta1 | ww3_uprstrt, update the restart file of homogeneous conditions (1 point model) |
+| mww3_test 01 | Test for expanded grid mask with wetting and drying, etc. |
+| mww3_test 02 | Two-way nesting test with single inner grid. |
+| mww3_test 03 | Overlapping grids and two-way nesting tests (6-grid version with beach in high-resolution ||grids.) |
+| mww3_test 04 | Current or sea-mount test for two-way nesting with stationary swell conditions. |
+| mww3_test 05 | Three nested hurricane grids with moving grids test. |
+| mww3_test 06 | Tests for irregular grid(s) w/ ww3_multi. |
+| mww3_test 07 | Tests for unstructured grid(s) w/ ww3_multi. |
+| mww3_test 08 | Tests with wind and ice input. |
 
 
 The above tests are contained in directories with the indicated tags. A description of each test is summarized in the info _**info**_ file and required materials are in the _**input**_ directory. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
