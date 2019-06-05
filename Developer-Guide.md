@@ -6,11 +6,11 @@ This guide will take you through the main steps and practical actions that shoul
 
 GitFlow is a branching style where there are two main branches, `master` and `develop`.  The `master` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bug fix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
 
-WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted repos. 
+WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted repos. 
 
 * Authoritative repo: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
   + Code Managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
-* Trusted repos
+* Trusted institutional repositories
   + [Ifremer](https://github.com/umr-lops/WW3)
     - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
   + [ERDC/USACE](https://github.com/erdc/WW3)
