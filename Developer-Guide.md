@@ -88,8 +88,8 @@ Before you get started, please note some rules of engagement here:
 
 The development cycle steps:
 
-* Create a checkout a feature branch from the `develop` branch
-`git checkout -b feature/<branch name> develop`
+* Create a new feature branch from the `develop` branch
+`git checkout -b <branch name> develop`
 * Make changes to the files,
   - Make sure to check out the [[Coding Best Practices]] for WW3 developer etiquette,
 * Test your changes using the `regtests`
