@@ -1,6 +1,25 @@
 ***
 # _**Watching Waves: Latest WW3 Code Development News**_
 
+## 5 June 2019
+### WAVEWATCH III Developers meeting, Wed June 5th 2019 10:30am
+
+Wednesday June 5th 02019 is out first bi-monthly WAVEWATCH III Developers meeting since the transition to GitHub. The focus of this meeting will be on the transition to GitHub itself, a description of our new authoritative and trusted repositories, new milestones for v7, and recent developments.
+
+Highlights also include the presentation "Met Office WAVEWATCH III profiling and scale-ability activities" by Dr Andrew Saulter (UKMO), and an open forum where developers can discuss items of interest.
+
+When: Wednesday, June 5th 2019, 10:30am EDT
+
+Presentation material will be posted via google hangouts:
+https://meet.google.com/egi-wopu-sqn
+
+For audio, we will use the teleconference line: 1-877-953-0315
+Passcode: 1262920#
+
+Let's go modeling!
+
+
+
 ## 25 April 2019  
 ## New versions of `master` and `develop` have been pushed to the NOAA-EMC repo this week, please update your forks accordingly!
 ### [WAVEWATCH-III.v6.07.1](https://github.com/NOAA-EMC/WW3/releases/tag/6.07.1) becomes the [latest release tag](https://github.com/NOAA-EMC/WW3/tree/6.07.1), and includes only hotfixes:
