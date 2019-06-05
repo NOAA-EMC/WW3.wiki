@@ -43,13 +43,13 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 * Create and account on github.com,
 * On `github.com` choose one of the WW3 trusted repositories
   + Authoritative repo: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
-  + Trusted repos:
-    - [Ifremer](https://github.com/umr-lops/WW3)
+  + Trusted institutional repositories:
+    - [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - [ERDC/USACE](https://github.com/erdc/WW3)
     - [UK MetOffice](https://github.com/ukmo-waves/WW3)
 * Locate and click the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
 
-This creates a full copy of the WW3 repo under your user account.
+This creates a full copy of the WW3 repository under your user account.
 
 ## 2. Clone the Forked Repo Locally
 
