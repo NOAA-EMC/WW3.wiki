@@ -71,7 +71,7 @@ That is possible by creating a remote link within your local copy that points to
 
 or
 
-`git remote add upstream https://github.com/<Institutional>/WW3`
+`git remote add upstream https://github.com/<TrustedInstitution>/WW3`
 
 ### Sync with the main repo
 
@@ -169,7 +169,7 @@ Depending on if the code managers accept your new features/changes, you may eith
 
 Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any questions or suggestions that may improve our collaboration.
 
-## 7. Regression Testing in WAVEWATCH III
+## Regression Testing in WAVEWATCH III
 A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new master or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below).
 
 The following regression tests are available under retests directory:
