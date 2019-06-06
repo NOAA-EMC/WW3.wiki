@@ -169,7 +169,7 @@ Depending on if the code managers accept your new features/changes, you may eith
 
 Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any questions or suggestions that may improve our collaboration.
 
-## Regression Testing in WAVEWATCH III
+## Regression Testing in WAVEWATCH III<sup>&reg;</sup>
 A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new master or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below).
 
 The following regression tests are available under retests directory:
@@ -227,24 +227,24 @@ The following regression tests are available under retests directory:
 | mww3_test 08 | Tests with wind and ice input. |
 
 
-The above tests are contained in directories with the indicated tags. A description of each test is summarized in the info _**info**_ file and required materials are in the _**input**_ directory. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
+The above tests are contained in directories with the indicated tags within the regtest directory.. A description of each test is summarized in the info _**info**_ file and required materials are in the _**input**_ directories. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
 
 _**./model/bin/ww3_from_ftp.sh**_
 
 Regression tests are run using the _**run_test**_ script in the _**regtests/bin**_ directory. How to run this script, including options, is shown by running _**run_test -h**_.
 
-The Matrix: Comprehensive Regression Testing
+**The Matrix: Comprehensive Regression Testing**
 
 A matrix of regression tests can be prepared in order to run a full suit of regression tests with different compiler options and HPC environment. This framework provides a way to run a larger set of regression tests, using a wider range of configurations. The practice is encouraged to ensure that changes made to the code will not affect configurations used in more common applications.
 
-The list of required test can be modified in _**regtests/bin/matrix.base**_. Up to this point, there are two matrix_\<machine\> (_**matrix_zeus_HLT**_ and _**matrix_datarmor**_) in _**regtests/bin/**_ to generate a matrix for the selected tests, defined in matrix.base. So far, these scripts are compatible with supercomputers used at NCEP and Ifremer/Datamor. Trusted institutions are being encouraged to create their own versions of the matrix, which we will add to the bin directory for future. The matrix_* scripts generate a batch-queue-ready script with the required modules for compilers, corresponding NetCDF and MPI libraries, and paths to METIS/PARMETIS/NC4, as well as the number of required cores used to execute the tests. 
+The list of required test can be modified in _**regtests/bin/matrix.base**_. Up to this point, there are two matrix_\<machine\> (_**matrix_zeus_HLT**_ and _**matrix_datarmor**_) in _**regtests/bin/**_ to generate a matrix for the selected tests, defined in matrix.base. So far, these scripts are compatible with supercomputers used at NCEP and Ifremer/Datamor. Trusted institutions are encouraged to create their own versions of the matrix, which we will add to the bin directory in the future. The matrix_* scripts generate a batch-queue-ready script with the required modules for compilers, corresponding NetCDF and MPI libraries, and paths to METIS/PARMETIS/NC4, as well as the number of required cores used to execute the tests. 
 
-As part of the development framework in WAVEWATCH III, prior to reintegrating feature/bugfix branches to the master or develop branches via a pull request, code managers at trusted institutions should check proposed code changes, comparing a matrix run made with the new branch with the stable develop branch, to ensure reproducibility of results and compilation. A set of scripts is available to assist in this process.
+As part of the development framework in WAVEWATCH III<sup>&reg;</sup>, prior to reintegrating feature/bugfix branches to the master or develop branches via a pull request, code managers at trusted institutions should check proposed code changes, comparing a matrix run made with the new branch with the stable develop branch, to ensure reproducibility of results and compilation. A set of scripts is available to assist in this process.
 
 The following steps should be taken s part of the matrix comprehensive regression testing procedure:
 
-1. Clone the branch in _**<Home>**_  (i.e. bf_branch or develop).
-2. Make sure that the Develop/Master is merged into it to ensure the latest updates are reflected. 
+1. Clone the WW3 repository in _**<Home>**_  (i.e. bf_branch or develop).
+2. Checkout the desired branch (develop/Master if the control or the feature or bugfix branch to be tested.  Make sure the feature or bugfix branch is up to date with Develop.
 3. Download the large binary files from ftp site by executing _**./model/bin/ww3_from_ftp.sh**_
 4. load required modules, required for _**w3_setup**_ (i.e. compiler, MPI and NetCDF)
 5. set path to _**model/bin**_ and _**model/exe**_ directories. 
@@ -260,7 +260,7 @@ During runtime, a matrix log file is stored in a file determined by the wrapper 
 
 After a successful matrix run, regression test outputs for the new feature/bugfix branch should be compared with the develop branch matrix outputs. The following steps are available:
 
-1. edit the path to the Develop regression test in _**./bin/matrix.comp**_
+1. edit the path to the output of the regression test s for the develop branch in  _**./bin/matrix.comp**_
 2. execute _**./bin/matrix.comp all**_, which compares all the regression tests and generates summary and full comparison.
 
 If the differences are justified as a consequence of the new developments/changes in the feature branch, the code is ready for a pull request to the NOAA-EMC repo, or if from the latter, for a new release tag. If differences are unexpected, the proposed changes should be debugged until a successful outcome is attained.
