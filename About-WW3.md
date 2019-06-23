@@ -18,4 +18,4 @@ For more detailed information:
 
 [Google Scholar](https://scholar.google.com/scholar?hl=en&as_sdt=0,21&q=%22wavewatch+III%22&scisbd=1)
 
-[[The WAVEWATCH III Development Group | GROUP]]  (As seen in the manual) 
+[[The WAVEWATCH III Development Group | WAVEWATCH III Development Group]]  (As seen in the manual) 
