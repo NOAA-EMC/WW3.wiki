@@ -2,11 +2,9 @@
 
 This page is a collection of frequently asked questions from WW3 users and developers.
 
-## How to cite WAVEWATCH III
+## How to cite WAVEWATCH III<sup>&reg;</sup>
 
-TheWAVEWATCH III &trade; Development Group (WW3DG), (2019): User manual and system documentation of WAVEWATCH III &trade; version 6.07. Tech.
-Note 333, NOAA/NWS/NCEP/MMAB, College Park, MD, USA, 465 pp. +
-Appendices.
+The WAVEWATCH III<sup>&reg;</sup> Development Group (WW3DG), 2019: User manual and system documentation of  WAVEWATCH III<sup>&reg;</sup> version 6.07. Tech. Note 333, NOAA/NWS/NCEP/MMAB, College Park, MD, USA, 326 pp. + Appendices. 
 
 ## How to debug error messages: 
 
