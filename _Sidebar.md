@@ -3,5 +3,5 @@ Quick Links
 * [FAQ](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page)
 * [Users Guide](https://github.com/NOAA-EMC/WW3/wiki/WAVEWATCH-III-User-Guide)
 * [Developers Guide](https://github.com/NOAA-EMC/WW3/wiki)
-* [Utilities](https://github.com/NOAA-EMC/WW3/wiki/Utilities)
+* [Tools](https://github.com/NOAA-EMC/WW3/wiki/Tools)
 * [Documents](https://github.com/NOAA-EMC/WW3/wiki/Tech-Docs)
