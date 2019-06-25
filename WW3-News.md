@@ -1,6 +1,12 @@
 ***
 # _**Watching Waves: Latest WW3 Code Development News**_
 
+## 25 June 2019
+### Latest NOAA-EMC repo activities
+* Fix to ad3 has been added to develop
+  +  Bug fix to ad3 where .mod files could be deleted/moved too soon when running parallel make.
+* Added feature to running regtests: option to specify slurm batch queue and output compile and runtime metrics added to develop branch
+
 ## 5 June 2019
 ### WAVEWATCH III Developers meeting, Wed June 5th 2019 10:30am
 
