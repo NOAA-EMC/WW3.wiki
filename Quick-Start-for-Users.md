@@ -19,6 +19,7 @@ If you are [using ssh](https://help.github.com/en/articles/connecting-to-github-
 `cd WW3`
 
 Note the "-b 6.07.1" checks out the public release v6.07. 
+We recommend for users to use the latest public release or the master branch. 
 
 ### Step 2: _Download and expand large/binary/netcdf files_
 
