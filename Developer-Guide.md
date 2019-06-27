@@ -170,27 +170,28 @@ Depending on if the code managers accept your new features/changes, you may eith
 Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any questions or suggestions that may improve our collaboration.
 
 ## Regression Testing in WAVEWATCH III<sup>&reg;</sup>
+
 A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new master or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below).
 
 The following regression tests are available under retests directory:
 
 | Test Label | Description |
 | :------------- | :---------------------------------------------------------- |
-| ww3_tp1.1 1D | propagation around the world along the equator (no land). |
-| ww3_tp1.2 1D | propagation, along meridian (no land). |
-| ww3_tp1.3 1D | propagation, shoaling test. |
-| ww3_tp1.4 1D | propagation, spectral refraction (x). |
-| ww3_tp1.5 1D | propagation, spectral refraction (y). |
-| ww3_tp1.6 1D | propagation, wave blocking by current. |
-| ww3_tp1.7 1D | propagation, IG wave generation. |
-| ww3_tp1.8 1D | propagation, wave breaking on a beach. |
-| ww3_tp1.9 1D | propagation, Beji and Battjes (1993) barred flume case. |
-| ww3_tp2.1 2D | propagation under angle with grid. |
-| ww3_tp2.2 2D | propagation over half the globe without land (with directional spread). |
-| ww3_tp2.3 2D | propagation, GSE test. |
-| ww3_tp2.4 2D | propagation, East Pacific curvilinear grid test. |
-| ww3_tp2.5 2D | propagation, Arctic Grid, curvilinear grid test. |
-| ww3_tp2.6 2D | propagation, Limon Harbor unstructured grid test. |
+| ww3_tp1.1 | 1D propagation around the world along the equator (no land). |
+| ww3_tp1.2 | 1D propagation, along meridian (no land). |
+| ww3_tp1.3 | 1D propagation, shoaling test. |
+| ww3_tp1.4 | 1D propagation, spectral refraction (x). |
+| ww3_tp1.5 | 1D propagation, spectral refraction (y). |
+| ww3_tp1.6 | 1D propagation, wave blocking by current. |
+| ww3_tp1.7 | 1D propagation, IG wave generation. |
+| ww3_tp1.8 | 1D propagation, wave breaking on a beach. |
+| ww3_tp1.9 | 1D propagation, Beji and Battjes (1993) barred flume case. |
+| ww3_tp2.1 | 2D propagation under angle with grid. |
+| ww3_tp2.2 | 2D propagation over half the globe without land (with directional spread). |
+| ww3_tp2.3 | 2D propagation, GSE test. |
+| ww3_tp2.4 | 2D propagation, East Pacific curvilinear grid test. |
+| ww3_tp2.5 | 2D propagation, Arctic Grid, curvilinear grid test. |
+| ww3_tp2.6 | 2D propagation, Limon Harbor unstructured grid test. |
 | ww3_tp2.7 | Reflection on a 2D unstructured grid. |
 | ww3_tp2.8 | Tidal constituents on a 2D regular grid. |
 | ww3_tp2.9 | Tests for obstruction grids. |
@@ -225,7 +226,6 @@ The following regression tests are available under retests directory:
 | mww3_test 06 | Tests for irregular grid(s) w/ ww3_multi. |
 | mww3_test 07 | Tests for unstructured grid(s) w/ ww3_multi. |
 | mww3_test 08 | Tests with wind and ice input. |
-
 
 The above tests are contained in directories with the indicated tags within the regtest directory.. A description of each test is summarized in the info _**info**_ file and required materials are in the _**input**_ directories. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
 
