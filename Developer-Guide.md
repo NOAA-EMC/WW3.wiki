@@ -132,7 +132,7 @@ The development cycle steps:
 
 ## 5. Reintegrate to Main Repo: Open a Pull Request
 
-Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main repo code managers. This should happen when you made changes in one of your `feature` branches that are mature and could become part of the WW3 package. When you get to that point, follow the guidelines [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):
+Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main repo code managers. This should happen when you made changes in one of your `feature` branches that are mature and could become part of the WW3 package. Before you submit a pull request, make sure to verify if your changes satisfy our [checklist for a developer submitting pull requests](https://github.com/NOAA-EMC/WW3/wiki/Code-Management#checklist-for-a-developer-submitting-to-develop). When you get to that point, follow the guidelines [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):
 
 * Using your browser, navigate to the original repository you created your fork from.
   - To the right of the Branch menu, click New pull request.
