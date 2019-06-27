@@ -151,11 +151,11 @@ For more information about draft pull requests, see [About pull requests](https:
 
 ## 6. Clean up after your pull request is merged.
 
-Depending on if the code managers accept your new features/changes, you may either restart the development cycle, or have completed your work on that feature. If the work is complete and your changes are reintegrated, then its time to **clean up**!
+Depending on if the code managers accept your new features/changes into the DEVELOP branch (note it will first go into a feature branch on the fork), you may either restart the development cycle, or have completed your work on that feature. If the work is complete and your changes are reintegrated into the develop branch (not just a branch on the fork), then its time to **clean up**!
 
 1. Update your local clone from the upstream `develop` branch (see [Sync with upstream remote](#sync-with-the-main-repo)). 
 
-2. The changes are already in the main repo, its time to delete the feature branch locally,
+2. The changes are already in the main repo's develop branch, its time to delete the feature branch locally,
 
 `git branch -d <branch name>`
 
