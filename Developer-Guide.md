@@ -4,7 +4,7 @@ This guide will take you through the main steps and practical actions that shoul
 
 ## WW3 GitFlow Rationale
 
-GitFlow is a branching style where there are two main branches, `master` and `develop`.  The `master` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bug fix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
+GitFlow is a branching style where there are two main branches, `master` and `develop`.  The `master` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bugfix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
 
 WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted institutional repos. 
 
@@ -218,16 +218,16 @@ The following regression tests are available under retests directory:
 | ww3_tbt2.1 | Wave-mud interaction, 2D test of S_mud. |
 | ww3_tpt1.1 | Tests for alternative spectral partitioning methods. |
 | ww3_ta1 | ww3_uprstrt, update the restart file of homogeneous conditions (1 point model) |
-| mww3_test 01 | Test for expanded grid mask with wetting and drying, etc. |
-| mww3_test 02 | Two-way nesting test with single inner grid. |
-| mww3_test 03 | Overlapping grids and two-way nesting tests (6-grid version with beach in high-resolution ||grids.) |
-| mww3_test 04 | Current or sea-mount test for two-way nesting with stationary swell conditions. |
-| mww3_test 05 | Three nested hurricane grids with moving grids test. |
-| mww3_test 06 | Tests for irregular grid(s) w/ ww3_multi. |
-| mww3_test 07 | Tests for unstructured grid(s) w/ ww3_multi. |
-| mww3_test 08 | Tests with wind and ice input. |
+| mww3_test_01 | Test for expanded grid mask with wetting and drying, etc. |
+| mww3_test_02 | Two-way nesting test with single inner grid. |
+| mww3_test_03 | Overlapping grids and two-way nesting tests (6-grid version with beach in high-resolution ||grids.) |
+| mww3_test_04 | Current or sea-mount test for two-way nesting with stationary swell conditions. |
+| mww3_test_05 | Three nested hurricane grids with moving grids test. |
+| mww3_test_06 | Tests for irregular grid(s) w/ ww3_multi. |
+| mww3_test_07 | Tests for unstructured grid(s) w/ ww3_multi. |
+| mww3_test_08 | Tests with wind and ice input. |
 
-The above tests are contained in directories with the indicated tags within the regtest directory.. A description of each test is summarized in the info _**info**_ file and required materials are in the _**input**_ directories. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
+The above tests are contained in directories with the indicated tags within the regtest directory. A description of each test is summarized in the  _**info**_ file and required materials are in the _**input**_ directories. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
 
 _**./model/bin/ww3_from_ftp.sh**_
 
@@ -235,9 +235,9 @@ Regression tests are run using the _**run_test**_ script in the _**regtests/bin*
 
 **The Matrix: Comprehensive Regression Testing**
 
-A matrix of regression tests can be prepared in order to run a full suit of regression tests with different compiler options and HPC environment. This framework provides a way to run a larger set of regression tests, using a wider range of configurations. The practice is encouraged to ensure that changes made to the code will not affect configurations used in more common applications.
+A matrix of regression tests can be prepared in order to run a full suit of regression tests with different compiler options and HPC environment. This framework provides a way to run a larger set of regression tests, using a wider range of configurations. The practice is encouraged to ensure that changes made to the code will not unintentionally affect other parts of the code.
 
-The list of required test can be modified in _**regtests/bin/matrix.base**_. Up to this point, there are two matrix_\<machine\> (_**matrix_zeus_HLT**_ and _**matrix_datarmor**_) in _**regtests/bin/**_ to generate a matrix for the selected tests, defined in matrix.base. So far, these scripts are compatible with supercomputers used at NCEP and Ifremer/Datamor. Trusted institutions are encouraged to create their own versions of the matrix, which we will add to the bin directory in the future. The matrix_* scripts generate a batch-queue-ready script with the required modules for compilers, corresponding NetCDF and MPI libraries, and paths to METIS/PARMETIS/NC4, as well as the number of required cores used to execute the tests. 
+The list of required test can be modified in _**regtests/bin/matrix.base**_. Up to this point, there are two matrix_\<machine\> (_**matrix_ncep**_ and _**matrix_datarmor**_) in _**regtests/bin/**_ to generate a matrix for the selected tests, defined in matrix.base. So far, these scripts are compatible with supercomputers used at NCEP and Ifremer/Datamor. Trusted institutions are encouraged to create their own versions of the matrix, which we will add to the bin directory in the future. The matrix_* scripts generate a batch-queue-ready script with the required modules for compilers, corresponding NetCDF and MPI libraries, and paths to METIS/PARMETIS/NC4, as well as the number of required cores used to execute the tests. 
 
 As part of the development framework in WAVEWATCH III<sup>&reg;</sup>, prior to reintegrating feature/bugfix branches to the master or develop branches via a pull request, code managers at trusted institutions should check proposed code changes, comparing a matrix run made with the new branch with the stable develop branch, to ensure reproducibility of results and compilation. A set of scripts is available to assist in this process.
 
