@@ -5,7 +5,7 @@
 First, you will want two different directories your "base" which is likely whatever branch you are working on and then a copy of the current master for your "comp".  For example this might be:
 
 <pre>
- git clone https://github.com/<fork>/WW3  ww3_master 
+ git clone https://github.com/fork/WW3  ww3_master 
  cd ww3_master 
  sh model/bin/ww3_from_ftp.sh     # to get the binary regtest files needed 
  cd ../
@@ -18,7 +18,7 @@ First, you will want two different directories your "base" which is likely whate
  
 Then you will want to run the desired regression tests in both the "base" and "comp" directories.  This might be running the whole matrix of regression tests via a wrapper around matrix.base such as from the regtests directory using the bin/matrix_ncep or the bin/matrix_datarmor wrappers for matrix.base for a particular machine.  
 
-## 4. Run matrix.comp script 
+## 3. Run matrix.comp script 
 
 Then, you are ready to run the script, so from the ww3_branch/regtests directory: 
 <pre>
@@ -29,7 +29,7 @@ to compare all of the regression tests, or to just compare one regression test
 ./bin/matrix.comp ww3_tp1.1 
 </pre>
 
-## 5. Look at results
+## 4. Look at results
 
 The output will be two files "matrixCompFull.out" and "matrixCompSummary.out" which will list the tests that are identical or not and which files differ.  As of May 30, 2018 not all of WW3 is bit-identical, meaning we expect some tests to come out with differences. VLab issue #45652 is open to address this issue.  For now (as of 11/05/2018 commit cfbc9ac2), the known list of not bit-identical tests from matrix.base are: 
 <pre>
