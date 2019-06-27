@@ -1,8 +1,8 @@
 ## Quick Start for Developers
 
 These are the essential things you need to know to get started with WW3:
-* [[What is WW3|About WW3]].
-* [What is GitHub](https://guides.github.com/introduction/flow/).
+* [[What is WW3|About WW3]]
+* [What is GitHub](https://guides.github.com/introduction/flow/)
 
 Given you know what WW3 and GitHub, this is a quick-start guide for developers to forking, cloning and building WW3.
 
