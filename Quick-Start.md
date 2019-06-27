@@ -1,6 +1,6 @@
 ## Quick Start for Developers
 
-There are three essential things you need to know to get started with WW3:
+These are the essential things you need to know to get started with WW3:
 * [[What is WW3|About WW3]].
 * [What is GitHub](https://guides.github.com/introduction/flow/).
 
@@ -12,7 +12,7 @@ Note that the WW3 package has **two parts** that need to be combined if you want
 * As a developer, you are required to use the GitHub workflow to make changes to the code,
 * You are also required to work from a `fork` of a trusted repository, rather than its `clone`,
   - You can only create forks using the GitHub web interface,
-  - All subsequent development work is made off `feature` branches created from your WW3 fork.
+  - All subsequent development work is made off `feature` or `bugfix` branches created from the `develop` branch.
 
 ### Step 2 _Fork the WW3 Repo_
 
