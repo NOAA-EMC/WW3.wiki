@@ -171,7 +171,7 @@ Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any
 
 ## Regression Testing in WAVEWATCH III<sup>&reg;</sup>
 
-A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new master or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below).
+A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new master or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below). If you add new features, it is also encouraged that you add a regtest for the new feature, as outlined in the [checklist for adding or modifying a regtest](https://github.com/NOAA-EMC/WW3/wiki/Checklist-for-Adding-or-Modifying-a-Regtest).
 
 The following regression tests are available under retests directory:
 
