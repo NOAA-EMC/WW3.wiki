@@ -4,7 +4,7 @@ This wiki page describes the code management of this repository.
 
 The pull request process is documented in [this section](https://github.com/NOAA-EMC/WW3/wiki/Developer-Guide#5-reintegrate-to-main-repo-open-a-pull-request) of our Developer's Guide. 
 
-* A pull request will be accepted first to a branch of the NCEP repository, and only reintegrated to the develop branch after passing all tests (make sure to communicate this to the developer),
+* A pull request will be accepted first to a branch of the NCEP repository, and only reintegrated to the develop branch after passing all tests, unless it has been made by a trusted repository that has followed the regression testing standards fully (make sure to communicate with the developer that the pull request has not gone stright to the develop branch if the case),
 * Pull requests should be separate for different features or pull requests. (Ie. branches should be single purpose) 
 * Look at the code itself to confirm that code is following WW3 standard practices. 
 * Make sure GOTOs were not added.  Particularly, computed GOTOs will not be allowed back into the develop.  An example of a computed GOTO is: 
