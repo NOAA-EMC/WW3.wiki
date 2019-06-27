@@ -86,3 +86,77 @@ So you need to add the variable flx into the make_makefile for the appropriate p
                  IO='w3iogrmd w3iopomd'
                 aux='constants w3servmd w3timemd w3arrymd w3dispmd w3gsrumd' ;;
 </pre>
+
+
+## How to add a new switch to makefile?
+
+The main key here is find a switch that would behave similar to yours, and then follow the patterns.  The two files you need to update are make_makefile.sh and w3_new. 
+
+### In model/bin/make_makefile.sh 
+
+* Add your case to the list in section 2.b, then copy a similar situation: 
+<pre>
+#sort:mach:
+#sort:dstress:
+      dstress) TY='upto1'
+               ID='Diagnostic stress comp'
+               TS='FLD'
+               OK='FLD0 FLD1 FLD2' ;;
+</pre>
+So in the above the case is "dstress".  TY can be "one" (that means 1 switch is required), 'upto1' (up to one switch),  or 'upto2' (up to two switches can be used). The OK variable lists the possible switch options. 
+
+* Then add your case in the section of code, that for dstress for example is: 
+<pre>
+      dstress) dstress=$sw ;;
+</pre>
+
+* Then add the modules/files for your switches (if needed) in the section like below: 
+<pre>
+  case $dstress in
+   FLD0) ds=$NULL
+         dsx=$NULL ;;
+   FLD1) ds=$NULL
+         dsx='w3fld1md' ;;
+   FLD2) ds=$NULL
+         dsx='w3fld1md w3fld2md' ;;
+  esac
+</pre>
+If you have a case like an 'upto1' your block of code will look more like: 
+<pre>
+  is=$NULL
+  case $s_is in
+   IS1) is='w3sis1md' ;;
+   IS2) is='w3sis2md' ;;
+  esac
+</pre>
+ 
+* In the last step, you defined which files/modules you need to be compiled.  So in the first one 'dsx' and in the second one 'is'.  You now need to add this variable where needed in section 2c, such as: 
+<pre>
+    case $prog in
+     ww3_grid) IDstring='Grid preprocessor'
+               core=
+               data='w3wdatmd w3gdatmd w3adatmd w3idatmd w3odatmd'
+               prop=
+             source="w3triamd $stx $nlx $btx $is"
+                 IO='w3iogrmd'
+                aux='constants w3servmd w3arrymd w3dispmd w3gsrumd w3timemd' ;;
+</pre>
+
+* In section 3b, you need to add the file and module file.  So first add the module in: 
+<pre>
+    for mod in W3INITMD W3WAVEMD W3WDASMD W3UPDTMD W3FLDSMD W3CSPCMD \
+               W3GDATMD W3WDATMD W3ADATMD W3ODATMD W3IDATMD \
+               W3FLD1MD  W3FLD2MD \
+               W3IOGRMD W3IOGOMD W3IOPOMD W3IOTRMD W3IORSMD W3IOBCMD \
+                        W3IOSFMD W3PARTMD W3BULLMD \
+....
+</pre>
+
+and then add in the list, such as: 
+<pre>
+         'W3FLD1MD'     ) modtest=w3fld1md.o ;;
+</pre>
+
+### In model/bin/w3_new
+
+* Update w3_new with the new switch case.  Again, copy a template from the switch before adding to the list any routine that has the new switch. 
