@@ -1,12 +1,8 @@
 # Checklist for Adding or Modifying a Regtest
 
 1. Make sure any relevant information is added to the "info" file. 
-1. Add appropriate configurations to regtest/bin/matrix.base file. 
-  *Try to group the regtests to minimize recompiling when possible
-1. If there are any new binary or large files (>20MB): 
-  *Send them to [code manager](mailto:NCEP.List.WAVEWATCH@noaa.gov) to be added to the ftp tar file
-  *Add the file name to the .gitignore  
-  *Add the copying of the files from the ftp in the ww3_from_ftp.sh script in the model/bin directory
+1. Add appropriate configurations to regtest/bin/matrix.base file. Try to group the regtests to minimize recompiling when possible. 
+1. If there are any new binary or large files (>20MB): Send them to [code manager](mailto:NCEP.List.WAVEWATCH@noaa.gov) to be added to the ftp tar file; Add the file name to the .gitignore; Add the copying of the files from the ftp in the ww3_from_ftp.sh script in the model/bin directory
 1. Add new regtests to list of tests in manual (manual/impl/test_it.tex) or add it to your to-do list in your issue for other documentation updates.
 
 ## Other helpful tips in creating regtests 
