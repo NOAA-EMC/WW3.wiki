@@ -61,8 +61,6 @@ The version number update is performed by the authoritative repository code mana
 
 # Checklist for Public Release
 
-
-
 ## The list of tests that will be run before a public release is created is: 
 
 Running matrix.base for the following compilers: 
