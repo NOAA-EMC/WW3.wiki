@@ -168,6 +168,6 @@ and then add in the list, such as:
 
 ## How to install netcdf
 
-The following scripts provide guidelines to install netcdf4 properly for use with WAVEWATCH III<sup>&reg;</sup>
-* [GNU netcdf installer](https://github.com/NOAA-EMC/WW3/wiki/files/install_netcdf4_gnu.sh) (Download only)
-* [GNU netcdf installer](files/install_netcdf4_intel.sh) (Download only)
+The following scripts provide guidelines to install netcdf4 properly for use with WAVEWATCH III<sup>&reg;</sup> with given FORTRAN compilers:
+* [GNU netcdf installer](https://github.com/NOAA-EMC/WW3/wiki/files/install_netcdf4_gnu.sh.gz) (Download only)
+* [Intel netcdf installer](files/install_netcdf4_intel.sh.gz) (Download only)
