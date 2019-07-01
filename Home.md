@@ -6,10 +6,10 @@ This wiki provides information for developers of the WAVEWATCH III<sup>&reg;</su
 
 WAVEWATCH III<sup>&reg;</sup> is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
 
-| [[About WW3]] | [[ Developer Guide ]] |  [[Quick Start]] | 
-|:------------------:|:-----------------:|:----------------------:|
-| [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | 
-| The Community Wave Modeling Framework WAVEWATCH III<sup>&reg;</sup> | Guidelines for contributing development back to WW3 |  Brief steps to clone, build and run WW3 | 
+| [[About WW3]] | [[ Developer Guide ]] |  [[Quick Start]] | [[FAQs page]] |
+|:------------------:|:-----------------:|:----------------------:|:----------------------:|
+| [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | [[/images/faq.png]] |
+| The Community Wave Modeling Framework WAVEWATCH III<sup>&reg;</sup> | Guidelines for contributing development back to WW3 | Brief steps to clone, build and run WW3 | FAQ and install tips for netcdf etc | 
 
 | [[Tech Docs]] | [[WW3 News]] | [[Tools]] |
 |:------------------:|:------------------:|:------------------:|
