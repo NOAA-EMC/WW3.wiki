@@ -12,6 +12,14 @@ This page is a collection of frequently asked questions from WW3 users and devel
 
 The WAVEWATCH III<sup>&reg;</sup> Development Group (WW3DG), 2019: User manual and system documentation of  WAVEWATCH III<sup>&reg;</sup> version 6.07. Tech. Note 333, NOAA/NWS/NCEP/MMAB, College Park, MD, USA, 326 pp. + Appendices. 
 
+BibTex Format:<pre>
+@article{wavewatch6.07,
+title="{User Manual and System Documentation of WAVEWATCH III version 6.07, The {WAVEWATCH III} Development Group}",
+author={WW3DG},
+journal={Tech. Note 326 pp. + Appendices, NOAA/NWS/NCEP/MMAB},
+year={2019}}
+</pre>
+
 ## How to debug error messages: 
 
 A common question is: _I got the following error_
