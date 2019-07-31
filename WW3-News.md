@@ -1,6 +1,28 @@
 ***
 # _**Watching Waves: Latest WW3 Code Development News**_
 
+## 1 August 2019
+### WAVEWATCH III Developers meeting, Thursday, August 1st 2019 10:30am
+
+Thursday, August 1st 2019 is the second bi-monthly WAVEWATCH III Developers meeting since the transition to GitHub. 
+During this meeting, we will have a presentation about the unstructured grid implicit scheme implementation in WAVEWATCH III. We will also present a summary of recent developments included in the develop branch and updates on master branch changes. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community. 
+
+
+This meeting will be hosted by NCEP and led by Ali Abdolali.
+
+Presentation Title: Improving Efficiency and Accuracy of WAVEWATCH III on Unstructured Grids
+By Ali Abdolali - NOAA/EMC
+
+Link to [Abstract](https://noaa-emc.github.io/WW3/files_devmeet/AliAbdolali_Implicit_20190801.pdf)
+
+
+When: Thursday, August 1st 2019, 10:30am EDT
+
+Join hangouts meeting: meet.google.com/pwq-vnuq-ady
+Teleconference line: 1-877-953-0315
+Passcode: 1262920#
+
+
 ## 25 June 2019
 ### Latest NOAA-EMC repo activities
 * Fix to ad3 has been added to develop
