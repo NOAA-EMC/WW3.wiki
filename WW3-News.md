@@ -15,9 +15,12 @@ Link to [Abstract](https://noaa-emc.github.io/WW3/files_devmeet/AliAbdolali_Impl
 
 When: Thursday, August 1st 2019, 10:30am EDT
 
-Join hangouts meeting: 
+Join hangouts meeting:
+ 
 https://meet.google.com/pwq-vnuq-ady
+
 Teleconference line: 1-877-953-0315
+
 Passcode: 1262920#
 
 
@@ -37,9 +40,11 @@ Highlights also include the presentation "Met Office WAVEWATCH III profiling and
 When: Wednesday, June 5th 2019, 10:30am EDT
 
 Presentation material will be posted via google hangouts:
+
 https://meet.google.com/egi-wopu-sqn
 
 For audio, we will use the teleconference line: 1-877-953-0315
+
 Passcode: 1262920#
 
 Let's go modeling!
