@@ -7,11 +7,8 @@
 Thursday, August 1st 2019 is the second bi-monthly WAVEWATCH III Developers meeting since the transition to GitHub. 
 During this meeting, we will have a presentation about the unstructured grid implicit scheme implementation in WAVEWATCH III. We will also present a summary of recent developments included in the develop branch and updates on master branch changes. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community. 
 
-
-This meeting will be hosted by NCEP and led by Ali Abdolali.
-
 Presentation Title: Improving Efficiency and Accuracy of WAVEWATCH III on Unstructured Grids
-By Ali Abdolali - NOAA/EMC
+By Dr. Ali Abdolali - NOAA/EMC
 
 Link to [Abstract](https://noaa-emc.github.io/WW3/files_devmeet/AliAbdolali_Implicit_20190801.pdf)
 
