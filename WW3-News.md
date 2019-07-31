@@ -15,7 +15,8 @@ Link to [Abstract](https://noaa-emc.github.io/WW3/files_devmeet/AliAbdolali_Impl
 
 When: Thursday, August 1st 2019, 10:30am EDT
 
-Join hangouts meeting: meet.google.com/pwq-vnuq-ady
+Join hangouts meeting: 
+https://meet.google.com/pwq-vnuq-ady
 Teleconference line: 1-877-953-0315
 Passcode: 1262920#
 
