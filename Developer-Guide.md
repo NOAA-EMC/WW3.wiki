@@ -30,15 +30,22 @@ Once a feature branch has been tested and is mature to become a candidate for re
 
 The "fork and branch" workflow we are adopting is explained in more detail in this [Scott's Weblog post](https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/). The main steps are:
 
-1. Fork the WW3 GitHub repository.
-2. Clone the forked repository to your local system.
-3. Add a Git remote for the original repository.
-4. Create a feature branch, make changes, commit and push changes to your GitHub fork.
-5. Communicate with the source repository code manager to indicate what is being developed.
-6. Open a pull request from the new branch to the original repo.
-7. Clean up after your pull request is merged.
+1. Create an issue associated to the new development. 
+2. Fork the WW3 GitHub repository.
+3. Clone the forked repository to your local system.
+4. Add a Git remote for the original repository.
+5. Create a feature branch, make changes, commit and push changes to your GitHub fork.
+6. Communicate with the source repository code manager to indicate what is being developed.
+7. Open a pull request from the new branch to the original repo.
+8. Clean up after your pull request is merged.
 
-## 1. Fork the WW3 GitHub Repo
+## 1.Create an issue associated to the new development.
+
+* Include the issue in the commit message.
+
+* Update the issue with relevant details if needed. 
+
+## 2. Fork the WW3 GitHub Repo
 
 * Create and account on github.com,
 * On `github.com` choose one of the WW3 trusted repositories
@@ -51,7 +58,7 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 
 This creates a full copy of the WW3 repository under your user account.
 
-## 2. Clone the Forked Repo Locally
+## 3. Clone the Forked Repo Locally
 
 You can now navigate to your GitHub dashboard and choose the newly-created fork. To start your development work, you need to first create a local copy on your machine of your fork. To do that, you must `git clone` your fork locally. First, find the right address for the fork on your GitHub fork page clicking the "Clone or Download" dropdown menu. Then, on your local box:
 
@@ -61,7 +68,7 @@ If you are [using ssh](https://help.github.com/en/articles/connecting-to-github-
 
 `git clone ssh://git@github.com/<username>/WW3.git`
 
-## 3. Add Remotes
+## 4. Add Remotes
 
 Remotes are GitHub repositories that are linked to your local copy. A first remote `origin` is automatically created when you clone a repo. In this case, that links your local copy to the fork you created in your GitHub account. You can keep your local copy synced with your fork and vice-versa by simply using commands such as `git pull` to sync the local copy with the fork, or `git push` the way around. We will also want to keep the local copy and your fork synced with changes made in the repository your forked from. 
 
@@ -93,7 +100,7 @@ Likewise, when the `master` changes, you will want to sync your fork accordingly
 
 Using `git push` to upstream repos will fail, and should not be attempted.
 
-## 4. Creating a `feature` Branch for Development Work
+## 5. Creating a `feature` Branch for Development Work
 
 Adding new or modifying existing features of WW3 should be done in a `feature` branch. This involves the development cycle steps below.
 
@@ -130,7 +137,7 @@ The development cycle steps:
 * Push changes to your GitHub fork  
 `git push origin <branch name>`
 
-## 5. Reintegrate to Main Repo: Open a Pull Request
+## 7. Reintegrate to Main Repo: Open a Pull Request
 
 Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by the main repo code managers. This should happen when you made changes in one of your `feature` branches that are mature and could become part of the WW3 package. Before you submit a pull request, make sure to verify if your changes satisfy our [checklist for a developer submitting pull requests](https://github.com/NOAA-EMC/WW3/wiki/Code-Management#checklist-for-a-developer-submitting-to-develop). When you get to that point, follow the guidelines [well-established in GitHub](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork):
 
@@ -149,7 +156,7 @@ Pull requests are proposed changes to a repository submitted by a user and accep
 
 For more information about draft pull requests, see [About pull requests](https://help.github.com/en/articles/about-pull-requests)"
 
-## 6. Clean up after your pull request is merged.
+## 8. Clean up after your pull request is merged.
 
 Depending on if the code managers accept your new features/changes into the DEVELOP branch (note it will first go into a feature branch on the fork), you may either restart the development cycle, or have completed your work on that feature. If the work is complete and your changes are reintegrated into the develop branch (not just a branch on the fork), then its time to **clean up**!
 
