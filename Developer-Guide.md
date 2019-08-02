@@ -43,6 +43,10 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 
 * Include the issue in the commit message.
 
+* Include the list of regression test(s) with expected changes due to this development. 
+
+* Include the detail of the new/modified regression test to check this development. 
+
 * Update the issue with relevant details if needed. 
 
 ## 2. Fork the WW3 GitHub Repo
