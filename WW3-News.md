@@ -12,7 +12,9 @@ By Dr. Ali Abdolali - NOAA/EMC
 
 Link to [Abstract](https://noaa-emc.github.io/WW3/files_devmeet/AliAbdolali_Implicit_20190801.pdf)
 
-Link to [presentation](files/WW3DevelopmentCallAbdolalietal.pdf)
+Link to [presentation by Ali Abdolali](files/WW3DevelopmentCallAbdolalietal.pdf)
+
+Link to [presentation by Brandon Reichl](files/WW3CodingStandards.pdf)
 
 When: Thursday, August 1st 2019, 10:30am EDT
 
