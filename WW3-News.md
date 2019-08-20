@@ -12,7 +12,7 @@ By Dr. Ali Abdolali - NOAA/EMC
 
 Link to [Abstract](https://noaa-emc.github.io/WW3/files_devmeet/AliAbdolali_Implicit_20190801.pdf)
 
-Link to [presentation](https://github.com/NOAA-EMC/WW3.wiki.git/WW3\ Development\ Call\ Abdolali\ et\ al.pdf)
+Link to [presentation](https://github.com/NOAA-EMC/WW3.wiki.git/WW3DevelopmentCallAbdolalietal.pdf)
 
 When: Thursday, August 1st 2019, 10:30am EDT
 
