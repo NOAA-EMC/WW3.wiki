@@ -1,6 +1,15 @@
 ***
 # _**Watching Waves: Latest WW3 Code Development News**_
 
+***
+
+## 30 Sept 2019
+### The develop branch was updated today with PRs #102 and #107. We plan on making two other major updates in the coming days by merging PRs #86, #103 and #105. Please update your forks accordingly.
+
+### Our Developer Meeting on 3 Oct 2019 is being rescheduled due to conflicts that would not allow broad participation. A new date will be announced soon.
+
+***
+
 ## 1 August 2019
 ### WAVEWATCH III Developers meeting, Thursday, August 1st 2019 10:30am
 
