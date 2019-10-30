@@ -8,6 +8,8 @@
 
 During this meeting (Oct 30th) we will have a presentation by Dr Aron Roland entitled "Parallelization, Scalability and Memory Usage in WAVEWATCH III". We will also present a summary of recent developments included in the develop branch and updates on master branch changes. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community. 
 
+***
+
 ## 30 Sept 2019
 ### The develop branch was updated today with PRs [#102](https://github.com/NOAA-EMC/WW3/pull/102) and [#107](https://github.com/NOAA-EMC/WW3/pull/107). We plan on making two other major updates in the coming days by merging PRs [#86](https://github.com/NOAA-EMC/WW3/pull/86), [#103](https://github.com/NOAA-EMC/WW3/pull/103) and [#105](https://github.com/NOAA-EMC/WW3/pull/105). Please update your forks accordingly.
 
