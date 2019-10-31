@@ -72,7 +72,7 @@ If you are [using ssh](https://help.github.com/en/articles/connecting-to-github-
 
 `git clone ssh://git@github.com/<username>/WW3.git`
 
-## 4. Add Remotes
+## 4. Add Remotes and update you fork/branch with authoritative/trusted repos
 
 Remotes are GitHub repositories that are linked to your local copy. A first remote `origin` is automatically created when you clone a repo. In this case, that links your local copy to the fork you created in your GitHub account. You can keep your local copy synced with your fork and vice-versa by simply using commands such as `git pull` to sync the local copy with the fork, or `git push` the way around. We will also want to keep the local copy and your fork synced with changes made in the repository your forked from. 
 
