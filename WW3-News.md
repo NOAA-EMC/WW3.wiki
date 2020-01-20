@@ -3,6 +3,15 @@
 
 ***
 
+## 22 Jan 2020
+### Developers Meeting at 2:30pm ET.
+
+During this first 2020 meeting (Jan 22nd) we will have a presentation by Dr Tom Durrant from Oceanum (Ocean Numeric) focusing on advanced applications of WAVEWATCH III in the MetOcean consultancy industry. 
+
+We will also present a summary of recent developments included in our GitHub repository. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community.  
+
+***
+
 ## 30 Oct 2019
 ### Developers Meeting at 10:30am EDT.
 
