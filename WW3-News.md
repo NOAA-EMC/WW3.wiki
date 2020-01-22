@@ -11,6 +11,7 @@ During this first 2020 meeting (Jan 22nd) we will have a presentation by Dr Tom 
 We will also present a summary of recent developments included in our GitHub repository. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community.  
 
 [Agenda](https://noaa-emc.github.io/WW3/files_devmeet/DevelopmentCallAgenda20200122.pdf)
+
 [Tom Durrant Talk Slides](https://noaa-emc.github.io/WW3/files_devmeet/TomDurrantOceaNum_WW3DevMeeting_20200122.pdf)
 
 ***
