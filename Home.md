@@ -24,3 +24,14 @@ Previous Release Tags
 Trusted Institutional Forks of WW3 Repositories (Coming Soon)
 
 You may also refer to our [[FAQs page]].
+
+Contacts
+* Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
+  + Code Managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
+* Trusted institutional repositories:
+  + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
+    - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
+  + [ERDC/USACE](https://github.com/erdc/WW3)
+    - Code Manager: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
+  + [UK MetOffice](https://github.com/ukmo-waves/WW3)
+    - Code Manager: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)
