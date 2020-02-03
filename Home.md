@@ -1,6 +1,6 @@
 Welcome to the WAVEWATCH III<sup>&reg;</sup> Developer Portal!
 
-This page is intended for **code developers** (eg, people who will actually change the code to add features or improve existing ones). If you are a **user** and would simply like to download our latest software version please check out our [[WAVEWATCH III User Guide]].
+This page is intended for **code developers** (eg, people who will actually change the code to add features or improve existing ones). If you are a **user** and would simply like to download our latest software version please check out our [[WAVEWATCH III User Guide]]. If you need help with using the code you can seek advice from other users at our [ListServ](https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.wwatch3.users), or by contacting the trusted repository managers listed below.
 
 This wiki provides information for developers of the WAVEWATCH III<sup>&reg;</sup> modeling framework, including an overview of the package, latest development news (or news in development), a quick-start guide for developers, general rules of developer etiquette, and links to technical documents.
 
@@ -22,10 +22,6 @@ Previous Release Tags
 [v6.07](https://github.com/NOAA-EMC/WW3/releases/tag/6.07)
 
 Trusted Institutional Forks of WW3 Repositories (Coming Soon)
-
-You may also refer to our [[FAQs page]].
-
-Contacts
 * Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
   + Code Managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
 * Trusted institutional repositories:
@@ -35,3 +31,5 @@ Contacts
     - Code Manager: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
   + [UK MetOffice](https://github.com/ukmo-waves/WW3)
     - Code Manager: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)
+
+You may also refer to our [[FAQs page]].
