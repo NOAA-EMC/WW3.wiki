@@ -6,9 +6,9 @@ This page is a collection of frequently asked questions from WW3 users and devel
 1 - [How to cite WAVEWATCH III<sup>&reg;</sup>](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-cite-wavewatch-iii)  
 2 - [How to debug error messages](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-debug-error-messages)  
 3 - [How to add a new switch to the makefile](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-add-a-new-switch-to-makefile)    
-4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)
-
+4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
 5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis)
+
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
