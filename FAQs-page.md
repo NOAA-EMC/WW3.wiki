@@ -7,7 +7,7 @@ This page is a collection of frequently asked questions from WW3 users and devel
 2 - [How to debug error messages](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-debug-error-messages)  
 3 - [How to add a new switch to the makefile](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-add-a-new-switch-to-makefile)    
 4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)
-
+5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis)
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
 The WAVEWATCH III<sup>&reg;</sup> Development Group (WW3DG), 2019: User manual and system documentation of  WAVEWATCH III<sup>&reg;</sup> version 6.07. Tech. Note 333, NOAA/NWS/NCEP/MMAB, College Park, MD, USA, 326 pp. + Appendices. 
@@ -180,3 +180,41 @@ and then add in the list, such as:
 The following scripts provide guidelines to install netcdf4 properly for use with WAVEWATCH III<sup>&reg;</sup> with given FORTRAN compilers:
 * [GNU netcdf installer](https://github.com/NOAA-EMC/WW3/wiki/files/install_netcdf4_gnu.sh.gz) (Download only)
 * [Intel netcdf installer](files/install_netcdf4_intel.sh.gz) (Download only)
+
+## How to install Metis/Parmetis
+
+Download the Parmetis from the [link](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download)
+
+**for Metis**
+
+`module purge`
+
+load compiler and mpi libraries
+
+`module load intel impi`
+
+`setenv CFLAGS -fPIC`
+
+`make config cc=mpiicc CXX=mpiicc prefix=</path/to/your/parmetis> | & tee config.out-rr`
+
+`make install | & tee make-install.out-rr`
+
+It adds _libparmetis.a_ under > `/path/to/your/parmetis/lib/` _libmetis.a_
+
+**For Parmetis**
+
+`module purge`
+
+`module load intel impi`
+
+`setenv CFLAGS -fPIC`
+
+`make config cc=mpiicc cxx=mpiicc prefix=/path/to/your/parmetis/ | & tee config.out-rr`
+
+`make install | & tee make-install.out-rr`
+
+It adds _libparmetis.a_ under `/path/to/your/parmetis/lib/` _libparmetis.a_
+
+**set the path to metis/parmetis**
+
+`setenv METIS_PATH /path/to/your/parmetis`
