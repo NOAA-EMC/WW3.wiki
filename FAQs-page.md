@@ -185,7 +185,7 @@ The following scripts provide guidelines to install netcdf4 properly for use wit
 
 ## How to install Metis/Parmetis
 
-Download the Parmetis from the [link](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download)
+Download the Metis and Parmetis from the [link](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download)
 
 **for Metis**
 
