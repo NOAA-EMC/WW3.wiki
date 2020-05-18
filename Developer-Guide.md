@@ -198,7 +198,7 @@ The following regression tests are available under retests directory:
 | ww3_tp1.8 | 1D propagation, wave breaking on a beach. |
 | ww3_tp1.9 | 1D propagation, Beji and Battjes (1993) barred flume case. |
 | ww3_tp1.10 | Test for one-dimensional propagation Bottom scattering  beach | 
-| ww3_tp.11 | Test for spectral interpolation in ww3_bounc |
+| ww3_tp1.11 | Test for spectral interpolation in ww3_bounc |
 | ww3_tp2.1 | 2D propagation under angle with grid. |
 | ww3_tp2.2 | 2D propagation over half the globe without land (with directional spread). |
 | ww3_tp2.3 | 2D propagation, GSE test. |
