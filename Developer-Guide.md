@@ -197,8 +197,8 @@ The following regression tests are available under retests directory:
 | ww3_tp1.7 | 1D propagation, IG wave generation. |
 | ww3_tp1.8 | 1D propagation, wave breaking on a beach. |
 | ww3_tp1.9 | 1D propagation, Beji and Battjes (1993) barred flume case. |
-| ww3_tp1.10 | 1D propagation, Bottom scattering  beach | 
-| ww3_tp1.11 | 1D propagation, Test for spectral interpolation in ww3_bounc |
+| ww3_tp1.10 | 1D propagation, Bottom scattering  beach. | 
+| ww3_tp1.11 | 1D propagation, Test for spectral interpolation in ww3_bounc. |
 | ww3_tp2.1 | 2D propagation under angle with grid. |
 | ww3_tp2.2 | 2D propagation over half the globe without land (with directional spread). |
 | ww3_tp2.3 | 2D propagation, GSE test. |
@@ -211,12 +211,12 @@ The following regression tests are available under retests directory:
 | ww3_tp2.10 | Tests for SMC grid. |
 | ww3_tp2.11 | Tests for rotated grid. |
 | ww3_tp2.12 | Test for system tracking. |
-| ww3_tp2.13 | Test for propagation under angle with grid (tripole) |
+| ww3_tp2.13 | Test for propagation under angle with grid (tripole). |
 | ww3_tp2.14 | Test for toy-model using OASIS coupler. |
 | ww3_tp2.15 | Test for space-time extremes parameters. |
-| ww3_tp2.16 | Test for two-dimensional SMC propagation with Arctic pole handling |
-| ww3_tp2.17 | Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes |
-| ww3_tp2.18 | Test for tidal constituents in ww3_prnc/ww3_prtide |
+| ww3_tp2.16 | Test for two-dimensional SMC propagation with Arctic pole handling. |
+| ww3_tp2.17 | Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes. |
+| ww3_tp2.18 | Test for tidal constituents in ww3_prnc/ww3_prtide. |
 | ww3_ts1 | Source term test, time limited growth. |
 | ww3_ts2 | Source term test, fetch limited growth. |
 | ww3_ts3 | Source term test, hurricane with single moving grid. |
@@ -231,7 +231,7 @@ The following regression tests are available under retests directory:
 | ww3_tbt1.1 | Wave-mud interaction, 1D test of S_mud. |
 | ww3_tbt2.1 | Wave-mud interaction, 2D test of S_mud. |
 | ww3_tpt1.1 | Tests for alternative spectral partitioning methods. |
-| ww3_ta1 | ww3_uprstrt, update the restart file of homogeneous conditions (1 point model) |
+| ww3_ta1 | ww3_uprstrt, update the restart file of homogeneous conditions (1 point model). |
 | mww3_test_01 | Test for expanded grid mask with wetting and drying, etc. |
 | mww3_test_02 | Two-way nesting test with single inner grid. |
 | mww3_test_03 | Overlapping grids and two-way nesting tests (6-grid version with beach in high-resolution ||grids.) |
