@@ -9,7 +9,7 @@ GitFlow is a branching style where there are two main branches, `master` and `de
 WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted institutional repos. 
 
 * Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
-  + Code Managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
+  + Code Managers: [Ali Abdolali and Jessica Meixner](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
 * Trusted institutional repositories:
   + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
