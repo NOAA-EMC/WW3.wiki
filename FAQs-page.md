@@ -212,7 +212,7 @@ It adds _libparmetis.a_ under `/path/to/your/parmetis/lib/` _libparmetis.a_
 **clone WW3**   
 `git clone -b develop https://github.com/NOAA-EMC/WW3.git WW3`   
 `cd WW3/model`   
-**Set environmetal variables (model/bin/wwatch3.env)**   
+**Set environmetal variables (`model/bin/wwatch3.env`)**   
 `./bin/w3_setup ./`   
 `cd bin`   
 `ln -s comp.Gnu comp`   
