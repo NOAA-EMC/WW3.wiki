@@ -246,5 +246,5 @@ module load hpc-intel impi netcdf bacio w3nco g2 jasper png zlib
 `./bin/w3_setup ./ -c intel`   
 `cd bin`      
 `cp switch<user_defined> switch`   
-`./w3_make`   
+`./w3_make` or `./w3_automake`   
   
