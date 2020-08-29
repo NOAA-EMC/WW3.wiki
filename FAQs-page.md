@@ -230,7 +230,9 @@ _Hera_
 `module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/modulefiles/stack`    
 _orion_   
 `module use /apps/contrib/NCEP/libs/modulefiles/stack`   
-**Load Modules**   
+**Load Modules**    
+Check the available hpc-modules    
+`module -r spider '.*hpc.*'`    
 Module load hpc    
 module load hpc-intel impi netcdf bacio w3nco g2 jasper png zlib   
 **Set environmental variables**   
