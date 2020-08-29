@@ -9,7 +9,7 @@ This page is a collection of frequently asked questions from WW3 users and devel
 4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
 5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis)  
 6 - [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
- 
+7 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)    
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
@@ -219,3 +219,32 @@ It adds _libparmetis.a_ under `/path/to/your/parmetis/lib/` _libparmetis.a_
 `ln -s link.Gnu link`   
 `cp switch<user_defined> switch`   
 `./w3_make`   
+
+## How to compile WW3 using NOAA hpc-stack   
+Official installations of hpc-stack can be found on NOAA HPC platforms.   
+
+hpc-stack uses a hierarchical module structure that starts with a generic hpc metamodule that then reveal specific compilers, MPI builds, and libraries [link to github page](https://github.com/NOAA-EMC/hpc-stack/wiki/Official-Installations).   
+
+**Load stack**   
+_Hera_   
+`module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/modulefiles/stack`    
+_orion_   
+`module use /apps/contrib/NCEP/libs/modulefiles/stack`   
+**Load Modules**   
+Module load hpc    
+module load hpc-intel impi netcdf bacio w3nco g2 jasper png zlib   
+**Set environmental variables**   
+`setenv PNG_LIB $PNG_ROOT/lib64/libpng.a`   
+`setenv Z_LIB $ZLIB_ROOT/lib/libz.a`   
+`setenv JASPER_LIB $JASPER_ROOT/lib64/libjasper.so`   
+`setenv WWATCH3_NETCDF NC4`   
+`setenv NETCDF_CONFIG $NETCDF_ROOT/bin/nc-config`   
+**clone WW3**   
+`git clone -b develop https://github.com/NOAA-EMC/WW3.git WW3`   
+`cd WW3/model`   
+**Set environmetal variables (`model/bin/wwatch3.env`)**   
+`./bin/w3_setup ./ -c intel`   
+`cd bin`      
+`cp switch<user_defined> switch`   
+`./w3_make`   
+  
