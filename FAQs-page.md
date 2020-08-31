@@ -235,7 +235,7 @@ _orion_
 Check the available hpc-modules    
 `module -r spider '.*hpc.*'`    
 Module load hpc    
-module load hpc-intel impi netcdf bacio w3nco g2 jasper png zlib   
+module load hpc-intel hpc-impi netcdf bacio w3nco g2 jasper png zlib   
 **Set environmental variables**   
 `setenv PNG_LIB $PNG_ROOT/lib64/libpng.a`   
 `setenv Z_LIB $ZLIB_ROOT/lib/libz.a`   
