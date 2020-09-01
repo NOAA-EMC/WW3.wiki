@@ -218,6 +218,7 @@ The following regression tests are available under retests directory:
 | ww3_tp2.17 | Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes. |
 | ww3_tp2.18 | Test for tidal constituents in ww3_prnc/ww3_prtide. |
 | ww3_tp2.19 | Unstructured grid with Domain Decomposition/Implicit schemes with Neumann Boundary Condition for Depth Breaking and Triad source terms (Boers 1996).  |
+| ww3_tp2.20 | Vegetation source term (Anderson and Smith 2012).  |
 | ww3_ts1 | Source term test, time limited growth. |
 | ww3_ts2 | Source term test, fetch limited growth. |
 | ww3_ts3 | Source term test, hurricane with single moving grid. |
