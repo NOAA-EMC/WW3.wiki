@@ -110,7 +110,7 @@ Adding new or modifying existing features of WW3 should be done in a `feature` b
 
 Before you get started, please note some rules of engagement here:
 * Send the managers of the repo you forked from an email indicating what you are planning to develop,
-  + Authoritative repository code managers: [Jose-Henrique Alves and Ali Abdolali](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
+  + Authoritative repository code managers: [Ali Abdolali and Jessica Miexner](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
   + Trusted institutional repository code managers:
     - Ifremer: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
     - ERDC/USACE: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
