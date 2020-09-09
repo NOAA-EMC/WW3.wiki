@@ -239,7 +239,7 @@ module load hpc-intel hpc-impi netcdf bacio w3nco g2 jasper png zlib
 **Set environmental variables**   
 `setenv PNG_LIB $PNG_ROOT/lib64/libpng.a`   
 `setenv Z_LIB $ZLIB_ROOT/lib/libz.a`   
-`setenv JASPER_LIB $JASPER_ROOT/lib64/libjasper.so`   
+`setenv JASPER_LIB $JASPER_ROOT/lib64/libjasper.a`   
 `setenv WWATCH3_NETCDF NC4`   
 `setenv NETCDF_CONFIG $NETCDF_ROOT/bin/nc-config`   
 **clone WW3**   
