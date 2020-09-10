@@ -10,7 +10,7 @@ This page is a collection of frequently asked questions from WW3 users and devel
 5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis)  
 6 - [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
 7 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
-8 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/Executing-heavy-serial-jobs)    
+8 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)    
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
