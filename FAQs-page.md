@@ -253,6 +253,8 @@ module load hpc-intel hpc-impi netcdf bacio w3nco g2 jasper png zlib
 `cp switch<user_defined> switch`   
 `./w3_make` or `./w3_automake`   
   
+
+
 ## Executing heavy serial jobs   
 Users might need to allocate a larger memory if a _segmentation fault_ occurs at model definition preparation step (ww3_grid) due to a large grid, preprocessing of field inputs (i.e. ww3_prnc), or postprocessing of model outputs (i.e. ww3_ounf/outf) due to a heavy out_grd.ww3.   
 In this case, it is recommended to use compute nodes instead of login nodes on HPC environments for serial executables.   
