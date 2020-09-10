@@ -9,7 +9,8 @@ This page is a collection of frequently asked questions from WW3 users and devel
 4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
 5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis)  
 6 - [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
-7 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)    
+7 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
+8 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/Executing-heavy-serial-jobs)    
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
@@ -252,3 +253,6 @@ module load hpc-intel hpc-impi netcdf bacio w3nco g2 jasper png zlib
 `cp switch<user_defined> switch`   
 `./w3_make` or `./w3_automake`   
   
+## Executing heavy serial jobs   
+Users might need to allocate a larger memory if a _segmentation fault_ occurs at model definition preparation step (ww3_grid) due to a large grid, preprocessing of field inputs (i.e. ww3_prnc), or postprocessing of model outputs (i.e. ww3_ounf/outf) due to a heavy out_grd.ww3.   
+In this case, it is recommended to use compute nodes instead of login nodes on HPC environments for serial executables.   
