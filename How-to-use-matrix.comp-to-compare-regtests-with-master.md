@@ -5,11 +5,11 @@
 First, you will want two different directories your "base" which is likely whatever branch you are working on and then a copy of the current master for your "comp".  For example this might be:
 
 <pre>
- git clone https://github.com/fork/WW3  ww3_master 
- cd ww3_master 
+ git clone https://github.com/fork/WW3  ww3_develop 
+ cd ww3_develop 
  sh model/bin/ww3_from_ftp.sh     # to get the binary regtest files needed 
  cd ../
- cp -r ww3_master ww3_branch 
+ cp -r ww3_develop ww3_branch 
  cd ww3_branch
  git checkout --track origin/branch   #where "branch" is the branch you are working on 
 </pre> 
