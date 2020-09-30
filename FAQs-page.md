@@ -211,9 +211,9 @@ It adds _libparmetis.a_ under `/path/to/your/parmetis/lib/` _libparmetis.a_
 2. Set the path to METIS_PATH in the environment.
 3. Compile all the required serial executable without PDLIB in the _switch_:    
 `cd WW3/model/bin`   
-`w3_make ww3_grid ww3_prnc ww3_bounc`...          
+`./w3_make ww3_grid ww3_prnc ww3_bounc`...          
 4. Add PDLIB to the _switch_ and compile _ww3_shel_ and _ww3_multi_     
-`w3_make ww3_shel ww3_multi`    
+`./w3_make ww3_shel ww3_multi`    
 
 ## For MACOSX with gfortran   
 **Compile gfortran**   
