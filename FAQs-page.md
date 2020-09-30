@@ -8,9 +8,10 @@ This page is a collection of frequently asked questions from WW3 users and devel
 3 - [How to add a new switch to the makefile](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-add-a-new-switch-to-makefile)    
 4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
 5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis)  
-6 - [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
-7 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
-8 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)    
+6 - [How to compile with PDLIB](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-compile-WW3-with-PDLIB)  
+7 - [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
+8 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
+9 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)    
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
@@ -205,6 +206,14 @@ It adds _libparmetis.a_ under `/path/to/your/parmetis/lib/` _libparmetis.a_
 **set the path to metis/parmetis**   
 `setenv METIS_PATH /path/to/your/parmetis`   
 
+## How to compile WW3 with PDLIB      
+1. Compile metis and parmetis libraries following [link](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis).   
+2. Set the path to METIS_PATH in the environment.
+3. Compile all the required serial executable without PDLIB in the _switch_:    
+`cd WW3/model/bin`   
+`w3_make ww3_grid ww3_prnc ww3_bounc`...          
+4. Add PDLIB to the _switch_ and compile _ww3_shel_ and _ww3_multi_     
+`w3_make ww3_shel ww3_multi`    
 
 ## For MACOSX with gfortran   
 **Compile gfortran**   
