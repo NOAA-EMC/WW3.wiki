@@ -281,7 +281,7 @@ The maximum allowable time step for spatial propagation is given by:
 `Δt=123766 * Δx * cosd(max(latitude))*f`   
 
 where _Δx_ is the resolution in degrees,_cosd(max(latitude))_ is the cosine of the maximum latitude in degrees
-and _f_ is the first frequency from ww3_grid.inp(nml)
+and _f_ is the first frequency from ww3_grid.inp(nml).
 
 The spatial time step should be chosen as an integer close to this number (no fraction of seconds). 
 
