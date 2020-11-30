@@ -12,6 +12,7 @@ This page is a collection of frequently asked questions from WW3 users and devel
 7 - [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
 8 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
 9 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)    
+10 - [CFL condition](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#CFL-condition)    
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
@@ -267,3 +268,20 @@ module load hpc-intel hpc-impi netcdf bacio w3nco g2 jasper png zlib
 ## Executing heavy serial jobs   
 Users might need to allocate a larger memory if a _`segmentation fault`_ occurs at model definition preparation step (ww3_grid) due to a large grid, preprocessing of field inputs (i.e. ww3_prnc), or postprocessing of model outputs (i.e. ww3_ounf/outf) due to a heavy out_grd.ww3.   
 In this case, it is recommended to use compute nodes instead of login nodes on HPC environments for serial executables.   
+
+## CFL condition 
+There are 4 timesteps for WW3 with explicit scheme:     
+**1- Global time step** (Should be a multiple of spatial time step).   
+**2- Spatial time step** (Should satisfy CFL).    
+**3- Spectral time step** (Should be a multiple of spatial time step).    
+**4- Minimum source term time step**.   
+
+The maximum allowable time step for spatial propagation is given by:    
+ 
+`Δt=123766 * Δx * cosd(max(latitude))*f`   
+
+where _Δx_ is the resolution in degrees,_cosd(max(latitude))_ is the cosine of the maximum latitude in degrees
+and _f_ is the first frequency from ww3_grid.inp(nml)
+
+The spatial time step should be chosen as an integer close to this number (no fraction of seconds). 
+
