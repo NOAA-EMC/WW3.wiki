@@ -291,7 +291,7 @@ The spatial time step should be chosen as an integer close to this number (no fr
 
 In order to compile ww3_grib, the following modules are required:    
 
-`bacio, w3nco, g2, jasper, png, zlib`   
+`bacio, w3nco, g2, jasper, png, zlib, hdf5, w3nco`   
 
 and   
 `setenv PNG_LIB $PNG_ROOT/lib64/libpng.a`   
