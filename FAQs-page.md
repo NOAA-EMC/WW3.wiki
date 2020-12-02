@@ -13,6 +13,7 @@ This page is a collection of frequently asked questions from WW3 users and devel
 8 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
 9 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)    
 10 - [CFL condition](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#CFL-condition)    
+11 - [ww3_grib compilation](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#ww3_grib-compilation)   
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
@@ -285,3 +286,16 @@ and `f` is the first frequency from ww3_grid.inp(nml).
 
 The spatial time step should be chosen as an integer close to this number (no fraction of seconds). 
 
+
+## ww3_grib compilation    
+
+In order to compile ww3_grib, the following modules are required:    
+
+`bacio, w3nco, g2, jasper, png, zlib`   
+
+and   
+`setenv PNG_LIB $PNG_ROOT/lib64/libpng.a`   
+`setenv Z_LIB $ZLIB_ROOT/lib/libz.a`   
+`setenv JASPER_LIB $JASPER_ROOT/lib64/libjasper.a`   
+  
+   
