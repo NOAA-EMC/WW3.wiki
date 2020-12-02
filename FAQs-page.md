@@ -291,11 +291,13 @@ The spatial time step should be chosen as an integer close to this number (no fr
 
 In order to compile ww3_grib, the following modules are required:    
 
-`bacio, w3nco, g2, jasper, png, zlib, hdf5, w3nco`   
+`netcdf, bacio, w3nco, g2, jasper, png, zlib, hdf5, w3nco`   
 
 and   
 `setenv PNG_LIB $PNG_ROOT/lib64/libpng.a`   
 `setenv Z_LIB $ZLIB_ROOT/lib/libz.a`   
 `setenv JASPER_LIB $JASPER_ROOT/lib64/libjasper.a`   
+`setenv WWATCH3_NETCDF NC4`   
+`setenv NETCDF_CONFIG $NETCDF/bin/nc-config`   
   
    
