@@ -197,7 +197,7 @@ load compiler and mpi libraries
 `setenv CFLAGS -fPIC`   
 `make config cc=mpiicc CXX=mpiicc prefix=</path/to/your/parmetis> | & tee config.out-rr`   
 `make install | & tee make-install.out-rr`   
-It adds _libparmetis.a_ under > `/path/to/your/parmetis/lib/` _libmetis.a_   
+It adds _libmetis.a_ under > `/path/to/your/parmetis/lib/`_libmetis.a_   
 **For Parmetis**   
 `module purge`   
 `module load intel impi`   
