@@ -240,13 +240,13 @@ hpc-stack uses a hierarchical module structure that starts with a generic hpc me
 
 **Load stack**   
 _Hera_   
-`module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/modulefiles/stack`    
+`module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack`    
 _orion_   
 `module use /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack`   
 **Load Modules**    
 Check the available hpc-modules    
 `module -r spider '.*hpc.*'`    
-Module load hpc    
+Module load hpc/1.1.0       
 module load hpc-intel hpc-impi netcdf bacio w3nco g2 jasper png zlib   
 **Set environmental variables**   
 `setenv PNG_LIB $PNG_ROOT/lib64/libpng.a`   
