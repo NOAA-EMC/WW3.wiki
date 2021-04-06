@@ -242,7 +242,7 @@ hpc-stack uses a hierarchical module structure that starts with a generic hpc me
 _Hera_   
 `module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/modulefiles/stack`    
 _orion_   
-`module use /apps/contrib/NCEP/libs/modulefiles/stack`   
+`module use /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack`   
 **Load Modules**    
 Check the available hpc-modules    
 `module -r spider '.*hpc.*'`    
