@@ -182,8 +182,15 @@ and then add in the list, such as:
 
 * Update w3_new with the new switch case.  Again, copy a template from the switch before adding to the list any routine that has the new switch. 
 
-## How to install netcdf
-
+## How to install netcdf     
+### Method 1 (aptitude)     
+* prerequisites     
+`apt install  gcc g++ gfortran build-essential`     
+* netcdf4 library     
+`apt install libhdf5-serial-dev libnetcdff-dev libnetcdf-dev`     
+* netcdf tool (ncview, nco)     
+`apt install netcdf-bin netcdf-doc ncview libudunits2-0 libgsl0-dev nco`     
+### Method 2 (scripts - not recommended)     
 The following scripts provide guidelines to install netcdf4 properly for use with WAVEWATCH III<sup>&reg;</sup> with given FORTRAN compilers:
 * [GNU netcdf installer](https://github.com/NOAA-EMC/WW3/wiki/files/install_netcdf4_gnu.sh.gz) (Download only)
 * [Intel netcdf installer](files/install_netcdf4_intel.sh.gz) (Download only)
