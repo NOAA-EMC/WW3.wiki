@@ -190,10 +190,11 @@ and then add in the list, such as:
 `apt install libhdf5-serial-dev libnetcdff-dev libnetcdf-dev`     
 * netcdf tool (ncview, nco)     
 `apt install netcdf-bin netcdf-doc ncview libudunits2-0 libgsl0-dev nco`     
-### Method 2 (scripts - recommended) 
-
-### Method 3 (scripts - not recommended)     
-The following scripts provide guidelines to install netcdf4 properly for use with WAVEWATCH III<sup>&reg;</sup> with given FORTRAN compilers:
+### Method 2 (scripts - recommended - no support available) 
+The following scripts provide guidelines to install netcdf4 on hpc environment properly for use with WAVEWATCH III<sup>&reg;</sup> with given FORTRAN compilers (Ifremer):
+* [netcdf installer](https://github.com/NOAA-EMC/WW3/wiki/files/install_netcdf.zip) (Download only)
+### Method 3 (scripts - not recommended - no support available)     
+The following scripts provide guidelines to install netcdf4 properly for use with WAVEWATCH III<sup>&reg;</sup> with given FORTRAN compilers (NCEP):
 * [GNU netcdf installer](https://github.com/NOAA-EMC/WW3/wiki/files/install_netcdf4_gnu.sh.gz) (Download only)
 * [Intel netcdf installer](files/install_netcdf4_intel.sh.gz) (Download only)
 
