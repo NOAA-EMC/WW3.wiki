@@ -215,7 +215,7 @@ The following regression tests are available under retests directory:
 | ww3_tp2.14 | Test for toy-model using OASIS coupler. |
 | ww3_tp2.15 | Test for space-time extremes parameters. |
 | ww3_tp2.16 | Test for two-dimensional SMC propagation with Arctic pole handling. |
-| ww3_tp2.17 | Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes. |
+| ww3_tp2.17 | Unstructured grid with Card Deck vs Domain Decomposition for Explicit vs Implicit schemes; grid integration (ww3_gint); grib2 outputs (ww3_grib). |
 | ww3_tp2.18 | Test for tidal constituents in ww3_prnc/ww3_prtide. |
 | ww3_tp2.19 | Unstructured grid with Domain Decomposition/Implicit schemes with Neumann Boundary Condition for Depth Breaking and Triad source terms (Boers 1996).  |
 | ww3_tp2.20 | Vegetation source term (Anderson and Smith 2012).  |
@@ -243,8 +243,8 @@ The following regression tests are available under retests directory:
 | mww3_test_06 | Tests for irregular grid(s) w/ ww3_multi. |
 | mww3_test_07 | Tests for unstructured grid(s) w/ ww3_multi. |
 | mww3_test_08 | Tests with wind and ice input. |
-| ww3_ufs1.1 | Tests for global 1deg grid w/ ww3_multi/ww3_multi_esmf; wind/current/ice inputs; ww3_grib outputs; restart/MPI task/thread reproducibility (ufs app). |
-| ww3_ufs1.2 | Tests for GFSv16 setup w/ ww3_multi/ww3_multi_esmf; wind/current/ice inputs; ww3_grib outputs; restart reproducibility (ufs app). |
+| ww3_ufs1.1 | Tests for global 1deg grid w/ ww3_multi/ww3_multi_esmf; wind/current/ice inputs; ww3_grib outputs; grid integration (ww3_gint); restart/MPI task/thread reproducibility (ufs app). |
+| ww3_ufs1.2 | Tests for GFSv16 setup w/ ww3_multi/ww3_multi_esmf; wind/current/ice inputs; ww3_grib outputs; grid integration (ww3_gint); restart reproducibility (ufs app). |
 
 
 The above tests are contained in directories with the indicated tags within the regtest directory. A description of each test is summarized in the  _**info**_ file and required materials are in the _**input**_ directories. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
