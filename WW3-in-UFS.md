@@ -2,8 +2,6 @@ WW3 is being used in multiple UFS models including the [ufs-weather-model](https
 
 (This is a work in progress, always feel free to submit issues) 
 
-## Quick Links to UFS information 
-
 # Frequently Asked Questions
 
 ## Which WW3 switch is used? 
@@ -14,7 +12,7 @@ model/esmf/switch
 
 model/ftn/wmesmfmd.ftn
 
-## How to port WW3 to a new machine to use in a UFS app? 
+## How to port WW3 to a new machine to use in a UFS model? 
 
 Here are two example commits of porting WW3 to new platforms: 
 
