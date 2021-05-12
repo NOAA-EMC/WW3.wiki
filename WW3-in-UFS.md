@@ -43,8 +43,10 @@ Currently, WW3 debug compiler flags cannot be triggered by top level build infor
 within cmplr.env and then scroll down to the debug option: 
 `  if [ ! -z "$(echo $cmplr | grep debug)" ] ; then`
 and uncomment the "if" parts so that you will get the compiler options: 
-`    optc="$optc -O0 -debug all -warn all -check all -check noarg_temp_created -fp-stack-check -heap-arrays -traceback -fpe0"`
-    `optl="$optl -O0 -traceback"`
+
+    optc="$optc -O0 -debug all -warn all -check all -check noarg_temp_created -fp-stack-check -heap-arrays -traceback -fpe0"
+    optl="$optl -O0 -traceback"`
+
 Or modify them as your needs arise. 
 
 Eventually, this will be streamlined so that a top-level debug option can be passed down from ufs-weather-model, however this is currently not possible. 
@@ -52,18 +54,24 @@ Eventually, this will be streamlined so that a top-level debug option can be pas
 ## How to turn on field dumps? 
 
 Activate the appropriate cpp flag in wmesmfmd.ftn, which are all by default disabled: 
-`#define TEST_WMESMFMD___disabled`
-`#define TEST_WMESMFMD_GETIMPORT___disabled`
-`#define TEST_WMESMFMD_SETEXPORT___disabled`
-`#define TEST_WMESMFMD_CREATEIMPGRID___disabled`
-`#define TEST_WMESMFMD_CREATEEXPGRID___disabled`
-`#define TEST_WMESMFMD_SETUPIMPBMSK___disabled`
-`#define TEST_WMESMFMD_CHARNK___disabled`
-`#define TEST_WMESMFMD_ROUGHL___disabled`
-`#define TEST_WMESMFMD_BOTCUR___disabled`
-`#define TEST_WMESMFMD_RADSTR2D___disabled`
-`#define TEST_WMESMFMD_STOKES3D___disabled`
-`#define TEST_WMESMFMD_PSTOKES___disabled`
+
+    #define TEST_WMESMFMD___disabled
+    #define TEST_WMESMFMD_GETIMPORT___disabled
+    #define TEST_WMESMFMD_SETEXPORT___disabled
+    #define TEST_WMESMFMD_CREATEIMPGRID___disabled
+    #define TEST_WMESMFMD_CREATEEXPGRID___disabled
+    #define TEST_WMESMFMD_SETUPIMPBMSK___disabled
+    #define TEST_WMESMFMD_CHARNK___disabled
+    #define TEST_WMESMFMD_ROUGHL___disabled
+    #define TEST_WMESMFMD_BOTCUR___disabled
+    #define TEST_WMESMFMD_RADSTR2D___disabled
+    #define TEST_WMESMFMD_STOKES3D___disabled
+    #define TEST_WMESMFMD_PSTOKES___disabled
+
+For example, to get field dumps for all export fields set: 
+
+    #define TEST_WMESMFMD_SETEXPORT
+
 
 ## Where to get additional timing information from WW3 cap?
 
