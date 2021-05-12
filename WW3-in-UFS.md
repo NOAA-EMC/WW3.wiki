@@ -73,9 +73,24 @@ For example, to get field dumps for all export fields set:
     #define TEST_WMESMFMD_SETEXPORT
 
 
-## Where to get additional timing information from WW3 cap?
+## Where to get additional WW3 specific timing information from WW3 cap?
+
+If print_esmf is set to true, for the wave PETS, at the end of the log files PET???.ESMF_LogFile, you will get the following timing information: 
+
+    20210323 165120.988 INFO             PET519 WAV: wtime:                timer     count          time
+    20210323 165120.988 INFO             PET519 WAV: wtime:         InitializeP0         1  0.137806E-03
+    20210323 165120.988 INFO             PET519 WAV: wtime:         InitializeP1         1  0.118056E+01
+    20210323 165120.988 INFO             PET519 WAV: wtime:         InitializeP3         1  0.187102E+00
+    20210323 165120.988 INFO             PET519 WAV: wtime:       DataInitialize         2  0.713091E-01
+    20210323 165120.988 INFO             PET519 WAV: wtime:         ModelAdvance        96  0.700550E+03
+    20210323 165120.988 INFO             PET519 WAV: wtime:             Finalize         1  0.577927E-03
+    20210323 165120.988 INFO             PET519 WAV: wtime:            GetImport        97  0.506196E+01
+    20210323 165120.988 INFO             PET519 WAV: wtime:            SetExport        97  0.174132E+02
+    20210323 165120.988 INFO             PET519 WAV: wtime:          FieldGather       485  0.484256E+01
+    20210323 165120.988 INFO             PET519 WAV: wtime:            FieldFill       691  0.661621E-01
 
 
+(For information about using ESMF profiling tools in ufs-weather-model please see: https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers#profiling-timing-across-components) 
 
 
 ## Where to find information about cap in manual?
