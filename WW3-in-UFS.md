@@ -1,6 +1,6 @@
-WW3 is being used in multiple UFS applications including the weather, coastal and S2S.  The following information is intended to help developers and users of UFS.  
+WW3 is being used in multiple UFS models including the [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model), coastal and HAFS.  The following information is intended to help developers and users of UFS.  
 
-(As of now this is a work in progress) 
+(This is a work in progress, always feel free to submit issues) 
 
 ## Quick Links to UFS information 
 
@@ -95,4 +95,4 @@ If print_esmf is set to true, for the wave PETS, at the end of the log files PET
 
 ## Where to find information about cap in manual?
 
-
+The manual for the last public release can be found here: https://github.com/NOAA-EMC/WW3/wiki/Tech-Docs or you can build the latest version of the manual from the manual directory.  See the section in the appendix titled "Coupling with NUOPC".
