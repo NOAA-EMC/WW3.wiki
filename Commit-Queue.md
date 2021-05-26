@@ -9,4 +9,4 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | 05/24 | Ready | - |
 | NCEP (Mark) | [#370](https://github.com/NOAA-EMC/WW3/pull/370) | 05/26 | Ready | porting |
 | NCEP (Ali) | [#368](https://github.com/NOAA-EMC/WW3/pull/368) | 05/28 | Ready | - |
-| UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 05/29 | Ready | SMC |
+| UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 05/29 | Draft PR | SMC |
