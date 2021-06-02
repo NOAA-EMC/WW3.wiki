@@ -25,3 +25,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Jessica)| [#387](https://github.com/NOAA-EMC/WW3/pull/387) | - | - | w3gridmd |
 | NCEP (Jessica)| [#388](https://github.com/NOAA-EMC/WW3/pull/388) | - | - | OMPX |
 | NCEP (Jessica)| [#389](https://github.com/NOAA-EMC/WW3/pull/389) | - | - | DUM |
+| Ifremer| [#394](https://github.com/NOAA-EMC/WW3/pull/394) | - | - | prtide |
+| UKMET| [#395](https://github.com/NOAA-EMC/WW3/pull/395) | - | - | restart warning |
+| NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | - | - | CMEPS |
