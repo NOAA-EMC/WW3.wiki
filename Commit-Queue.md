@@ -26,7 +26,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | - | - | CMEPS |
 
 
-Code Clean up (see [project](https://github.com/NOAA-EMC/WW3/projects/1)
+Code Clean up (see [project](https://github.com/NOAA-EMC/WW3/projects/1))
 
 These can be merged as we go: 
 
