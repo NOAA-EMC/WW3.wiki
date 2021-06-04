@@ -6,16 +6,19 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | UKMET | [#285](https://github.com/NOAA-EMC/WW3/pull/285) | 05/18 | Merged | coupling |
 | UKMET | [#305](https://github.com/NOAA-EMC/WW3/pull/305) | 05/20 | Merged | netcdf updates |
 | Steven | [#362](https://github.com/NOAA-EMC/WW3/pull/362) | 05/22 | Merged | ww3_grid |
-| NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | - | In Review, needs changes | - |
 | NCEP (Mark) | [#370](https://github.com/NOAA-EMC/WW3/pull/370) | 05/26 | Merged | porting |
-| NCEP (Ali) | [#368](https://github.com/NOAA-EMC/WW3/pull/368) | - | closed without merge | closed |
 | UMel | [#381](https://github.com/NOAA-EMC/WW3/pull/381) | 6/3 | Merged | bug fix in w3src6md |
-| UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | - | Draft PR | SMC |
-| UMel | [#382](https://github.com/NOAA-EMC/WW3/pull/382) | 6/5 | testing | IC5 |
 | NCEP (Jessica)| [#387](https://github.com/NOAA-EMC/WW3/pull/387) | 6/3 | Merged | w3gridmd |
+| UMel | [#382](https://github.com/NOAA-EMC/WW3/pull/382) | 6/5 | testing | IC5 |
 | Ifremer| [#394](https://github.com/NOAA-EMC/WW3/pull/394) | 6/8 | In Review | prtide |
 | UKMET| [#395](https://github.com/NOAA-EMC/WW3/pull/395) | 6/9 | Reviewed, Ready for final testing | restart warning |
 | NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | 6/11 | Ready for review | CMEPS |
+| NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | - | In Review, needs changes | - |
+| UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | - | Draft PR | SMC |
+| NCEP (Ali) | [#368](https://github.com/NOAA-EMC/WW3/pull/368) | - | closed without merge | closed |
+
+
+
 
 UKMET Staging branch, list of PRs: 
 
