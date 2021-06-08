@@ -9,10 +9,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Mark) | [#370](https://github.com/NOAA-EMC/WW3/pull/370) | 05/26 | Merged | porting |
 | UMel | [#381](https://github.com/NOAA-EMC/WW3/pull/381) | 6/3 | Merged | bug fix in w3src6md |
 | NCEP (Jessica)| [#387](https://github.com/NOAA-EMC/WW3/pull/387) | 6/3 | Merged | w3gridmd |
-| UMel | [#382](https://github.com/NOAA-EMC/WW3/pull/382) | 6/5 | testing | IC5 |
+| UMel | [#382](https://github.com/NOAA-EMC/WW3/pull/382) | 6/5 | Merged | IC5 |
 | Ifremer| [#394](https://github.com/NOAA-EMC/WW3/pull/394) | 6/8 | In Review | prtide |
-| UKMET| [#395](https://github.com/NOAA-EMC/WW3/pull/395) | 6/9 | Reviewed, Ready for final testing | restart warning |
-| NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | 6/11 | Ready for review | CMEPS |
+| UKMET| [#395](https://github.com/NOAA-EMC/WW3/pull/395) | 6/9 | Merged | restart warning |
+| NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | 6/11 | Ready for review/testing | CMEPS |
 | NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | - | In Review, needs changes | - |
 | UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | - | Draft PR | SMC |
 | NCEP (Ali) | [#368](https://github.com/NOAA-EMC/WW3/pull/368) | - | closed without merge | closed |
