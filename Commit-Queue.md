@@ -43,6 +43,7 @@ These can be merged as we go:
 | NCEP (Jessica)| [#384](https://github.com/NOAA-EMC/WW3/pull/384) | 6/10 | merged | Remove NCC switch  |
 | NCEP (Jessica)| [#386](https://github.com/NOAA-EMC/WW3/pull/386) | 6/11 | Final testing now, Ali is reviewing  | Remove NEC/C90 switches |
 | NCEP (Jessica)| [#388](https://github.com/NOAA-EMC/WW3/pull/388) | - | Needs Review & Final Testing | Remove OMPX switch |
+| NCEP (Jessica)| [#406](https://github.com/NOAA-EMC/WW3/pull/406) | - | Needs Review & Final Testing | Remove NCEP1 switch (grib1)  |
 
 
 These should wait until we are ready for the major changes.  They will be more impactful changes. 
