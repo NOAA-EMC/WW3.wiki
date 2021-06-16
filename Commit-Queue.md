@@ -45,7 +45,7 @@ These can be merged as we go:
 | NCEP (Jessica)| [#388](https://github.com/NOAA-EMC/WW3/pull/388) | 6/11 | Merged  | Remove OMPX switch |
 | NCEP (Jessica)| [#406](https://github.com/NOAA-EMC/WW3/pull/406) | 6/14 | Merged | Remove NCEP1 switch (grib1)  |
 | NCEP (Jessica)| [#409](https://github.com/NOAA-EMC/WW3/pull/409) | 6/14 | Merged | General Clean-up  |
-| NCEP (Jessica)| [#410](https://github.com/NOAA-EMC/WW3/pull/410) | 6/15 | in review and testing | Remove NetCDFv3 support  |
+| NCEP (Jessica)| [#410](https://github.com/NOAA-EMC/WW3/pull/410) | 6/15 | Merged | Remove NetCDFv3 support  |
 
 These should wait until we are ready for the major changes.  They will be more impactful changes. 
 
