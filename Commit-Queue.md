@@ -16,9 +16,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | - | In Review, needs changes | - |
 | UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | - | testing | SMC |
 | NCEP (Ali) | [#368](https://github.com/NOAA-EMC/WW3/pull/368) | - | closed without merge | closed |
-| UMel | [#401](https://github.com/NOAA-EMC/WW3/pull/401) | - | - | GINT |
+| UMel | [#401](https://github.com/NOAA-EMC/WW3/pull/401) | 6/20 | Merged | GINT |
 | UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | - | - | NL5 |
-| NCEP (Ali) | [#413](https://github.com/NOAA-EMC/WW3/pull/413) | - | - | rename aux to tools |
+| NCEP (Ali) | [#413](https://github.com/NOAA-EMC/WW3/pull/413) | - | testing | rename aux to tools |
 
 UKMET Staging branch, list of PRs: 
 
@@ -51,7 +51,7 @@ These should wait until we are ready for the major changes.  They will be more i
 
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| NCEP (Jessica)| [#411](https://github.com/NOAA-EMC/WW3/pull/411) | - | Needs Review & Final Testing | Remove NC4 support (requires [#410](https://github.com/NOAA-EMC/WW3/pull/410))  |
+| NCEP (Jessica)| [#411](https://github.com/NOAA-EMC/WW3/pull/411) | testing | Needs Review & Final Testing | Remove NC4 support (requires [#410](https://github.com/NOAA-EMC/WW3/pull/410))  |
 | NCEP (Jessica)| [#389](https://github.com/NOAA-EMC/WW3/pull/389) | - | Switches need updating, Needs review and final testing | Remove DUM switch |
 | NCEP (Jessica)| [#408](https://github.com/NOAA-EMC/WW3/pull/408) | - | Switches need updating, Needs review and final testing | Remove XX0/XXX |
 | NCEP (Jessica)| [#414](https://github.com/NOAA-EMC/WW3/pull/414) | - | Switches need updating, Needs review and final testing | Remove experimental switches |
