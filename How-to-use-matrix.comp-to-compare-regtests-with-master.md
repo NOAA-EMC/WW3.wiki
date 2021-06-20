@@ -44,7 +44,6 @@ mww3_test_07/work_PR3_UQ                     (3 files differ) on NOAA HPC with i
 ww3_tp2.7/work_ST0                     (1 files differ)
 ww3_ts4/work_ug_MPI                     (1 files differ)
 ww3_tp2.10/work_MPI_OMPH                     (7 files differ) on NOAA HPC with intel
-ww3_tp2.18/work_TIDE_MPI                     (1 files differ)
 </pre>
 Note, there are currently a few more regtests that should be added to this list see issues. 
 
