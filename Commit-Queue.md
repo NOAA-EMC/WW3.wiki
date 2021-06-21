@@ -18,7 +18,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ali) | [#368](https://github.com/NOAA-EMC/WW3/pull/368) | - | closed without merge | closed |
 | UMel | [#401](https://github.com/NOAA-EMC/WW3/pull/401) | 6/20 | Merged | GINT |
 | UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | - | - | NL5 |
-| NCEP (Ali) | [#413](https://github.com/NOAA-EMC/WW3/pull/413) | - | testing | rename aux to tools |
+| NCEP (Ali) | [#413](https://github.com/NOAA-EMC/WW3/pull/413) | - | Merged | rename aux to tools |
 
 UKMET Staging branch, list of PRs: 
 
