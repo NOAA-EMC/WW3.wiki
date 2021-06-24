@@ -15,7 +15,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ali) | [#368](https://github.com/NOAA-EMC/WW3/pull/368) | - | closed without merge | closed |
 | UMel | [#401](https://github.com/NOAA-EMC/WW3/pull/401) | 6/20 | Merged | GINT |
 | NCEP (Ali) | [#413](https://github.com/NOAA-EMC/WW3/pull/413) | - | Merged | rename aux to tools |
-| NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | 6/25 | In Review, needs changes | - |
+| NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | 6/25 | final Review | - |
 | UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | 6/28 | - | NL5 |
 | UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 6/29 | testing | SMC |
 | NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | - | Needs Review and ufs testing | CMEPS |
