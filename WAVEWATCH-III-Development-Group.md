@@ -3,14 +3,14 @@
 The development of WAVEWATCH III relies on the efforts of a team of developers that have worked tirelessly to make this an effective community tool. With the expansion of physical and numerical parameterizations available, the list of contributors to this model keeps growing. The development group consists of a core group of developers that are involved in overall code development, debugging and optimization as well as a larger group that has either made or continues to make contributions to physics packages and numerics. The following is a list of contributors (both past and present) of this development group (in alphabetic order as seen in the manual):
 
 
-* **Abdolali, Ali** (UCAR at NOAA/NCEP/EMC, USA) 
+* **Abdolali, Ali** (IMSG at NOAA/NCEP/EMC, USA) 
   Unstructured grids, Prallelization efficiency, Wave-Surge coupling, General code development support and code management for WAVEWATCH III.
 
 * **Accensi, Mickael** (LOPS, France) 
   NetCDF for input and output (ww3\_prnc, ww3\_bounc, ww3\_ounf, ww3\_ounp, ww3\_trnc), namelist input files, OASIS coupling, installing and compiling environment, and general code development support.
 
 * **Alves, Jose-Henrique** (SRG at NOAA/NCEP/EMC, USA) 
-  Shallow water physics packages, development of space-time wave-height extremes approach, General code development support and code management for WAVEWATCH III.
+  Shallow water physics packages, development of space-time wave-height extremes approach.
 
 * **Ardhuin, Fabrice** (LOPS, France, previously at SHOM) 
   Various parameterization packages (ST3, ST4, BS1, BT4, IG1, REF1, IS2...), interface with unstructured grid schemes, tidal analysis, and some I/O aspects (estimation of fluxes, adaptation of NetCDF). 
