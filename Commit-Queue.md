@@ -16,7 +16,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | UMel | [#401](https://github.com/NOAA-EMC/WW3/pull/401) | 6/20 | Merged | GINT |
 | NCEP (Ali) | [#413](https://github.com/NOAA-EMC/WW3/pull/413) | 6/21 | Merged | rename aux to tools |
 | NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | 6/24 | Merged | UFS/GRIB |
-| NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | 7/13  | tested/ready  | CMEPS |
+| NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | 7/13  | Merged  | CMEPS |
+| NCEP (Ali) | [#416](https://github.com/NOAA-EMC/WW3/pull/416) | 7/14 | Merged | PR template |
 | UKMET | [#419](https://github.com/NOAA-EMC/WW3/pull/419) | 7/15  | testing  | From UKMet Staging branch, details below |
 | UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | 7/17 | tested | NL5 |
 | UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 7/18 | testing | SMC |
