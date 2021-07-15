@@ -18,9 +18,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ali) | [#350](https://github.com/NOAA-EMC/WW3/pull/350) | 6/24 | Merged | UFS/GRIB |
 | NCEP (Ufuk)| [#396](https://github.com/NOAA-EMC/WW3/pull/396) | 7/14  | Merged  | CMEPS |
 | NCEP (Ali) | [#416](https://github.com/NOAA-EMC/WW3/pull/416) | 7/14 | Merged | PR template |
+| UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | 7/15 | Merged | NL5 |
 | UKMET | [#432](https://github.com/NOAA-EMC/WW3/pull/432) | 7/15  | testing  | zero corner |
-| UKMET | [#419](https://github.com/NOAA-EMC/WW3/pull/419) | 7/15  | testing  | From UKMet Staging branch, details below |
-| UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | 7/17 | tested | NL5 |
+| UKMET | [#419](https://github.com/NOAA-EMC/WW3/pull/419) | 7/16  | testing  | From UKMet Staging branch, details below |
 | UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 7/18 | testing | SMC |
 | UKMET | [#427](https://github.com/NOAA-EMC/WW3/pull/427) | 7/19 | testing | fix for #417 |
 
