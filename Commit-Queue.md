@@ -20,7 +20,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ali) | [#416](https://github.com/NOAA-EMC/WW3/pull/416) | 7/14 | Merged | PR template |
 | UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | 7/15 | Merged | NL5 |
 | UKMET | [#432](https://github.com/NOAA-EMC/WW3/pull/432) | 7/15  | Merged  | zero corner |
-| UKMET | [#419](https://github.com/NOAA-EMC/WW3/pull/419) | 7/16  | testing  | From UKMet Staging branch, details below |
+| UKMET | [#419](https://github.com/NOAA-EMC/WW3/pull/419) | 7/16  | Merged  | From UKMet Staging branch, details below |
 | UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 7/18 | testing | SMC |
 | UKMET | [#427](https://github.com/NOAA-EMC/WW3/pull/427) | 7/19 | testing | fix for #417 |
 
@@ -30,14 +30,14 @@ UKMET Staging branch, list of PRs:
 
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| UKMET | [ukmo-waves #27](https://github.com/ukmo-waves/WW3/pull/27) | - | testing | staging (Fb restart warnings)|
-| UKMET | [ukmo-waves #26](https://github.com/ukmo-waves/WW3/pull/26) | - | testing | staging (fix for #390)|
-| UKMET | [ukmo-waves #25](https://github.com/ukmo-waves/WW3/pull/25) | - | testing | staging (WW3_OUNF)|
-| UKMET | [ukmo-waves #24](https://github.com/ukmo-waves/WW3/pull/24) | - | testing | staging (ICE Coupling)|
-| UKMET | [ukmo-waves #23](https://github.com/ukmo-waves/WW3/pull/23) | - | testing | staging (Fix incorrect allocation of ACTION array)|
-| UKMET | [ukmo-waves #22](https://github.com/ukmo-waves/WW3/pull/22) | - | testing | staging (Fix for #377)|
-| UKMET | [ukmo-waves #21](https://github.com/ukmo-waves/WW3/pull/21) | - | testing | staging (Add support for Intel compiler on Cray XC enhancement)|
-| UKMET | [ukmo-waves #20](https://github.com/ukmo-waves/WW3/pull/20) | - | testing | staging (Support for Application Level Placement Scheduler (ALPS))|
+| UKMET | [ukmo-waves #27](https://github.com/ukmo-waves/WW3/pull/27) | - | Merged | staging (Fb restart warnings)|
+| UKMET | [ukmo-waves #26](https://github.com/ukmo-waves/WW3/pull/26) | - | Merged | staging (fix for #390)|
+| UKMET | [ukmo-waves #25](https://github.com/ukmo-waves/WW3/pull/25) | - | Merged | staging (WW3_OUNF)|
+| UKMET | [ukmo-waves #24](https://github.com/ukmo-waves/WW3/pull/24) | - | Merged | staging (ICE Coupling)|
+| UKMET | [ukmo-waves #23](https://github.com/ukmo-waves/WW3/pull/23) | - | Merged | staging (Fix incorrect allocation of ACTION array)|
+| UKMET | [ukmo-waves #22](https://github.com/ukmo-waves/WW3/pull/22) | - | Merged | staging (Fix for #377)|
+| UKMET | [ukmo-waves #21](https://github.com/ukmo-waves/WW3/pull/21) | - | Merged | staging (Add support for Intel compiler on Cray XC enhancement)|
+| UKMET | [ukmo-waves #20](https://github.com/ukmo-waves/WW3/pull/20) | - | Merged | staging (Support for Application Level Placement Scheduler (ALPS))|
 
 
 Code Clean up (see [project](https://github.com/NOAA-EMC/WW3/projects/1))
