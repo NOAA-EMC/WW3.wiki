@@ -21,9 +21,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | UMel | [#412](https://github.com/NOAA-EMC/WW3/pull/412) | 7/15 | Merged | NL5 |
 | UKMET | [#432](https://github.com/NOAA-EMC/WW3/pull/432) | 7/15  | Merged  | zero corner |
 | UKMET | [#419](https://github.com/NOAA-EMC/WW3/pull/419) | 7/16  | Merged  | From UKMet Staging branch, details below |
-| UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 7/29 | Merged | SMC |
-| UKMET | [#427](https://github.com/NOAA-EMC/WW3/pull/427) | 7/29 | Merged | fix for #417 |
-| Steven | [#433](https://github.com/NOAA-EMC/WW3/pull/433) | - | - | fix PGI |
+| UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 7/28 | Merged | SMC |
+| UKMET | [#427](https://github.com/NOAA-EMC/WW3/pull/427) | 7/28 | Merged | fix for #417 |
+| Steven | [#433](https://github.com/NOAA-EMC/WW3/pull/433) | 7/29 | testing | fix PGI |
 | UKMET | [#436](https://github.com/NOAA-EMC/WW3/pull/436) | - | - | NetCDF compression |
 | UKMET | [#437](https://github.com/NOAA-EMC/WW3/pull/437) | -| - | SMC regridding |
 
