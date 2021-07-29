@@ -36,14 +36,15 @@ The output will be two files "matrixCompFull.out" and "matrixCompSummary.out" wh
 mww3_test_03/./work_PR2_UQ_MPI_d2                     (8 files differ)
 mww3_test_03/./work_PR2_UNO_MPI_d2                     (8 files differ)
 mww3_test_03/./work_PR3_UQ_MPI_d2_c                     (8 files differ)
+mww3_test_03/./work_PR3_UNO_MPI_e                     (1 files differ)
 mww3_test_03/./work_PR3_UQ_MPI_d2                     (8 files differ)
 mww3_test_03/./work_PR3_UNO_MPI_d2_c                     (9 files differ)
 mww3_test_03/./work_PR1_MPI_d2                     (9 files differ)
 mww3_test_03/./work_PR3_UNO_MPI_d2                     (9 files differ)
+mww3_test_03/./work_PR3_UNO_MPI_e_c                     (1 files differ)
+mww3_test_03/./work_PR3_UQ_MPI_e                     (1 files differ)
 mww3_test_07/./work_PR3_UQ                     (3 files differ) on NOAA HPC with intel
 ww3_tp2.10/./work_MPI_OMPH                     (7 files differ) on NOAA HPC with intel
-ww3_tp2.15/./work_5km                     (1 files differ) wind.ww3 on NOAA HPC with intel
-ww3_tp2.15/./work_MPI_5km                     (1 files differ) wind.ww3 on NOAA HPC with intel
 </pre>
 
 The issue with the mww3_test_03 grid set d2 is described in Issue [#144](https://github.com/NOAA-EMC/WW3/issues/144)
