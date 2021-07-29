@@ -23,7 +23,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | UKMET | [#419](https://github.com/NOAA-EMC/WW3/pull/419) | 7/16  | Merged  | From UKMet Staging branch, details below |
 | UKMET | [#372](https://github.com/NOAA-EMC/WW3/pull/372) | 7/28 | Merged | SMC |
 | UKMET | [#427](https://github.com/NOAA-EMC/WW3/pull/427) | 7/28 | Merged | fix for #417 |
-| Steven | [#433](https://github.com/NOAA-EMC/WW3/pull/433) | 7/29 | testing | fix PGI |
+| Steven | [#433](https://github.com/NOAA-EMC/WW3/pull/433) | 7/29 | Merged | fix PGI |
 | UKMET | [#436](https://github.com/NOAA-EMC/WW3/pull/436) | - | - | NetCDF compression |
 | UKMET | [#437](https://github.com/NOAA-EMC/WW3/pull/437) | -| - | SMC regridding |
 
@@ -50,7 +50,7 @@ These can be merged as we go:
 
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| NCEP (Jessica)| [#384](https://github.com/NOAA-EMC/WW3/pull/384) | 6/10 | merged | Remove NCC switch  |
+| NCEP (Jessica)| [#384](https://github.com/NOAA-EMC/WW3/pull/384) | 6/10 | Merged | Remove NCC switch  |
 | NCEP (Jessica)| [#386](https://github.com/NOAA-EMC/WW3/pull/386) | 6/11 | Merged  | Remove NEC/C90 switches |
 | NCEP (Jessica)| [#388](https://github.com/NOAA-EMC/WW3/pull/388) | 6/11 | Merged  | Remove OMPX switch |
 | NCEP (Jessica)| [#406](https://github.com/NOAA-EMC/WW3/pull/406) | 6/14 | Merged | Remove NCEP1 switch (grib1)  |
