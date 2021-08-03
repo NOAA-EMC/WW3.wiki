@@ -27,7 +27,7 @@ These should wait until we are ready for the major changes.  They will be more i
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | NCEP (Jessica)| [#411](https://github.com/NOAA-EMC/WW3/pull/411) | 8/2 | Merged | Remove NC4 support (requires [#410](https://github.com/NOAA-EMC/WW3/pull/410))  |
-| NCEP (Jessica)| [#389](https://github.com/NOAA-EMC/WW3/pull/389) | - | Switches need updating, Needs review and final testing | Remove DUM switch |
+| NCEP (Jessica)| [#389](https://github.com/NOAA-EMC/WW3/pull/389) | - |  Needs review and final testing | Remove DUM switch |
 | NCEP (Jessica)| [#408](https://github.com/NOAA-EMC/WW3/pull/408) | - | Switches need updating, Needs review and final testing | Remove XX0/XXX |
 | NCEP (Jessica)| [#414](https://github.com/NOAA-EMC/WW3/pull/414) | - | Switches need updating, Needs review and final testing | Remove experimental switches |
 
