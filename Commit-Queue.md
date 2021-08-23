@@ -2,6 +2,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
+| NCEP (Ali) | [#447](https://github.com/NOAA-EMC/WW3/pull/447) | 08/23 | testing | GEFSv12 |
 | UKMET | [#444](https://github.com/NOAA-EMC/WW3/pull/444) | - | ready to be tested | staging |
 | NCEP (UFUK) | [#438](https://github.com/NOAA-EMC/WW3/pull/438) | - | ready to be tested | fix for missing grid corner coordinates |
 
@@ -29,5 +30,5 @@ These should wait until we are ready for the major changes.  They will be more i
 | NCEP (Jessica)| [#411](https://github.com/NOAA-EMC/WW3/pull/411) | 8/2 | Merged | Remove NC4 support (requires [#410](https://github.com/NOAA-EMC/WW3/pull/410))  |
 | NCEP (Jessica)| [#389](https://github.com/NOAA-EMC/WW3/pull/389) | 8/4 |  Merged | Remove DUM switch |
 | NCEP (Jessica)| [#408](https://github.com/NOAA-EMC/WW3/pull/408) | 8/6 | Merged | Remove XX0/XXX |
-| NCEP (Jessica)| [#414](https://github.com/NOAA-EMC/WW3/pull/414) | - | testing | Remove experimental switches |
+| NCEP (Jessica)| [#414](https://github.com/NOAA-EMC/WW3/pull/414) | 8/20 | Merged | Remove experimental switches |
 
