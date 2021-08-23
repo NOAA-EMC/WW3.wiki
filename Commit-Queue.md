@@ -2,7 +2,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| NCEP (Ali) | [#447](https://github.com/NOAA-EMC/WW3/pull/447) | 08/23 | testing | GEFSv12 |
+| NCEP (Ali) | [#447](https://github.com/NOAA-EMC/WW3/pull/447) | 08/23 | Merged | GEFSv12 |
 | UKMET | [#444](https://github.com/NOAA-EMC/WW3/pull/444) | - | ready to be tested | staging |
 | NCEP (UFUK) | [#438](https://github.com/NOAA-EMC/WW3/pull/438) | - | ready to be tested | fix for missing grid corner coordinates |
 
