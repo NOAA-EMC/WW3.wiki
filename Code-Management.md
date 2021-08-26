@@ -52,7 +52,7 @@ but in general, we will strongly discourage any additional general GOTOs as if y
 The version number update is performed by the authoritative repository code manager. The following is the checklist of tasks when updating the version number. 
 
 1. Update any subroutine 7.XX (7.xx, 7.XY, X.YZ, etc.) to correct version number 
-1. Update version number in guide/guide.tex, manual/defs.tex, manual/intro/about.tex
+1. Update version number in manual/defs.tex and manual/intro/about.tex
 1. Update version number in w3initmd.ftn (WWVER)
 1. Commit message (with correct version number) "master: Updated version number to 7.XX"
 1. Send email update to ncep.list.wwatch3.discussion-group@lstsrv.ncep.noaa.gov
