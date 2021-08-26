@@ -28,7 +28,7 @@ For more detailed information:
 
 **v 2.22**   
 
-* First official public release
+First official public release      
 * single grid model
 * underpinning of the numerical scheme set
 * Modular Fortran 90 with MPI and OPENMP formulation
@@ -39,7 +39,7 @@ For more detailed information:
 
 **v 3.14**
 
-* Second release in 2007
+Second release in 2007    
 * Model expanded to two–way nested mosaic system with multiple grids
 * Linear growth term
 * Depth limited wave breaking
@@ -47,7 +47,7 @@ For more detailed information:
 
 **v 4.18**    
 
-* Third public release (March 19 2014)
+Third public release (March 19 2014)       
 * Code development now by an international team of developers (svn) 
 * Multiple grids formulation expanded to include curvilinear grids, unstructured grids and SMC grids 
 * Ardhuin et al physics package
@@ -63,7 +63,7 @@ For more detailed information:
    
 **v 5.16**      
   
-* Fourth public release (October 31, 2016)
+Fourth public release (October 31, 2016)       
 * Sea-ice scattering and creep dissipation added  Optimization and updates to IC3 and IC2
 * Capability to handle cpp macros
 * Updates to SMC grid time, OpenMP and hybrid OpenMP/MPI
@@ -77,7 +77,7 @@ For more detailed information:
 
 **v 6.07**    
 
-* Fifth public release (April 2019)
+Fifth public release (April 2019)        
 * Enhanced Stokes drift computation options
 * New module for ESMF interface
 * Capability to update restart file’s total energy based on independent significant wave height analysis
