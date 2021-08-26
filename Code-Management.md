@@ -54,9 +54,8 @@ The version number update is performed by the authoritative repository code mana
 1. Update any subroutine 7.XX (7.xx, 7.XY, X.YZ, etc.) to correct version number 
 1. Update version number in manual/defs.tex and manual/intro/about.tex
 1. Update version number in w3initmd.ftn (WWVER)
-1. Commit message (with correct version number) "master: Updated version number to 7.XX"
-1. Send email update to ncep.list.wwatch3.discussion-group@lstsrv.ncep.noaa.gov
-1. Update Roadmap/milestones page with version number (not sure what the github equivalent for this is)  
+1. Commit message (with correct version number) "Updated version number to 7.XX"
+1. Update milestones page with version number   
 1. Update front github page (or anywhere else we are keeping track of the github number, not sure what this is yet)
 
 
