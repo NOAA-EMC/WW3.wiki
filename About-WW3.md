@@ -95,8 +95,19 @@ For more detailed information:
 * Option for fixed-filename output in ww3_ounf
 * Generalization of comp/link scriptsGeneralization of comp/link scripts
 * Checkpointing
-* Memory localization
-* Wave partition data assimilation
-* MPI post processing
-* Complete namelist feature in all codes
+* Major code clean up
+* CMEPS mediator compatibility in WW3 for HAFS application
+* ww3_ounf revisions for improved CF-netCDF compliance and extensibility
+* Extend parameter set for OASIS-NEMO coupled model systems
+* Specify output boundary conditions to rotated grids
+* CFL on boundary condition for unstructured mesh
+* Tide update and MPI implementation
+* Change version reporting in codes to date string
+* Second restart file stream for checkpointing
+* Interpolate internally winds to curvilinear subgrids
+* IS2 update default parameterization
+* Reading wind from restart
+* ST4 inclusion of Romero Dissipation
+* Add options for wind-sea and swell component data assimilation to ww3_uprstr
+
 
