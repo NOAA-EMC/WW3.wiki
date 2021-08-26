@@ -48,7 +48,7 @@ The second release in 2007
 
 **v 4.18**    
 
-The third public release (March 19 2014),       
+The third public release (March 19 2014)       
 * Code development now by an international team of developers (svn), 
 * Multiple grids formulation expanded to include curvilinear grids, unstructured grids and SMC grids, 
 * Ardhuin et al physics package,
@@ -95,7 +95,6 @@ The fifth public release (April 2019)
 * Transition to open development using GitHub,
 * Option for fixed-filename output in ww3_ounf,
 * Generalization of comp/link scriptsGeneralization of comp/link scripts,
-* Checkpointing,
 * Major code clean up,
 * CMEPS mediator compatibility in WW3 for HAFS application,
 * ww3_ounf revisions for improved CF-netCDF compliance and extensibility,
