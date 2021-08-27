@@ -90,24 +90,25 @@ The fifth public release (April 2019)
 
 **WAVEWATCH III® current development**    
 
-**v 7.01**    
-
-* Transition to open development using GitHub,
-* Option for fixed-filename output in ww3_ounf,
-* Generalization of comp/link scriptsGeneralization of comp/link scripts,
-* Major code clean up,
-* CMEPS mediator compatibility in WW3 for HAFS application,
-* ww3_ounf revisions for improved CF-netCDF compliance and extensibility,
-* Extend parameter set for OASIS-NEMO coupled model systems,
-* Specify output boundary conditions to rotated grids,
-* CFL on boundary condition for unstructured mesh,
-* Tide update and MPI implementation,
-* Change version reporting in codes to date string,
-* Second restart file stream for checkpointing,
-* Interpolate internally winds to curvilinear subgrids,
-* IS2 update default parameterization,
-* Reading wind from restart,
-* ST4 inclusion of Romero Dissipation,
-* Add options for wind-sea and swell component data assimilation to ww3_uprstr
+* 7.01 Reading wind from restart:
+Adds option for reading/writing wind in restart file via WRST switch.
+* 7.02 Interpolate internally winds to curvilinear subgrids:
+Adds capability to interpolate inputs to curvilinear subgrid in multi-grid.
+* 7.03 Second restart file stream for checkpointing:
+Adds the second stream of restart file writes.
+* 7.04 Change version reporting in codes to date string:
+Changes version reporting in codes to date strings.
+* 7.05 : IS2 update default parameterization.
+* 7.06 : ST4 inclusion of Romero Dissipation.
+* 7.07 : Tide update and MPI implementation.
+* 7.08: CFL on boundary condition for unstructured mesh:
+Adds optional opt-out for CFL on boundary condition on unstructured mesh.
+* 7.09:Add options for wind-sea and swell component data assimilation to ww3_uprstr.
+* 7.10: Extend parameter set for OASIS-NEMO coupled model systems.
+* 7.11: Specify output boundary conditions to rotated grids:
+Adds method to output boundary conditions to a rotated lat/lon grid.
+* 7.12: Improve NetCDF gridded output for CF compliance.
+* 7.13: Major code clean up including removing support for NetCDFv3, making NC4 the default, 
+      making F90 the default (removing the DUM option), removal of compiler directive.
 
 
