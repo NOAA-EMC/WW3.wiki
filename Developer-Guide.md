@@ -245,6 +245,7 @@ The following regression tests are available under retests directory:
 | mww3_test_08 | Tests with wind and ice input. |
 | ww3_ufs1.1 | Tests for global 1deg grid w/ ww3_multi/ww3_multi_esmf; wind/current/ice inputs; ww3_grib outputs; grid integration (ww3_gint); restart/MPI task/thread reproducibility (ufs app). |
 | ww3_ufs1.2 | Tests for GFSv16 setup w/ ww3_multi/ww3_multi_esmf; wind/current/ice inputs; ww3_grib outputs; grid integration (ww3_gint); restart reproducibility (ufs app). |
+| ww3_ufs1.3 | Tests for GEFSv12 setup w/ ww3_multi; wind/ice inputs; ww3_grib outputs; grid integration (ww3_gint); restart reproducibility (ufs app). |
 
 
 The above tests are contained in directories with the indicated tags within the regtest directory. A description of each test is summarized in the  _**info**_ file and required materials are in the _**input**_ directories. A separate set of large input files should be downloaded from NOAA ftp site using the following script:
