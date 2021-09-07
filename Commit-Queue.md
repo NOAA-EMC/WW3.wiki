@@ -5,8 +5,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Ali) | [#447](https://github.com/NOAA-EMC/WW3/pull/447) | 08/23 | Merged | GEFSv12 |
 | UKMET | [#444](https://github.com/NOAA-EMC/WW3/pull/444) | - | ready to be tested | staging #437 #436 #439 |
 | NCEP (UFUK) | [#438](https://github.com/NOAA-EMC/WW3/pull/438) | - | ready to be tested | fix for missing grid corner coordinates |
-| NCEP (David) | [#458](https://github.com/NOAA-EMC/WW3/pull/458 | - | ready | Port to S4 |
-| Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/460 | - | - | add coupling field for mean direction without projection |
+| NCEP (David) | [#458](https://github.com/NOAA-EMC/WW3/pull/458) | - | ready | Port to S4 |
+| Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/460) | - | - | add coupling field for mean direction without projection |
 | UKMET | [#462](https://github.com/NOAA-EMC/WW3/pull/462) | - | - | variable rhoair |
 
 
