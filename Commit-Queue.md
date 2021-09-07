@@ -3,11 +3,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | NCEP (Ali) | [#447](https://github.com/NOAA-EMC/WW3/pull/447) | 08/23 | Merged | GEFSv12 |
-| UKMET | [#444](https://github.com/NOAA-EMC/WW3/pull/444) | - | ready to be tested | staging |
+| UKMET | [#444](https://github.com/NOAA-EMC/WW3/pull/444) | - | ready to be tested | staging #437 #436 #439 |
 | NCEP (UFUK) | [#438](https://github.com/NOAA-EMC/WW3/pull/438) | - | ready to be tested | fix for missing grid corner coordinates |
-
-
-
+| NCEP (David) | [#458](https://github.com/NOAA-EMC/WW3/pull/458 | - | ready | Port to S4 |
+| Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/460 | - | - | add coupling field for mean direction without projection |
+| UKMET | [#462](https://github.com/NOAA-EMC/WW3/pull/462) | - | - | variable rhoair |
 
 
 Code Clean up (see [project](https://github.com/NOAA-EMC/WW3/projects/1))
@@ -32,3 +32,6 @@ These should wait until we are ready for the major changes.  They will be more i
 | NCEP (Jessica)| [#408](https://github.com/NOAA-EMC/WW3/pull/408) | 8/6 | Merged | Remove XX0/XXX |
 | NCEP (Jessica)| [#414](https://github.com/NOAA-EMC/WW3/pull/414) | 8/20 | Merged | Remove experimental switches |
 
+| NCEP (Jessica)| [#453](https://github.com/NOAA-EMC/WW3/pull/453) | - | - | Clean up and modularize build |
+| NCEP (Jessica)| [#454](https://github.com/NOAA-EMC/WW3/pull/454) | - | - | version update to 7.13 |
+| NCEP (Jessica)| [#405](https://github.com/NOAA-EMC/WW3/pull/405) | - | - | First pass to CCP |
