@@ -6,9 +6,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (David) | [#458](https://github.com/NOAA-EMC/WW3/pull/458) | 09/08 | Merged | Port to S4 |
 | NCEP (UFUK) | [#438](https://github.com/NOAA-EMC/WW3/pull/438) | 09/09 | Merged | fix for missing grid corner coordinates |
 | UKMET | [#444](https://github.com/NOAA-EMC/WW3/pull/444) | 9/10 | Merged| staging #437 #436 #439 |
-| NCEP (Jessica)| [#453](https://github.com/NOAA-EMC/WW3/pull/453) | - | Ready for review and testing | Clean up and modularize build  (see [Code Clean Up project](https://github.com/NOAA-EMC/WW3/projects/1))|
-| NCEP (Jessica)| [#454](https://github.com/NOAA-EMC/WW3/pull/454) | - | - | version update to 7.13, [#453](https://github.com/NOAA-EMC/WW3/pull/453) must be merged first (see [Code Clean Up project](https://github.com/NOAA-EMC/WW3/projects/1))  |
-| Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/460) | - | - | add coupling field for mean direction without projection |
+| NCEP (Jessica)| [#453](https://github.com/NOAA-EMC/WW3/pull/453) | - | Running regtests, more reviews welcome | Clean up and modularize build  (see [Code Clean Up project](https://github.com/NOAA-EMC/WW3/projects/1))|
+| NCEP (Jessica)| [#454](https://github.com/NOAA-EMC/WW3/pull/454) | - | Waiting on 453 | version update to 7.13, [#453](https://github.com/NOAA-EMC/WW3/pull/453) must be merged first (see [Code Clean Up project](https://github.com/NOAA-EMC/WW3/projects/1))  |
+| Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/460) | - | Running regtests | add coupling field for mean direction without projection |
 | UKMET | [#462](https://github.com/NOAA-EMC/WW3/pull/462) | - | - | variable rhoair |
 | Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/467) | - | - | add compression in for reading in bounc and writing in ounp |
 | NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | - | Ready for review & testing | Port to orion |
