@@ -11,4 +11,4 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/460) | - | Running regtests | add coupling field for mean direction without projection |
 | UKMET | [#462](https://github.com/NOAA-EMC/WW3/pull/462) | - | - | variable rhoair |
 | Ifremer | [#460](https://github.com/NOAA-EMC/WW3/pull/467) | - | - | add compression in for reading in bounc and writing in ounp |
-| NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | - | Ready for review & testing | Port to orion |
+| NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | - | Ready for review  | Port to orion |
