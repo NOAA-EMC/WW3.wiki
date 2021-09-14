@@ -10,6 +10,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Jessica)| [#453](https://github.com/NOAA-EMC/WW3/pull/453) | 9/14 | Waiting on last review, currently re-running tests | Clean up and modularize build  (see [Code Clean Up project](https://github.com/NOAA-EMC/WW3/projects/1))|
 | NCEP (Jessica)| [#454](https://github.com/NOAA-EMC/WW3/pull/454) | 9/15 | Waiting on 453 | version update to 7.13, [#453](https://github.com/NOAA-EMC/WW3/pull/453) must be merged first (see [Code Clean Up project](https://github.com/NOAA-EMC/WW3/projects/1))  |
 | UKMET | [#462](https://github.com/NOAA-EMC/WW3/pull/462) | 9/15 | wait for Juan | variable rhoair |
-| Ifremer | [#467](https://github.com/NOAA-EMC/WW3/pull/467) | - | - | add compression in for reading in bounc and writing in ounp |
-| NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | - | Ready for review  | Port to orion |
+| Ifremer | [#467](https://github.com/NOAA-EMC/WW3/pull/467) | - | need to check with Michael | add compression in for reading in bounc and writing in ounp |
+| NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | 9/17 | Ready for review  | Port to orion |
 | NCEP | [#473](https://github.com/NOAA-EMC/WW3/pull/473) | 9/15 | Needs to be tested with ufs-weather-model | Add ESMF memory profiling | 
