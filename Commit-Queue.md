@@ -12,7 +12,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP | [#473](https://github.com/NOAA-EMC/WW3/pull/473) | 9/16 | Merged | Add ESMF memory profiling | 
 | UKMET | [#462](https://github.com/NOAA-EMC/WW3/pull/462) | 9/19 | Merged | variable rhoair |
 | NCEP (Jessica)| [#478](https://github.com/NOAA-EMC/WW3/pull/478) | 9/20 | Merged | Port to wcoss2 |
-| Ifremer | [#467](https://github.com/NOAA-EMC/WW3/pull/467) | 9/21 | Ready for testing | add compression in for reading in bounc and writing in ounp |
+| Ifremer | [#467](https://github.com/NOAA-EMC/WW3/pull/467) | 9/21 | testing | add compression in for reading in bounc and writing in ounp |
 | NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | 9/22 | tested, wait for Jessica to clear ww3_tp2.16  | Port to orion |
 | NCEP (Ali)| [#480](https://github.com/NOAA-EMC/WW3/pull/480) | 9/23 | under review  | add coarse global setup to ww3_ufs1.1 |
 
