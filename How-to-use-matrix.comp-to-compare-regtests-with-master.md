@@ -45,6 +45,8 @@ mww3_test_03/./work_PR3_UNO_MPI_e_c                     (1 files differ)
 mww3_test_03/./work_PR3_UQ_MPI_e                     (1 files differ)
 mww3_test_07/./work_PR3_UQ                     (3 files differ) on NOAA HPC with intel
 ww3_tp2.10/./work_MPI_OMPH                     (7 files differ) on NOAA HPC with intel
+ww3_tp2.16/./work_MPI_OMPH (4 files differ)
+ww3_ufs1.3/./work_a (1 files differ)
 </pre>
 
 The issue with the mww3_test_03 grid set d2 is described in Issue [#144](https://github.com/NOAA-EMC/WW3/issues/144)
