@@ -15,6 +15,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Ifremer | [#467](https://github.com/NOAA-EMC/WW3/pull/467) | 9/23 | Merged | add compression in for reading in bounc and writing in ounp |
 | UKMET | [#482](https://github.com/NOAA-EMC/WW3/pull/482) | 9/24 | Merged | Manual PDF build |
 | NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | 9/26 | Merged  | Port to orion |
-| NCEP (Ali)| [#480](https://github.com/NOAA-EMC/WW3/pull/480) | 9/23 | testing  | add coarse global setup to ww3_ufs1.1 |
-| NCEP (Jessica)| [#481](https://github.com/NOAA-EMC/WW3/pull/481) | - | testing  | Bug fix for Portrand compiler |
+| NCEP (Ali)| [#480](https://github.com/NOAA-EMC/WW3/pull/480) | 9/27 | Merged  | add coarse global setup to ww3_ufs1.1 |
+| NCEP (Jessica)| [#481](https://github.com/NOAA-EMC/WW3/pull/481) | 9/28 | testing  | Bug fix for Portrand compiler |
 | UKMET | [#483](https://github.com/NOAA-EMC/WW3/pull/483) | - | - | Wind Stress |
