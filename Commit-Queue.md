@@ -17,6 +17,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Jessica)| [#468](https://github.com/NOAA-EMC/WW3/pull/468) | 9/26 | Merged  | Port to orion |
 | NCEP (Ali)| [#480](https://github.com/NOAA-EMC/WW3/pull/480) | 9/27 | Merged  | add coarse global setup to ww3_ufs1.1 |
 | NCEP (Jessica)| [#481](https://github.com/NOAA-EMC/WW3/pull/481) | 9/28 | Merged  | Bug fix for Portrand compiler |
+| NCEP | [#485](https://github.com/NOAA-EMC/WW3/pull/486) | ASAP | - | Porting to expanse |
 | UKMET | [#483](https://github.com/NOAA-EMC/WW3/pull/483) | 10/6 | testing | Wind Stress |
-| NCEP |  | 10/7 | - | two files to convert switch->CPP |
+| NCEP | [#486](https://github.com/NOAA-EMC/WW3/pull/486) | 10/7 | - | two files to convert switch->CPP |
 | NCEP | [#476](https://github.com/NOAA-EMC/WW3/pull/476) | 10/12 | - | switch -> CPP |
