@@ -129,7 +129,7 @@ Sample valgrind run card:
 >export Z_LIB=$ZLIB_ROOT/lib/libz.a      
 >export ESMFMKFILE=$ESMF_LIB/esmf.mk      
 >export WW3_PARCOMPN=4    
->​export VGDIR=<home>/regtests/<test>/work_1                                	 
+>​export VGDIR=<home>/regtests/<test>/work_1        
 >​export VGEXE=<home>/WW3/model/exe    
 >      
 >                                                                                                          
@@ -152,7 +152,7 @@ Sample valgrind run card:
 **3. Analyze:**
 Start at the bottom with the:  _LEAK SUMMARY_     
 Focus on definitely lost blocks, start with highest yield items and/or easiest to fix. Some will definitely require more sleuthing around the code then others.     
-For memory leaks, you’re essentially looking for an _ALLOCATE_ without a matching _DEALLOCATE_.  _Valgrind_ shows you the _ALLOCATE_, you need to assess if it needs to be _DEALLOCATE_’d, and if so where that statement should go (The line number in Valgrind standard output refers to `model/src` directory).     
+For memory leaks, you’re essentially looking for an _ALLOCATE_ without a matching _DEALLOCATE_.  _Valgrind_ shows you the _ALLOCATE_, you need to assess if it needs to be _DEALLOCATE_’d, and if so where that statement should go (The line number in Valgrind standard output refers to `model/src/*.F90` directory).     
 Loosely speaking, you are probably OK to skip past _MPI_ stuff initially.  _MPI_, especially init-related will have the highest amount of false positives     
 Ex., Conditional jump or move depends on uninitialised value(s)  - in the case of _MPI_ init is typical.      
 You will start to build intuition pretty quickly, so you’ll get a better idea of what may be ‘_false positives_’, and what items are likely to be easier than others.
