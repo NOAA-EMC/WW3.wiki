@@ -2,7 +2,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| UKMET | [#499](https://github.com/NOAA-EMC/WW3/pull/491) | 11/4 | testing | bstaging #491, #483 |
+| UKMET | [#499](https://github.com/NOAA-EMC/WW3/pull/491) | 11/4 | testing | staging #491, #483 |
 | UKMET | [#491](https://github.com/NOAA-EMC/WW3/pull/491) | 11/4 | testing | bugfix to variable INTENT |
 | UKMET | [#483](https://github.com/NOAA-EMC/WW3/pull/483) | 11/4 | testing | Bugfix/FLX5 Tau |
 | NCEP (Jessica) | [#511](https://github.com/NOAA-EMC/WW3/pull/511) | 11/2 | testing | v7.14 |
