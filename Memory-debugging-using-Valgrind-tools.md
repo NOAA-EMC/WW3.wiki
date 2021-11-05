@@ -86,10 +86,14 @@ See Prep template job card below.
 
 **2. Run:**   Run the executable with _Valgrind_       
 `valgrind --leak-check=full  /<path-to-exe>/<executable>` (i.e. `WW3/model/exe/ww3_multi`)       
-Other available flags:       
-`--leak-check=yes`, for less output       
-`--show-leak-kinds=all`       
-`--track-origins=yes `, see where uninitialized values come from     
+Other available flags:                 
+`--leak-check=full`: "each individual leak will be shown in detail".       
+`--show-leak-kinds=all`: Show all of "definite, indirect, possible, reachable" leak kinds in the "full" report.       
+`--track-origins=yes`: Favor useful output over speed. This tracks the origins of uninitialized values, which could be very useful for memory errors. Consider turning off if Valgrind is unacceptably slow.      
+`--verbose`: Can tell you about the unusual behavior of your program. Repeat for more verbosity.       
+`--log-file`: Write to a file. Useful when output exceeds terminal space.       
+
+
   
 See bottom of output Summary for some suggestions       
 See Valgrind run card below.     
