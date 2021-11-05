@@ -285,3 +285,21 @@ After a successful matrix run, regression test outputs for the new feature/bugfi
 2. execute _**./bin/matrix.comp all**_, which compares all the regression tests and generates summary and full comparison.
 
 If the differences are justified as a consequence of the new developments/changes in the feature branch, the code is ready for a pull request to the NOAA-EMC repo, or if from the latter, for a new release tag. If differences are unexpected, the proposed changes should be debugged until a successful outcome is attained.
+
+
+
+# Sync dev/ufs-weather-model
+1. sync the user fork to the top of develop.    
+2. clone a fresh copy into your local machine.    
+`git clone -b develop git@github.com:<user>/WW3.git `    
+`cd WW3`    
+3. add remote upstream and fetch upstream    
+`git remote add upstream git@github.com:NOAA-EMC/WW3.git`    
+`git fetch upstream `    
+4. create a branch from `upstream/dev/ufs-weather-model`    
+`git checkout -b <branch name> upstream/dev/ufs-weather-model`    
+5. merge develop and push    
+`git merge upstream/develop`    
+`git push origin <branch name>:<branch name>`    
+6. make a pull request to dev/ufs-weather-model    
+
