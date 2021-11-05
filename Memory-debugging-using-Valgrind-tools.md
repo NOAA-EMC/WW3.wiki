@@ -159,4 +159,20 @@ Focus on definitely lost blocks, start with highest yield items and/or easiest t
 For memory leaks, you’re essentially looking for an _ALLOCATE_ without a matching _DEALLOCATE_.  _Valgrind_ shows you the _ALLOCATE_, you need to assess if it needs to be _DEALLOCATE_’d, and if so where that statement should go (The line number in Valgrind standard output refers to `model/src/*.F90` directory).     
 Loosely speaking, you are probably OK to skip past _MPI_ stuff initially.  _MPI_, especially init-related will have the highest amount of false positives     
 Ex., Conditional jump or move depends on uninitialised value(s)  - in the case of _MPI_ init is typical.      
-You will start to build intuition pretty quickly, so you’ll get a better idea of what may be ‘_false positives_’, and what items are likely to be easier than others.
+You will start to build intuition pretty quickly, so you’ll get a better idea of what may be ‘_false positives_’, and what items are likely to be easier than others.      
+
+Ideally, we would like to have zero leak
+`HEAP SUMMARY:`       
+    `in use at exit: 0 bytes in 0 blocks`       
+  `total heap usage: 636 allocs, 636 frees, 25,393 bytes allocated`       
+
+`All heap blocks were freed -- no leaks are possible`       
+
+`ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)`       
+`ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)`       
+
+but, in reality,       
+`==145333==`       
+`==145333== HEAP SUMMARY:`       
+`==145333==     in use at exit: 20,558 bytes in 7 blocks`       
+`==145333==   total heap usage: 25 allocs, 18 frees, 32,653 bytes allocated`       
