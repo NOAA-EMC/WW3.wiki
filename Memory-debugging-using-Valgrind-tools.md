@@ -129,7 +129,7 @@ Sample valgrind run card:
 >export Z_LIB=$ZLIB_ROOT/lib/libz.a      
 >export ESMFMKFILE=$ESMF_LIB/esmf.mk      
 >export WW3_PARCOMPN=4    
->​export VGDIR=<home>/regtests/<test>/work_1        
+>​export VGDIR=<home>/regtests/\<test\>/work_1        
 >​export VGEXE=<home>/WW3/model/exe    
 >      
 >                                                                                                          
