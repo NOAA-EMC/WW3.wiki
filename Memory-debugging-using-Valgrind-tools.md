@@ -162,7 +162,7 @@ Sample valgrind run card:
 >echo ' '       
 >         
 >cd ${VGDIR}       
->valgrind --leak-check=full ${VGEXE}/ww3_multi       
+>valgrind --leak-check=full --log-file=vlgd.out ${VGEXE}/ww3_multi       
 >#output report will be in outfile specified above (vlgd.out)       
 >      
 >echo ' '       
