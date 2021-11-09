@@ -109,7 +109,8 @@ Other available flags:
 `--show-leak-kinds=all`: Show all of "definite, indirect, possible, reachable" leak kinds in the "full" report.       
 `--track-origins=yes`: Favor useful output over speed. This tracks the origins of uninitialized values, which could be very useful for memory errors. Consider turning off if Valgrind is unacceptably slow.      
 `--verbose`: Can tell you about the unusual behavior of your program. Repeat for more verbosity.       
-`--log-file`: Write to a file. Useful when output exceeds terminal space.       
+`--log-file`: Write to a file. Useful when output exceeds terminal space.      
+`--showreachable=yes`: Find absolutely every unpaired call to allocate/deallocate.     
 
 
   
@@ -162,7 +163,7 @@ Sample valgrind run card:
 >echo ' '       
 >         
 >cd ${VGDIR}       
->valgrind --leak-check=full --log-file=vlgd.out ${VGEXE}/ww3_multi       
+>valgrind --leak-check=full --show-reachable=yes --log-file=vlgd.out ${VGEXE}/ww3_multi       
 >#output report will be in outfile specified above (vlgd.out)       
 >      
 >echo ' '       
@@ -194,3 +195,10 @@ but, in reality,
 `==145333== HEAP SUMMARY:`       
 `==145333==     in use at exit: 20,558 bytes in 7 blocks`       
 `==145333==   total heap usage: 25 allocs, 18 frees, 32,653 bytes allocated`       
+
+
+
+## Several kinds of leaks reported:      
+* "definitely lost": leaking memory -- fix it!
+* “possibly lost”: general indicates leaking memory – fix it!
+* “indirect lost”: usually disappear if the “definitely” lost block that caused the indirect leak is fixed. 
