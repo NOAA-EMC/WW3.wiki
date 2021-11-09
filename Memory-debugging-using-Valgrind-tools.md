@@ -14,6 +14,24 @@ The program is available as a module on NOAA RDHPC machines.
 
 ***
 
+## What Errors does Valgrind/Memcheck Detect?
+
+* Reading/writing freed memory or incorrect memory areas
+* Uninitialized values
+* Incorrect freeing of memory, such as double freeing heap blocks
+* Misuse of functions for memory allocations: new(),
+malloc(), free(), deallocate(), etc.
+* Memory leaks - unintentional memory consumption often related to program logic flaws which lead to loss of memory pointers prior to deallocation.
+
+## Limitations of Valgrind
+
+* Does not perform bounds checking on static arrays (i.e., memory allocated on the stack)
+* Only checks programs dynamically -- May report no errors on a particular input set although the program contains bugs
+* Consumes more memory (~2x)
+* Slows down the programs (10x and more)
+* Optimized binaries can cause Valgrind to wrongly report uninitialized value errors 
+
+
 ### See link below for additional suggestions for MPI prep
 Useful Links:      
 [Valgrind homepage](https://valgrind.org/)       
