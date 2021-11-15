@@ -13,4 +13,4 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Matt) | [#527](https://github.com/NOAA-EMC/WW3/pull/527) | - | - | debug flags |
 | NCEP (Ali) | [#507](https://github.com/NOAA-EMC/WW3/pull/507) | 11/16 | - | issue temp |
 | NCEP (Ali) | [#533](https://github.com/NOAA-EMC/WW3/pull/533) | - | - | knint > nint |
-| NCEP (Kyle) | [#532](https://github.com/NOAA-EMC/WW3/pull/532) | - | DRAFT | CMAKE |
+| NCEP (Kyle) | [#532](https://github.com/NOAA-EMC/WW3/pull/532) | - | DRAFTED | CMAKE |
