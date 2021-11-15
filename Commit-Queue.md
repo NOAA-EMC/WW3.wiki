@@ -7,5 +7,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | UKMET | [#483](https://github.com/NOAA-EMC/WW3/pull/483) | 11/2 | Merged | Bugfix/FLX5 Tau |
 | NCEP (Jessica) | [#511](https://github.com/NOAA-EMC/WW3/pull/511) | 11/2 | Merged | v7.14 |
 | NCEP (Matt) | [#512](https://github.com/NOAA-EMC/WW3/pull/512) | 11/2 | Merged | OUTID |
-| NCEP | [#508](https://github.com/NOAA-EMC/WW3/pull/508) | 11/5 | - | port2acorn |
-| NCEP (Ali) | [#507](https://github.com/NOAA-EMC/WW3/pull/507) | 11/5 | - | issue temp |
+| NCEP (Jessica) | [#512](https://github.com/NOAA-EMC/WW3/pull/512) | 11/2 | Merged | OUTID |
+| NCEP (Jessica) | [#518](https://github.com/NOAA-EMC/WW3/pull/518) | 11/06 | Merged | MPI b4b |
+| NCEP (Jessica) | [#519](https://github.com/NOAA-EMC/WW3/pull/519) | 11/06 | Merged | st4 divided by zero |
+| NCEP (Ali) | [#507](https://github.com/NOAA-EMC/WW3/pull/507) | 11/16 | - | issue temp |
+| NCEP (Ali) | [#532](https://github.com/NOAA-EMC/WW3/pull/532) | 11/16 | - | knint > nint |
