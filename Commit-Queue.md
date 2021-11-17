@@ -11,5 +11,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Jessica) | [#519](https://github.com/NOAA-EMC/WW3/pull/519) | 11/06 | Merged | st4 divided by zero |
 | NCEP (Matt) | [#527](https://github.com/NOAA-EMC/WW3/pull/527) | - | - | debug flags |
 | NCEP (Ali) | [#507](https://github.com/NOAA-EMC/WW3/pull/507) | 11/16 | - | issue temp |
-| NCEP (Ali) | [#533](https://github.com/NOAA-EMC/WW3/pull/533) | - | - | knint > nint |
+| NCEP (Ali) | [#533](https://github.com/NOAA-EMC/WW3/pull/533) | - | tested | knint > nint |
+| NCEP (Jessica) | [#537](https://github.com/NOAA-EMC/WW3/pull/537) | - | testing | Add switch ifdefs for wmesmf SCRIP bug |
+| NCEP (Jessica) | [#535](https://github.com/NOAA-EMC/WW3/pull/535) | - | testing | remove w3netcdf.F90 |
+| NCEP (Jessica) | [#534](https://github.com/NOAA-EMC/WW3/pull/534) | - | testing | Clean up of W3UICE routine |
 | NCEP (Kyle) | [#532](https://github.com/NOAA-EMC/WW3/pull/532) | - | DRAFTED | CMAKE |
+
