@@ -15,6 +15,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | NCEP (Jessica) | [#537](https://github.com/NOAA-EMC/WW3/pull/537) | 11/19 | Merged | Add switch ifdefs for wmesmf SCRIP bug |
 | NCEP (Jessica) | [#535](https://github.com/NOAA-EMC/WW3/pull/535) | 11/22 | Merged | remove w3netcdf.F90 |
 | NCEP (Jessica) | [#534](https://github.com/NOAA-EMC/WW3/pull/534) | 11/22 | Merged | Clean up of W3UICE routine |
-| NCEP (Ali) | [#545](https://github.com/NOAA-EMC/WW3/pull/545) | - | under review | matrix.comp & test.comp fixes |
+| NCEP (Ali) | [#545](https://github.com/NOAA-EMC/WW3/pull/545) | 11/29 | Merged | matrix.comp & test.comp fixes |
+| UKMET | [#548](https://github.com/NOAA-EMC/WW3/pull/548) | - | testing | typo fix for OASACM switch |
 | NCEP (Kyle) | [#532](https://github.com/NOAA-EMC/WW3/pull/532) | - | DRAFTED | CMAKE |
 
