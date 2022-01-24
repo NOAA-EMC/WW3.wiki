@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Jessica | [#584](https://github.com/NOAA-EMC/WW3/pull/584) | 01/18 | Merged| remove BT2 switch |
 | Jessica | [#582](https://github.com/NOAA-EMC/WW3/pull/582) | 01/18 | Merged| minor mpi bug fix |
 | Matt | [#583](https://github.com/NOAA-EMC/WW3/pull/583) | 01/23 | Merged | memory leak bug fix (restart)|
-| Matt | [#585](https://github.com/NOAA-EMC/WW3/pull/585) | - | under review| Doxygen header templates|
+| Matt | [#585](https://github.com/NOAA-EMC/WW3/pull/585) | 01/24 | under review| Doxygen header templates|
 | Denise/Jun | [#589](https://github.com/NOAA-EMC/WW3/pull/589) | - | under review| reintegrate WW3/ufs-weather-model|
 | Kyle Gerheiser| [#532](https://github.com/NOAA-EMC/WW3/pull/532) | - | DRAFT PR | CMAKE |
 
