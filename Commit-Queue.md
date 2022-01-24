@@ -9,7 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Matt | [#583](https://github.com/NOAA-EMC/WW3/pull/583) | 01/23 | Merged | memory leak bug fix (restart)|
 | Matt | [#585](https://github.com/NOAA-EMC/WW3/pull/585) | 01/24 | Merged| Doxygen header templates|
 | Matt | [#593](https://github.com/NOAA-EMC/WW3/pull/593) | 01/24 | Merged| small update on Doxygen header templates|
-| Denise/Jun | [#589](https://github.com/NOAA-EMC/WW3/pull/589) | - | under review| reintegrate WW3/ufs-weather-model|
+| Denise | [#92](https://github.com/NOAA-EMC/WW3/pull/592) | - | under review| reintegrate WW3/ufs-weather-model|
 | Kyle Gerheiser| [#532](https://github.com/NOAA-EMC/WW3/pull/532) | - | DRAFT PR | CMAKE |
 
 
