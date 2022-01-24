@@ -289,6 +289,15 @@ If the differences are justified as a consequence of the new developments/change
 
 
 # Sync dev/ufs-weather-model
+## Make a PR to [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)
+1. Make a feature branch on your personal fork from [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model).
+2. Change the branch from `dev/ufs-weather-model` to `develop` in `.gitmodules`
+3. `git submodule update --init --recursive`
+4. `cd WW3`
+5. `git checkout develop`
+6. Commit changes to the feature branch 
+7. Make a PR to [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) once the tests (`tests/rt.conf`) ran successfully.
+## Make a PR to dev/ufs-weather-model
 1. sync the user fork to the top of develop.    
 2. clone a fresh copy into your local machine.    
 `git clone -b develop git@github.com:<user>/WW3.git `    
@@ -302,4 +311,4 @@ If the differences are justified as a consequence of the new developments/change
 `git merge upstream/develop`    
 `git push origin <branch name>:<branch name>`    
 6. make a pull request to dev/ufs-weather-model    
-
+## Revert `develop` to `dev/ufs-weather-model` in the feature branch once the PR is approved by the [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) code managers and ready to be merged. 
