@@ -289,6 +289,8 @@ If the differences are justified as a consequence of the new developments/change
 
 
 # Sync dev/ufs-weather-model
+## Reintegrate developments in dev/ufs-weather-model to develop
+Create a PR to WW3/develop and use `git cherry-pick --ff <commit hsa>` to reintegrate to the develop
 ## Make a PR to [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)
 1. Make a feature branch on your personal fork from [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model).
 2. Change the branch from `dev/ufs-weather-model` to `develop` in `.gitmodules`
