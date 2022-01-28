@@ -105,12 +105,12 @@ The WW3 code managers will periodically sync development from the develop branch
 2. Make a new branch from NOAA-EMC [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model) branch on your fork.    
 3. Merge NOAA-EMC develop branch changes to the new branch. 
 4. Make a branch of [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) pointing to your new branch of WW3. Remembering to:   
-* Create new mod_def files if necessary.  
+* Create new mod_def files, if necessary.  
 * Run the wave related [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) regression tests on at least one platform
 * If new baselines are needed, create a baseline and make sure you can match this baseline on at least one platform. 
 5. Create PR to WW3 from new branch to NOAA-EMC [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model) branch. 
 6. Create a PR to [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)
-7. Wait until it's the PR's turn to be committed to ufs-weather-model 
+7. Wait until it's the PR's turn to be committed to [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model), making sure to keep your branch in sync and periodically running a wave test to ensure the PR is still working. 
 8. After all regression tests for [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) are completed for all platforms, merge the WW3 PR to dev/ufs-weather-model.  The first choice is to merge using the rebase option, the second is to create a merge commit. 
 9. Update the ufs-weather-model branch to point to the [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model) branch.
 10. [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) code managers will commit the PR. 
