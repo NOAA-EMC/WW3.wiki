@@ -86,3 +86,6 @@ Test NCEP operational systems:
 6. After all ufs-weather-model RT is done on all the platforms, commit the WW3 PR to [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model).
 7. Update the ufs-weather-model branch to point to the [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model) branch.
 8. ufs-weather-model code managers will commit the PR. 
+
+* Create new mod_def files if a commit to WW3/develop change mod_def files.
+* Create a new base on [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) if restsart, out_pnt and out_grd files changed.  
