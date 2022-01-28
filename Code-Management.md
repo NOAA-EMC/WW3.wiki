@@ -115,3 +115,11 @@ The WW3 code managers will periodically sync development from the develop branch
 9. Update the ufs-weather-model branch to point to the [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model) branch.
 10. [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) code managers will commit the PR. 
 
+
+# Branch rules for production branches 
+
+* The production branches are created for NCEP production models and are to be kept in sync with what is in production.  
+* Code managers should communicate with the wave POC for the production model before merging anything to a production branch. 
+* The production branches should be created from the develop branch. 
+* While emergency fixes are needed, please be sure to reintegrate any development back to the develop branch (following proper protocols for the develop branch (ie, tested, documented, etc) as soon as possible. 
+* Production branches will be restricted and require a PR to merge to them. 
