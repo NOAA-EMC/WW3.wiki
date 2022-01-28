@@ -76,12 +76,13 @@ Test NCEP operational systems:
 * Great Lakes 
 
 # Checklist for updating dev/ufs-weather-model
-## WW3
-1. Make a new branch from dev/ufs-weather-model
+* WW3
+1. Make a new branch from [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model)
 2. Merge develop branch changes to the new branch
-3. Make a WW3 PR from the new branch to dev/ufs-weather-model
-## ufs-weather-model
+3. Make a WW3 PR from the new branch to [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model)
+* ufs-weather-model
 4. Make a new branch from [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)
 5. In the ufs-weather-model branch, point to the new WW3 branch. 
-6. After all ufs-weather-model RT is done on all the platforms, commit the WW3 PR, then update the ufs-weather-model branch to point to the dev/ufs-weather-model branch.
-7. ufs-weather-model code managers will commit the PR. 
+6. After all ufs-weather-model RT is done on all the platforms, commit the WW3 PR to [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model).
+7. Update the ufs-weather-model branch to point to the [dev/ufs-weather-model](https://github.com/NOAA-EMC/WW3/tree/dev/ufs-weather-model) branch.
+8. ufs-weather-model code managers will commit the PR. 
