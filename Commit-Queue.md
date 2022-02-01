@@ -11,7 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Matt | [#593](https://github.com/NOAA-EMC/WW3/pull/593) | 01/24 | Merged| small update on Doxygen header templates|
 | Denise | [#588](https://github.com/NOAA-EMC/WW3/pull/588) | 01/26 | Merged review| allow mask variables to be retrieved from nems.configure |
 | Jun | [#587](https://github.com/NOAA-EMC/WW3/pull/587) | 01/26 | Merged | Add ESMF managed threading code |
-| Matt | [#598](https://github.com/NOAA-EMC/WW3/pull/598) | - | under review | wmesmfmd: init tauwx/y |
+| Matt | [#598](https://github.com/NOAA-EMC/WW3/pull/598) | 02/01 | Merged | wmesmfmd: init tauwx/y |
 | Matt | [#599](https://github.com/NOAA-EMC/WW3/pull/599) | - | - | ww3_doxy_tmpl.md: fix module vars |
 | Matt | [#600](https://github.com/NOAA-EMC/WW3/pull/600) | - | - | Doxygen marked source files |
 | Kyle Gerheiser| [#532](https://github.com/NOAA-EMC/WW3/pull/532) | - | DRAFT PR | CMAKE |
