@@ -27,6 +27,8 @@ journal={Tech. Note 326 pp. + Appendices, NOAA/NWS/NCEP/MMAB},
 year={2019}}
 </pre>
 
+Please note that "WAVEWATCH III" should be in all capital letters and that the preferred way to shorten WAVEWATCH III is to use WW3. 
+
 ## How to debug error messages: 
 
 A common question is: _I got the following error_
