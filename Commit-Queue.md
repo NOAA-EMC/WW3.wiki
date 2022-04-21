@@ -9,6 +9,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Matt| [#600](https://github.com/NOAA-EMC/WW3/pull/600)| - | - | Doxygen1 |
 | Matt| [#657](https://github.com/NOAA-EMC/WW3/pull/657)| - | - | Doxygen2 |
 | Ifremer| [#655](https://github.com/NOAA-EMC/WW3/pull/655) | - | - | correct error in inp files |
-
+| Kyle| [#680](https://github.com/NOAA-EMC/WW3/pull/680) | - | - | big endian |
 
 
