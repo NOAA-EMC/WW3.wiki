@@ -19,7 +19,7 @@ We will also present a summary of recent developments included in our GitHub rep
 ## 30 Oct 2019
 ### Developers Meeting at 10:30am EDT.
 
-During this meeting (Oct 30th) we will have a presentation by Dr Aron Roland entitled "Parallelization, Scalability and Memory Usage in WAVEWATCH III". We will also present a summary of recent developments included in the develop branch and updates on master branch changes. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community. 
+During this meeting (Oct 30th) we will have a presentation by Dr Aron Roland entitled "Parallelization, Scalability and Memory Usage in WAVEWATCH III". We will also present a summary of recent developments included in the develop branch and updates on main branch changes. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community. 
 
 ***
 
@@ -34,7 +34,7 @@ During this meeting (Oct 30th) we will have a presentation by Dr Aron Roland ent
 ### WAVEWATCH III Developers meeting, Thursday, August 1st 2019 10:30am
 
 Thursday, August 1st 2019 is the second bi-monthly WAVEWATCH III Developers meeting since the transition to GitHub. 
-During this meeting, we will have a presentation about the unstructured grid implicit scheme implementation in WAVEWATCH III. We will also present a summary of recent developments included in the develop branch and updates on master branch changes. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community. 
+During this meeting, we will have a presentation about the unstructured grid implicit scheme implementation in WAVEWATCH III. We will also present a summary of recent developments included in the develop branch and updates on main branch changes. The meeting will end with an open forum where all developers can express their ideas and suggestions as well as ask any questions relevant to the development community. 
 
 Presentation Title: Improving Efficiency and Accuracy of WAVEWATCH III on Unstructured Grids
 By Dr. Ali Abdolali - NOAA/EMC
@@ -84,7 +84,7 @@ Let's go modeling!
 
 
 ## 25 April 2019  
-## New versions of `master` and `develop` have been pushed to the NOAA-EMC repo this week, please update your forks accordingly!
+## New versions of `main` and `develop` have been pushed to the NOAA-EMC repo this week, please update your forks accordingly!
 ### [WAVEWATCH-III.v6.07.1](https://github.com/NOAA-EMC/WW3/releases/tag/6.07.1) becomes the [latest release tag](https://github.com/NOAA-EMC/WW3/tree/6.07.1), and includes only hotfixes:
 * Bugfix in ww3_ounf.ftn: NBIPART check against NOSWLL. See #2.
 * Updating link files for grib compile, change to ww3_uprstr for clean compile with OMPH OMPG flags,
