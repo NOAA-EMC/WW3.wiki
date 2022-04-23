@@ -2,4 +2,4 @@
 
 - [genes_gmd](https://github.com/NOAA-EMC/genes_gmd ) is a portable package of scripts and fortran programs that have been designed to work with the WAVEWATCH III® wave modeling frame-work to perform genetic optimization of the free parameters of the Generalized Multiple DIA (GMD, Eiben and Smith, 2003; Tolman, 2010, 2013; Tolman and Grumbine, 2013).
 
--[ww3-tools](https://github.com/NOAA-emc/ww3-tools) is a repository for python/Matlab scripts for pre-processing of WW3 input and postprocessing of model outputs.  
+- [ww3-tools](https://github.com/NOAA-emc/ww3-tools) is a repository for python/Matlab scripts for pre-processing of WW3 input and postprocessing of model outputs.  
