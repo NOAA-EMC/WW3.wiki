@@ -1,8 +1,8 @@
-#  How to use matrix.comp to compare regtests with develop/master
+#  How to use matrix.comp to compare regtests with develop/main
 
 ## 1. Have a "base" and "comp"  directories of WW3 
 
-First, you will want two different directories your "base" which is likely whatever branch you are working on and then a copy of the current master for your "comp".  For example this might be:
+First, you will want two different directories your "base" which is likely whatever branch you are working on and then a copy of the current main for your "comp".  For example this might be:
 
 <pre>
  git clone https://github.com/fork/WW3  ww3_develop 
