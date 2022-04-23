@@ -4,7 +4,7 @@ This guide will take you through the main steps and practical actions that shoul
 
 ## WW3 GitFlow Rationale
 
-GitFlow is a branching style where there are two main branches, `master` and `develop`.  The `master` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bugfix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
+GitFlow is a branching style where there are two main branches, `main` and `develop`.  The `main` branch contains stable, tested code that is ready for production type use, while develop is a faster moving branch where recent developments are reintegrated too.   There are two other types of branches, `feature` and `bugfix`.  These two types of branches are created from the `develop` branch for adding features or bug fixes respectively before being reintegrated to the `develop` branch.  
 
 WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted institutional repos. 
 
@@ -20,7 +20,7 @@ WW3 has one authoritative repository part of the NOAA-EMC organization. This rep
 
 All development will be made by forks out of one of these trusted institutional repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
 
-Updates to the `master` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
+Updates to the `main` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
 
 To contribute to WW3, developers will fork the authoritative repo or one of the trusted institutional repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate with the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
 
@@ -100,7 +100,7 @@ Syncing your local copy to the upstream remote is done within your local copy by
 * Push changes to your GitHub fork  
 `git push`
 
-Likewise, when the `master` changes, you will want to sync your fork accordingly.
+Likewise, when the `main` changes, you will want to sync your fork accordingly.
 
 Using `git push` to upstream repos will fail, and should not be attempted.
 
@@ -170,9 +170,9 @@ Depending on if the code managers accept your new features/changes into the DEVE
 
 `git branch -d <branch name>`
 
-3. Update the master branch in your forked repository,
+3. Update the main branch in your forked repository,
 
-`git push origin master`
+`git push origin main`
 
 4. Push the deletion of the feature branch to your GitHub repo,
 
@@ -182,7 +182,7 @@ Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any
 
 ## Regression Testing in WAVEWATCH III<sup>&reg;</sup>
 
-A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new master or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below). If you add new features, it is also encouraged that you add a regtest for the new feature, as outlined in the [checklist for adding or modifying a regtest](https://github.com/NOAA-EMC/WW3/wiki/Checklist-for-Adding-or-Modifying-a-Regtest).
+A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new main or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below). If you add new features, it is also encouraged that you add a regtest for the new feature, as outlined in the [checklist for adding or modifying a regtest](https://github.com/NOAA-EMC/WW3/wiki/Checklist-for-Adding-or-Modifying-a-Regtest).
 
 The following regression tests are available under retests directory:
 
@@ -260,12 +260,12 @@ A matrix of regression tests can be prepared in order to run a full suit of regr
 
 The list of required test can be modified in _**regtests/bin/matrix.base**_. Up to this point, there are two matrix_\<machine\> (_**matrix_ncep**_ and _**matrix_datarmor**_) in _**regtests/bin/**_ to generate a matrix for the selected tests, defined in matrix.base. So far, these scripts are compatible with supercomputers used at NCEP and Ifremer/Datamor. Trusted institutions are encouraged to create their own versions of the matrix, which we will add to the bin directory in the future. The matrix_* scripts generate a batch-queue-ready script with the required modules for compilers, corresponding NetCDF and MPI libraries, and paths to METIS/PARMETIS/NC4, as well as the number of required cores used to execute the tests. 
 
-As part of the development framework in WAVEWATCH III<sup>&reg;</sup>, prior to reintegrating feature/bugfix branches to the master or develop branches via a pull request, code managers at trusted institutions should check proposed code changes, comparing a matrix run made with the new branch with the stable develop branch, to ensure reproducibility of results and compilation. A set of scripts is available to assist in this process.
+As part of the development framework in WAVEWATCH III<sup>&reg;</sup>, prior to reintegrating feature/bugfix branches to the main or develop branches via a pull request, code managers at trusted institutions should check proposed code changes, comparing a matrix run made with the new branch with the stable develop branch, to ensure reproducibility of results and compilation. A set of scripts is available to assist in this process.
 
 The following steps should be taken s part of the matrix comprehensive regression testing procedure:
 
 1. Clone the WW3 repository in _**<Home>**_  (i.e. bf_branch or develop).
-2. Checkout the desired branch (develop/Master if the control or the feature or bugfix branch to be tested.  Make sure the feature or bugfix branch is up to date with Develop.
+2. Checkout the desired branch (develop/main if the control or the feature or bugfix branch to be tested.  Make sure the feature or bugfix branch is up to date with Develop.
 3. Download the large binary files from ftp site by executing _**./model/bin/ww3_from_ftp.sh**_
 4. load required modules, required for _**w3_setup**_ (i.e. compiler, MPI and NetCDF)
 5. set path to _**model/bin**_ and _**model/exe**_ directories. 
