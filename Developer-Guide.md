@@ -14,9 +14,11 @@ WW3 has one authoritative repository part of the NOAA-EMC organization. This rep
   + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
   + [ERDC/USACE](https://github.com/erdc/WW3)
-    - Code Manager: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
+    - Code Manager: [Tyler Hesser and Mary Briant Anderson](mailto:Tyler.Hesser@usace.army.mil)
   + [UK MetOffice](https://github.com/ukmo-waves/WW3)
     - Code Manager: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)
+  + [ANL](https://github.com/E3SM-Project/WW3)
+    - Code Manager: [Steven Richard Brus](mailto:sbrus@anl.gov)
 
 All development will be made by forks out of one of these trusted institutional repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
 
