@@ -12,8 +12,6 @@ For more detailed information:
 
 [[Output Options]]
 
-[[WW3 Manual References | References]] (As seen in the manual) 
-
 [MetEd WAVEWATCH III Course (requires login)](https://www.meted.ucar.edu/oceans/wavewatch3/)
 
 
