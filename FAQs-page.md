@@ -4,8 +4,8 @@ This page is a collection of frequently asked questions from WW3 users and devel
 
 ## Index
 1 - [How to cite WAVEWATCH III<sup>&reg;</sup>](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-cite-wavewatch-iii)  
-2 - [How to debug error messages](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-debug-error-messages)  
-3 - [How to add a new switch to the makefile](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-add-a-new-switch-to-makefile)    
+2 - [How to debug error messages?](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-debug-error-messages)  
+3 - [How to avoid common cmake error with Intel IMPI 2018.1.163?]()
 4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
 5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis-and-Parmetis)  
 6 - [How to compile with PDLIB](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-compile-WW3-with-PDLIB)  
@@ -111,78 +111,24 @@ So you need to add the variable flx into the make_makefile for the appropriate p
 </pre>
 
 
-## How to add a new switch to makefile?
+## How to avoid common cmake error with Intel IMPI 2018.1.163?
 
-The main key here is find a switch that would behave similar to yours, and then follow the patterns.  The two files you need to update are make_makefile.sh and w3_new. 
+A common error when using Intel IMPI 2018.1.163 is the following: 
 
-### In model/bin/make_makefile.sh 
+```
+b47f:edada740: 683 us(683 us):  open_hca: device mlx5_0 not found
+[0] MPI startup(): dapl fabric is not available and fallback fabric is
+not enabled
+```
 
-* Add your case to the list in section 2.b, then copy a similar situation: 
-<pre>
-#sort:mach:
-#sort:dstress:
-      dstress) TY='upto1'
-               ID='Diagnostic stress comp'
-               TS='FLD'
-               OK='FLD0 FLD1 FLD2' ;;
-</pre>
-So in the above the case is "dstress".  TY can be "one" (that means 1 switch is required), 'upto1' (up to one switch),  or 'upto2' (up to two switches can be used). The OK variable lists the possible switch options. 
+to avoid this error, the workaround is to disable the environment variable I_MPI_DEVICE by doing either :
 
-* Then add your case in the section of code, that for dstress for example is: 
-<pre>
-      dstress) dstress=$sw ;;
-</pre>
+```
+unsetenv I_MPI_DEVICE
+export -n I_MPI_DEVICE
+```
 
-* Then add the modules/files for your switches (if needed) in the section like below: 
-<pre>
-  case $dstress in
-   FLD0) ds=$NULL
-         dsx=$NULL ;;
-   FLD1) ds=$NULL
-         dsx='w3fld1md' ;;
-   FLD2) ds=$NULL
-         dsx='w3fld1md w3fld2md' ;;
-  esac
-</pre>
-If you have a case like an 'upto1' your block of code will look more like: 
-<pre>
-  is=$NULL
-  case $s_is in
-   IS1) is='w3sis1md' ;;
-   IS2) is='w3sis2md' ;;
-  esac
-</pre>
- 
-* In the last step, you defined which files/modules you need to be compiled.  So in the first one 'dsx' and in the second one 'is'.  You now need to add this variable where needed in section 2c, such as: 
-<pre>
-    case $prog in
-     ww3_grid) IDstring='Grid preprocessor'
-               core=
-               data='w3wdatmd w3gdatmd w3adatmd w3idatmd w3odatmd'
-               prop=
-             source="w3triamd $stx $nlx $btx $is"
-                 IO='w3iogrmd'
-                aux='constants w3servmd w3arrymd w3dispmd w3gsrumd w3timemd' ;;
-</pre>
 
-* In section 3b, you need to add the file and module file.  So first add the module in: 
-<pre>
-    for mod in W3INITMD W3WAVEMD W3WDASMD W3UPDTMD W3FLDSMD W3CSPCMD \
-               W3GDATMD W3WDATMD W3ADATMD W3ODATMD W3IDATMD \
-               W3FLD1MD  W3FLD2MD \
-               W3IOGRMD W3IOGOMD W3IOPOMD W3IOTRMD W3IORSMD W3IOBCMD \
-                        W3IOSFMD W3PARTMD W3BULLMD \
-....
-</pre>
-
-and then add in the list, such as: 
-<pre>
-         'W3FLD1MD'     ) modtest=w3fld1md.o ;;
-</pre>
-
-### In model/bin/w3_new
-
-* Update w3_new with the new switch case.  Again, copy a template from the switch before adding to the list any routine that has the new switch. 
 
 ## How to install netcdf     
 ### Method 1 (aptitude)     
