@@ -8,15 +8,15 @@ This wiki provides information for developers of the WAVEWATCH III<sup>&reg;</su
 
 WAVEWATCH III<sup>&reg;</sup> is a community wave modeling framework that includes the latest scientific advancements in the field of wind-wave modeling and dynamics.
 
-| [[About WW3]] | [[ Developer Guide ]] |  [[Quick Start]] | [[FAQs page]] |
-|:------------------:|:-----------------:|:----------------------:|:----------------------:|
-| [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | [[/images/faq.png]] |
-| The Community Wave Modeling Framework WAVEWATCH III<sup>&reg;</sup> | Guidelines for contributing development back to WW3 | Brief steps to clone, build and run WW3 | FAQ and install tips for netcdf etc | 
+| [[About WW3]] | [[ Developer Guide ]] |  [[Quick Start]]  |
+|:------------------:|:-----------------:|:----------------------:|
+| [[/images/ww3_spectrum.png]] | [[/images/guide_book.png]] | [[/images/stopwatch-23-512.png]] | 
+| The Community Wave Modeling Framework WAVEWATCH III<sup>&reg;</sup> | Guidelines for contributing development back to WW3 | Brief steps to clone, build and run WW3 |
 
-| [[Tech Docs]] | [[WW3 News]] | [[Tools]] |
+| [[Tech Docs]]  | [[Tools]] | [[FAQs page]] |
 |:------------------:|:------------------:|:------------------:|
-| [[/images/tech_docs.png]] | [[/images/news_icon.jpeg]] | [[/images/Tools.jpg]]
-| References and technical documentation | Latest news about model development |  Tools and softwares for pre/post-processing |
+| [[/images/tech_docs.png]]  | [[/images/Tools.jpg]] | [[/images/faq.png]] |
+| References and technical documentation |  Tools and software for pre/post-processing |  FAQ and install tips for netcdf etc | 
 
 [Latest Public Release v6.07.1 19 April 2019](https://github.com/NOAA-EMC/WW3/releases/latest)
 
