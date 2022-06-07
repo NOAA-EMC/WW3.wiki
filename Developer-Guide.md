@@ -9,16 +9,16 @@ GitFlow is a branching style where there are two main branches, `main` and `deve
 WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted institutional repos. 
 
 * Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
-  + Code Managers: [Ali Abdolali and Jessica Meixner](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
+  + Code Managers: Ali Abdolali and Jessica Meixner
 * Trusted institutional repositories:
   + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
-    - Code Manager: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
+    - Code Manager: Mickael Accensi
   + [ERDC/USACE](https://github.com/erdc/WW3)
-    - Code Manager: [Tyler Hesser and Mary Briant Anderson](mailto:Tyler.Hesser@usace.army.mil)
+    - Code Manager: Tyler Hesser and Mary Bryant
   + [UK MetOffice](https://github.com/ukmo-waves/WW3)
-    - Code Manager: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)
-  + [ANL](https://github.com/E3SM-Project/WW3)
-    - Code Manager: [Steven Richard Brus](mailto:sbrus@anl.gov)
+    - Code Manager: Chris Bunney
+  + [E3SM](https://github.com/E3SM-Project/WW3)
+    - Code Manager: Steven Brus
 
 All development will be made by forks out of one of these trusted institutional repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
 
@@ -60,6 +60,7 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
     - [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - [ERDC/USACE](https://github.com/erdc/WW3)
     - [UK MetOffice](https://github.com/ukmo-waves/WW3)
+    - [E3SM](https://github.com/E3SM-Project/WW3)
 * Locate and click the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
 
 This creates a full copy of the WW3 repository under your user account.
@@ -111,15 +112,10 @@ Using `git push` to upstream repos will fail, and should not be attempted.
 Adding new or modifying existing features of WW3 should be done in a `feature` branch. This involves the development cycle steps below.
 
 Before you get started, please note some rules of engagement here:
-* Send the managers of the repo you forked from an email indicating what you are planning to develop,
-  + Authoritative repository code managers: [Ali Abdolali and Jessica Miexner](mailto:NCEP.List.WAVEWATCH@noaa.gov) 
-  + Trusted institutional repository code managers:
-    - Ifremer: [Mickael Accensi](mailto:mickael.accensi@ifremer.fr)
-    - ERDC/USACE: [Tyler Hesser](mailto:Tyler.Hesser@usace.army.mil)
-    - UK MetOffice: [Chris Bunney](mailto:christopher.bunney@metoffice.gov.uk)  
+* Create an [issue](https://github.com/NOAA-EMC/WW3/issues) with the planned feature update or reporting the bug fix being worked on.  
 * Create one `feature` branch for every single feature or single bugfix you will be working on. Do not bundle all features or bugfixes in a single branch,
   - This creates a situation where undeveloped features will get in the way of reintegrating mature work,
-  - Pull requests with more than one feature per branch will be returned.
+  - Pull requests with more than one feature per branch will be asked to split their development into multiple pull requests. 
 
 The development cycle steps:
 
