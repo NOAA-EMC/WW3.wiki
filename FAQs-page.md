@@ -3,17 +3,27 @@
 This page is a collection of frequently asked questions from WW3 users and developers.
 
 ## Index
-1 - [How to cite WAVEWATCH III<sup>&reg;</sup>](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-cite-wavewatch-iii)  
-2 - [How to debug error messages?](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-debug-error-messages)  
-3 - [How to avoid common cmake error with Intel IMPI 2018.1.163?]()
-4 - [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
-5 - [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis-and-Parmetis)  
-6 - [How to compile with PDLIB](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-compile-WW3-with-PDLIB)  
-7 - [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
-8 - [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
-9 - [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)    
-10 - [CFL condition](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#CFL-condition)    
-11 - [ww3_grib compilation](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#ww3_grib-compilation)   
+
+General: 
+
+* [How to cite WAVEWATCH III<sup>&reg;</sup>](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-cite-wavewatch-iii)  
+* [CFL condition](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#CFL-condition)    
+* [Executing heavy serial jobs](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)    
+
+Develop Branch (CMAKE build): 
+
+* [How to avoid common cmake error with Intel IMPI 2018.1.163?](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-avoid-common-cmake-error-with-intel-impi-20181163)
+
+
+Main Branch/Public Release (GNU Make build): 
+
+* [How to debug error messages?](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-debug-error-messages)  
+* [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
+* [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis-and-Parmetis)  
+* [How to compile with PDLIB](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-compile-WW3-with-PDLIB)  
+* [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
+* [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
+* [ww3_grib compilation](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#ww3_grib-compilation)   
 
 ## How to cite WAVEWATCH III<sup>&reg;</sup>
 
@@ -28,6 +38,47 @@ year={2019}}
 </pre>
 
 Please note that "WAVEWATCH III" should be in all capital letters and that the preferred way to shorten WAVEWATCH III is to use WW3. 
+
+## CFL condition 
+There are 4 timesteps for WW3 with explicit scheme:     
+**1- Global time step** (Should be a multiple of spatial time step).   
+**2- Spatial time step** (Should satisfy CFL).    
+**3- Spectral time step** (Should be a multiple of spatial time step).    
+**4- Minimum source term time step**.   
+
+The maximum allowable time step for spatial propagation is given by:    
+ 
+`Δt=123766 * Δx * cosd(max(latitude))*f`   
+
+where `Δx` is the resolution in degrees,`cosd(max(latitude))` is the cosine of the maximum latitude in degrees
+and `f` is the first frequency from ww3_grid.inp(nml).
+
+The spatial time step should be chosen as an integer close to this number (no fraction of seconds). 
+
+
+
+## Executing heavy serial jobs   
+Users might need to allocate a larger memory if a _`segmentation fault`_ occurs at model definition preparation step (ww3_grid) due to a large grid, preprocessing of field inputs (i.e. ww3_prnc), or postprocessing of model outputs (i.e. ww3_ounf/outf) due to a heavy out_grd.ww3.   
+In this case, it is recommended to use compute nodes instead of login nodes on HPC environments for serial executables.   
+
+
+## How to avoid common cmake error with Intel IMPI 2018.1.163?
+
+A common error when using Intel IMPI 2018.1.163 is the following: 
+
+```
+b47f:edada740: 683 us(683 us):  open_hca: device mlx5_0 not found
+[0] MPI startup(): dapl fabric is not available and fallback fabric is
+not enabled
+```
+
+to avoid this error, the workaround is to disable the environment variable I_MPI_DEVICE by doing either :
+
+```
+unsetenv I_MPI_DEVICE
+export -n I_MPI_DEVICE
+```
+
 
 ## How to debug error messages: 
 
@@ -109,25 +160,6 @@ So you need to add the variable flx into the make_makefile for the appropriate p
                  IO='w3iogrmd w3iopomd'
                 aux='constants w3servmd w3timemd w3arrymd w3dispmd w3gsrumd' ;;
 </pre>
-
-
-## How to avoid common cmake error with Intel IMPI 2018.1.163?
-
-A common error when using Intel IMPI 2018.1.163 is the following: 
-
-```
-b47f:edada740: 683 us(683 us):  open_hca: device mlx5_0 not found
-[0] MPI startup(): dapl fabric is not available and fallback fabric is
-not enabled
-```
-
-to avoid this error, the workaround is to disable the environment variable I_MPI_DEVICE by doing either :
-
-```
-unsetenv I_MPI_DEVICE
-export -n I_MPI_DEVICE
-```
-
 
 
 ## How to install netcdf     
@@ -222,29 +254,6 @@ module load hpc-intel hpc-impi netcdf bacio w3nco g2 jasper png zlib
 `cp switch<user_defined> switch`   
 `./w3_make` or `./w3_automake`   
   
-
-
-## Executing heavy serial jobs   
-Users might need to allocate a larger memory if a _`segmentation fault`_ occurs at model definition preparation step (ww3_grid) due to a large grid, preprocessing of field inputs (i.e. ww3_prnc), or postprocessing of model outputs (i.e. ww3_ounf/outf) due to a heavy out_grd.ww3.   
-In this case, it is recommended to use compute nodes instead of login nodes on HPC environments for serial executables.   
-
-## CFL condition 
-There are 4 timesteps for WW3 with explicit scheme:     
-**1- Global time step** (Should be a multiple of spatial time step).   
-**2- Spatial time step** (Should satisfy CFL).    
-**3- Spectral time step** (Should be a multiple of spatial time step).    
-**4- Minimum source term time step**.   
-
-The maximum allowable time step for spatial propagation is given by:    
- 
-`Δt=123766 * Δx * cosd(max(latitude))*f`   
-
-where `Δx` is the resolution in degrees,`cosd(max(latitude))` is the cosine of the maximum latitude in degrees
-and `f` is the first frequency from ww3_grid.inp(nml).
-
-The spatial time step should be chosen as an integer close to this number (no fraction of seconds). 
-
-
 ## ww3_grib compilation    
 
 In order to compile ww3_grib, the following modules are required:    
