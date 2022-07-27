@@ -2,13 +2,14 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
+| Benoit | [#744](https://github.com/NOAA-EMC/WW3/pull/744) | 7/28 | Waiting for final review | Small bug fixes |
+| Benoit | [#741](https://github.com/NOAA-EMC/WW3/pull/741) | - | Looking at possible issues | Bug fix for negative peak frequency |
+| Benoit | [#743](https://github.com/NOAA-EMC/WW3/pull/743) | - | Looking at possible issues | Gint ice mask |
 |  @mickaelaccensi | [#602](https://github.com/NOAA-EMC/WW3/pull/602) | - | Draft PR | Namelist (Parts merged in separate PRs |
 | Aron Roland | [#692](https://github.com/NOAA-EMC/WW3/pull/692) | - | Draft PR | scal_limiter |
 | NOS | [#713](https://github.com/NOAA-EMC/WW3/pull/713) | - | on hold | fix in compiler option for gcc/gfortran >= 10 for GNU build and CMAKE will be only build moving forward |
 | NCEP | [#726](https://github.com/NOAA-EMC/WW3/pull/726) | - | Draft PR | Remove GNU Build |
-| Benoit | [#741](https://github.com/NOAA-EMC/WW3/pull/741) | - | 7/27 | Bug fix for negative peak frequency |
-| Benoit | [#743](https://github.com/NOAA-EMC/WW3/pull/743) | - | 7/28 | Gint ice mask |
-| Benoit | [#744](https://github.com/NOAA-EMC/WW3/pull/744) | - | 7/29 | Small bug fixes |
+
 
 
 The following is the commit queue for the branch dev/ufs-weather-model: 
