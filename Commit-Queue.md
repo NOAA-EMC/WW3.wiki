@@ -3,8 +3,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Name | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | Benoit | [#744](https://github.com/NOAA-EMC/WW3/pull/744) | 7/29 | Merged | Small bug fixes |
-| Jessica | [#745](https://github.com/NOAA-EMC/WW3/pull/745) | 8/1 |  Waiting for 1 more Review | Replace w3nco/2.4.1 to w3emc/2.9.2  |
-| Chris | [#747](https://github.com/NOAA-EMC/WW3/pull/747) | 8/1 |  Testing | Set a default endian value  |
+| Jessica | [#745](https://github.com/NOAA-EMC/WW3/pull/745) | 8/1 |  Ready to be Merged | Replace w3nco/2.4.1 to w3emc/2.9.2  |
+| Chris | [#747](https://github.com/NOAA-EMC/WW3/pull/747) | 8/1 |  Ready to be merged | Set a default endian value  |
 | NCEP | [#726](https://github.com/NOAA-EMC/WW3/pull/726) | - | Draft PR | Remove GNU Build |
 | Benoit | [#741](https://github.com/NOAA-EMC/WW3/pull/741) | - | Looking at possible issues | Bug fix for negative peak frequency |
 | Benoit | [#743](https://github.com/NOAA-EMC/WW3/pull/743) | - | Looking at possible issues | Gint ice mask |
