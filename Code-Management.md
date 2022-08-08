@@ -123,3 +123,10 @@ The WW3 code managers will periodically sync development from the develop branch
 * The production branches should be created from the develop branch. 
 * While emergency fixes are needed, please be sure to reintegrate any development back to the develop branch (following proper protocols for the develop branch (ie, tested, documented, etc) as soon as possible. 
 * Production branches will be restricted and require a PR to merge to them. 
+
+
+# Automatic tests update for Github Action
+
+Whenever the spack.yaml changes due to changes in libraries, the CI ends up with an error due to dependencies unless the hash of the spack.yaml in the cache_key variable changes manually (i.e. gnu5 > gnu6).
+
+
