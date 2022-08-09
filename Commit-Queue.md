@@ -6,7 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Jessica | [#745](https://github.com/NOAA-EMC/WW3/pull/745) | 8/1 |  Merged | Replace w3nco/2.4.1 to w3emc/2.9.2  |
 | Kyle (NCEP) | [#752](https://github.com/NOAA-EMC/WW3/pull/752) | 8/8 |  Merged | Github action-hash of the spack.yaml |
 | Chris | [#747](https://github.com/NOAA-EMC/WW3/pull/747) | 8/1 |  Merged | Set a default endian value  |
-| Matt (NCEP) | [#748](https://github.com/NOAA-EMC/WW3/pull/748) | - |  one tiny change, need confirmation from Chris/Mickael | Doxygen 3 |
+| Matt (NCEP) | [#748](https://github.com/NOAA-EMC/WW3/pull/748) | 8/8 |  Merged | Doxygen 3 |
 UKMET | [#753](https://github.com/NOAA-EMC/WW3/pull/753) | Draft PR | smc datadim |
 | NCEP | [#726](https://github.com/NOAA-EMC/WW3/pull/726) | - | Draft PR | Remove GNU Build |
 | Benoit | [#741](https://github.com/NOAA-EMC/WW3/pull/741) | - | Looking at possible issues | Bug fix for negative peak frequency |
