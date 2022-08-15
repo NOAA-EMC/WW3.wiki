@@ -13,7 +13,7 @@ UKMET | [#753](https://github.com/NOAA-EMC/WW3/pull/753) | Draft PR | smc datadi
 | Benoit | [#743](https://github.com/NOAA-EMC/WW3/pull/743) | - | Looking at possible issues/has a PR dependency (ounf) otherwise the changes do not show up | Gint ice mask |
 |  @mickaelaccensi | [#602](https://github.com/NOAA-EMC/WW3/pull/602) | - | Draft PR | Namelist (Parts merged in separate PRs |
 | Aron Roland | [#692](https://github.com/NOAA-EMC/WW3/pull/692) | - | Draft PR | scal_limiter |
-| NOS | [#713](https://github.com/NOAA-EMC/WW3/pull/713) | - | on hold | fix in compiler option for gcc/gfortran >= 10 for GNU build and CMAKE will be only build moving forward |
+
 
 
 The following is the commit queue for the branch dev/ufs-weather-model: 
