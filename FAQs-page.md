@@ -179,7 +179,7 @@ The following scripts provide guidelines to install netcdf4 properly for use wit
 * [Intel netcdf installer](files/install_netcdf4_intel.sh.gz) (Download only)
 
 ## How to install Metis and Parmetis   
-Download the Metis and Parmetis from the [link](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download)   
+Download the Metis and Parmetis from the [link](https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/parmetis/4.0.3-4/parmetis_4.0.3.orig.tar.gz)   
 **for Metis**   
 `module purge`   
 load compiler and mpi libraries   
