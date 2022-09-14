@@ -1,4 +1,4 @@
-# WW3 Code Style Standards 
+
 
 ## White Space 
 * No tabs 
