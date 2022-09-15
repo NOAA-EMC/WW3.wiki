@@ -4,17 +4,6 @@ The core of the framework consists of the WAVEWATCH III<sup>&reg;</sup> third-ge
 
 WAVEWATCH III<sup>&reg;</sup> solves the random phase spectral action density balance equation for wavenumber-direction spectra. The implicit assumption of this equation is that properties of medium (water depth and current) as well as the wave field itself vary on time and space scales that are much larger than the variation scales of a single wave. The model includes options for shallow-water (surf zone) applications, as well as wetting and drying of grid points. Propagation of a wave spectrum can be solved using regular (rectilinear or curvilinear) and unstructured (triangular) grids.
 
-For more detailed information:
-
-[[Physics]]
-
-[[Numerics]]
-
-[[Output Options]]
-
-[MetEd WAVEWATCH III Course (requires login)](https://www.meted.ucar.edu/oceans/wavewatch3/)
-
-
 ## WAVEWATCH III<sup>&reg;</sup> Public releases:
 
 Here are the previous official model releases followed by their key added/modified features and capabilities and code structure changes. The present version (v7.xx) is actively under development and available to the public based on the previous official model release (version 6.07). 
