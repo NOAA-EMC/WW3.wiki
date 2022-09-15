@@ -4,6 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | UKMET | [#753](https://github.com/NOAA-EMC/WW3/pull/753)| 9/2 | Merged | smc datadim |
 | [MathieuDutSik](https://github.com/MathieuDutSik) | [#759](https://github.com/NOAA-EMC/WW3/pull/759) | 9/6 | Merged | update to debug statements |
+|  [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#783](https://github.com/NOAA-EMC/WW3/pull/784) | 9/15 | Merged | Doxygen template update, no regtests run |
 |  [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#781](https://github.com/NOAA-EMC/WW3/pull/781) | 9/15 | Comp Script Running | Doxygen, no answer changes | 
 |  [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#784](https://github.com/NOAA-EMC/WW3/pull/784) | 9/16 | Starting matrix | Speed/scaling improvements |
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | 9/19 | Reviewing regtest results (taking longer than expected) | Bug fix for negative peak frequency |
