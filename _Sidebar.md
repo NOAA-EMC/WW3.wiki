@@ -5,3 +5,4 @@ Quick Links
 * [Developers Guide](https://github.com/NOAA-EMC/WW3/wiki/Developer-Guide)
 * [Tools](https://github.com/NOAA-EMC/WW3/wiki/Tools)
 * [Documents](https://github.com/NOAA-EMC/WW3/wiki/Tech-Docs)
+* [Commit Queue](https://github.com/NOAA-EMC/WW3/wiki/Commit-Queue)
