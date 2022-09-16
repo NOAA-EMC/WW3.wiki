@@ -1,6 +1,6 @@
 The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch.
 
-| Name | Pull request number | Estimated Commit Date | Status |	Comment |
+| PR Author | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MathieuDutSik](https://github.com/MathieuDutSik) | [#759](https://github.com/NOAA-EMC/WW3/pull/759) | 9/6 | Merged | update to debug statements |
 |  [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#783](https://github.com/NOAA-EMC/WW3/pull/784) | 9/15 | Merged | Doxygen template update, no regtests run |
@@ -12,7 +12,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
-| Name | Pull request number | Estimated Commit Date | Status |	Comment |
+| PR Author | Pull request number | Estimated Commit Date | Status |	Comment |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#780](https://github.com/NOAA-EMC/WW3/pull/780) | 9/16 |  | Mesh Cap Update, UFS PR [1366](https://github.com/ufs-community/ufs-weather-model/pull/1366) | 
 
