@@ -5,7 +5,7 @@ This wiki page describes the code management of this repository.
 The pull request process is documented in [this section](https://github.com/NOAA-EMC/WW3/wiki/Developer-Guide#5-reintegrate-to-main-repo-open-a-pull-request) of our Developer's Guide. 
 
 * Make sure your develop is up to date with the authoritative repository. 
-* A pull request will be accepted first to a branch of the NCEP repository, and only reintegrated to the develop branch after passing all tests, unless it has been made by a trusted repository that has followed the regression testing standards fully (make sure to communicate with the developer that the pull request has not gone straight to the develop branch if the case),
+* A pull request will only be reintegrated to the develop branch after passing all tests, unless it has been made by a trusted repository that has followed the regression testing standards fully (make sure to communicate with the developer that the pull request has not gone straight to the develop branch if the case),
   + **Regression testing**: The full matrix with same y/n options as regtest/bin/matrix_ncep should be completed. 
   + **Comparing output of Regression Tests**: matrix.comp should be used to compare results with the current develop branch. 
   + Add the summary output of matrix.comp to the pull request back to the authoritative repository. 
