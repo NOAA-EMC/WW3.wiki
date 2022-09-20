@@ -7,8 +7,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 |  [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#781](https://github.com/NOAA-EMC/WW3/pull/781) | 9/15 | Merged | Doxygen, no answer changes | 
 |  [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#784](https://github.com/NOAA-EMC/WW3/pull/784) | 9/16 | Merged | Speed/scaling improvements |
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | 9/20 | Reviewing regtest results (taking longer than expected) | Bug fix for negative peak frequency |
-| [MathieuDutSik](https://github.com/MathieuDutSik)| [#791][https://github.com/NOAA-EMC/WW3/pull/791]| 9/20 |-|  Debug clean-up | 
-| [MathieuDutSik](https://github.com/MathieuDutSik)| [#792][https://github.com/NOAA-EMC/WW3/pull/792]| 9/21 |-|  Debug clean-up Round 2 | 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#791](https://github.com/NOAA-EMC/WW3/pull/791)| 9/20 |-|  Debug clean-up | 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#792](https://github.com/NOAA-EMC/WW3/pull/792)| 9/21 |-|  Debug clean-up Round 2 | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA/) | [#793](https://github.com/NOAA-EMC/WW3/pull/793) | 9/22 | - | Remove obsolete switches | 
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#743](https://github.com/NOAA-EMC/WW3/pull/743) | - | Draft PR | gint updates |
 
