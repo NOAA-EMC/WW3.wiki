@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#791](https://github.com/NOAA-EMC/WW3/pull/791)| 9/19 | Merged|  Debug clean-up | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA/) | [#793](https://github.com/NOAA-EMC/WW3/pull/793) | 9/21 | Merged | Remove obsolete switches | 
-| [MathieuDutSik](https://github.com/MathieuDutSik)| [#792](https://github.com/NOAA-EMC/WW3/pull/792)| 9/22 |Running Regtests|  Debug clean-up Round 2 | 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#792](https://github.com/NOAA-EMC/WW3/pull/792)| 9/22 | Merged|  Debug clean-up Round 2 | 
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | - | Resolving a debug mode issue  | Bug fix for negative peak frequency |
 
 
