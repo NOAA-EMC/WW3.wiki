@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#792](https://github.com/NOAA-EMC/WW3/pull/792)| 9/22 | Merged|  Debug clean-up Round 2 | 
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#804](https://github.com/NOAA-EMC/WW3/pull/804) | 9/27 |  Running tests |  Updates for automatic indentation to work | 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#805](https://github.com/NOAA-EMC/WW3/pull/805)| 9/28 | - | PDLIB_exchange2Dreal is replaced by PDLIB_exchange2Dreal_zero | 
-| [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/807) | 9/28 | - | Removes FP1/THP1 (also fixes debug issue for 741) |
+| [benoitp-cmc](https://github.com/benoitp-cmc)| [#807](https://github.com/NOAA-EMC/WW3/pull/807) | 9/28 | - | Removes FP1/THP1 (also fixes debug issue for 741) |
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | 9/29 | (Requires 807 first)  | Bug fix for negative peak frequency |
 
 
