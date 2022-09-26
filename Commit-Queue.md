@@ -5,6 +5,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#791](https://github.com/NOAA-EMC/WW3/pull/791)| 9/19 | Merged|  Debug clean-up | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA/) | [#793](https://github.com/NOAA-EMC/WW3/pull/793) | 9/21 | Merged | Remove obsolete switches | 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#792](https://github.com/NOAA-EMC/WW3/pull/792)| 9/22 | Merged|  Debug clean-up Round 2 | 
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#804](https://github.com/NOAA-EMC/WW3/pull/804) | 9/27 |  - |  Updates for automatic indentation to work | 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#805](https://github.com/NOAA-EMC/WW3/pull/805)| 9/28 | - | PDLIB_exchange2Dreal is replaced by PDLIB_exchange2Dreal_zero | 
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | - | Resolving a debug mode issue  | Bug fix for negative peak frequency |
 
 
