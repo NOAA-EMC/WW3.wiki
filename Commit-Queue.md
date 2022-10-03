@@ -8,8 +8,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#804](https://github.com/NOAA-EMC/WW3/pull/804) | 9/26 |  Merged |  Updates for automatic indentation to work | 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#805](https://github.com/NOAA-EMC/WW3/pull/805)| 9/27 | Merged | PDLIB_exchange2Dreal is replaced by PDLIB_exchange2Dreal_zero | 
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#807](https://github.com/NOAA-EMC/WW3/pull/807) | 9/27 | Merged | Removes FP1/THP1 (also fixes debug issue for 741) |
-| [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | 9/30 | -  | Bug fix for negative peak frequency |
-| [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/05 |  Draft PR | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
+| [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | 10/03 | Merged  | Bug fix for negative peak frequency |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#812](https://github.com/NOAA-EMC/WW3/pull/812) | 10/03 | -  | air density fix |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#813](https://github.com/NOAA-EMC/WW3/pull/813) | 10/04 | -  | doxygen updates |
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#814](https://github.com/NOAA-EMC/WW3/pull/814)| 10/05 | - |  json switch file update| 
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  Draft PR | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
 
 
 Note, there is a two-day downtime for the machine we're currently are running regression tests on and there are extremely long queues (multiple days) on the other machine.  Therefore, PRs not merged Tuesday (9/27) will likely wait until Friday (9/30) before being merged. 
