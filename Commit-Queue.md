@@ -13,7 +13,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#813](https://github.com/NOAA-EMC/WW3/pull/813) | 10/04 | -  | doxygen updates |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#814](https://github.com/NOAA-EMC/WW3/pull/814)| 10/05 | - |  json switch file update| 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#815](https://github.com/NOAA-EMC/WW3/pull/815)| 10/05 | - |  removal of commented out code| 
-| [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  Draft PR | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  - | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
 
 
 Note, there is a two-day downtime for the machine we're currently are running regression tests on and there are extremely long queues (multiple days) on the other machine.  Therefore, PRs not merged Tuesday (9/27) will likely wait until Friday (9/30) before being merged. 
