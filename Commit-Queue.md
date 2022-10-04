@@ -9,9 +9,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#805](https://github.com/NOAA-EMC/WW3/pull/805)| 9/27 | Merged | PDLIB_exchange2Dreal is replaced by PDLIB_exchange2Dreal_zero | 
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#807](https://github.com/NOAA-EMC/WW3/pull/807) | 9/27 | Merged | Removes FP1/THP1 (also fixes debug issue for 741) |
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#741](https://github.com/NOAA-EMC/WW3/pull/741) | 10/03 | Merged  | Bug fix for negative peak frequency |
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#812](https://github.com/NOAA-EMC/WW3/pull/812) | 10/03 | -  | air density fix |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#812](https://github.com/NOAA-EMC/WW3/pull/812) | 10/03 | Merged  | air density fix |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#813](https://github.com/NOAA-EMC/WW3/pull/813) | 10/04 | -  | doxygen updates |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#814](https://github.com/NOAA-EMC/WW3/pull/814)| 10/05 | - |  json switch file update| 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#815](https://github.com/NOAA-EMC/WW3/pull/815)| 10/05 | - |  removal of commented out code| 
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  Draft PR | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
 
 
