@@ -11,9 +11,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  - | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
 
 
-Note, there is a two-day downtime for the machine we're currently are running regression tests on and there are extremely long queues (multiple days) on the other machine.  Therefore, PRs not merged Tuesday (9/27) will likely wait until Friday (9/30) before being merged. 
-
-
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
