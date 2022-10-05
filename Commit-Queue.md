@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#812](https://github.com/NOAA-EMC/WW3/pull/812) | 10/03 | Merged  | air density fix |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#813](https://github.com/NOAA-EMC/WW3/pull/813) | 10/05 | Merged | doxygen updates |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#814](https://github.com/NOAA-EMC/WW3/pull/814)| 10/05 | Merged |  json switch file update| 
-| [MathieuDutSik](https://github.com/MathieuDutSik)| [#815](https://github.com/NOAA-EMC/WW3/pull/815)| 10/05 | - |  removal of commented out code| 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#815](https://github.com/NOAA-EMC/WW3/pull/815)| 10/05 | Merged |  removal of commented out code| 
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  - | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
 
 
