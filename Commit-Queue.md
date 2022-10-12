@@ -9,6 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#814](https://github.com/NOAA-EMC/WW3/pull/814)| 10/05 | Merged |  json switch file update| 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#815](https://github.com/NOAA-EMC/WW3/pull/815)| 10/05 | Merged |  removal of commented out code| 
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  Merged | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#818](https://github.com/NOAA-EMC/WW3/pull/818)| 10/13 | - |  Simplification of #ifdef statements| 
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
@@ -16,5 +17,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#780](https://github.com/NOAA-EMC/WW3/pull/780) | 9/19 |  Merged | Mesh Cap Update, UFS PR [1366](https://github.com/ufs-community/ufs-weather-model/pull/1366) | 
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#817](https://github.com/NOAA-EMC/WW3/pull/817) | - | -  | Sync develop |
 
 
