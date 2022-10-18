@@ -11,6 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#808](https://github.com/NOAA-EMC/WW3/pull/808) | 10/06 |  Merged | FYI- This will be a disruptive change.  This PR applies auto-formatting for white space | 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#818](https://github.com/NOAA-EMC/WW3/pull/818)| 10/13 | Merged |  Simplification of #ifdef statements| 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#820](https://github.com/NOAA-EMC/WW3/pull/820)| 10/17 | Merged |  Block 2 of #ifdef statements| 
+| [MathieuDutSik](https://github.com/MathieuDutSik)| [#824](https://github.com/NOAA-EMC/WW3/pull/824)| 10/19 |  -  |  Debug compile updates| 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
