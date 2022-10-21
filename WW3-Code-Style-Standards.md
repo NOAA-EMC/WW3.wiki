@@ -7,6 +7,7 @@
   * 2 spaces will be used for indentation 
   * Open statements (ie if/do) should align with their closing statements (end)
   * The first 6 columns will no longer be reserved for spaces (ie no more fixed-format fortran)
+* For consistency, no space between '#' and the corresponding 'if' or 'end' statements
 
 ## Line Length
 * The preference is to keep line length under 80 characters although up to 100 can be used by code or 120 by comment lines.   
