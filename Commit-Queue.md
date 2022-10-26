@@ -12,6 +12,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#780](https://github.com/NOAA-EMC/WW3/pull/780) | 9/19 |  Merged | Mesh Cap Update, UFS PR [1366](https://github.com/ufs-community/ufs-weather-model/pull/1366) | 
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#817](https://github.com/NOAA-EMC/WW3/pull/817) | 10/26 | -  | Sync develop |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#817](https://github.com/NOAA-EMC/WW3/pull/817) | 10/26 | Merged | Sync develop |
 
 
