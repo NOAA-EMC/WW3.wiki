@@ -5,7 +5,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#818](https://github.com/NOAA-EMC/WW3/pull/818)| 10/13 | Merged |  Simplification of #ifdef statements| 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#820](https://github.com/NOAA-EMC/WW3/pull/820)| 10/17 | Merged |  Block 2 of #ifdef statements| 
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#824](https://github.com/NOAA-EMC/WW3/pull/824)| 10/19 |  Merged  |  Debug compile updates| 
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#841](https://github.com/NOAA-EMC/WW3/pull/825) | 10/31  |  - | Doxygen updates |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#841](https://github.com/NOAA-EMC/WW3/pull/825) | 10/31  | Merged | Doxygen updates |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#825](https://github.com/NOAA-EMC/WW3/pull/825) | 11/2  | Waiting for additional code reviews | MTAG update |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
