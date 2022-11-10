@@ -1,4 +1,4 @@
-The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch.
+The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here. 
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
