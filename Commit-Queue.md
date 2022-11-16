@@ -8,8 +8,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#841](https://github.com/NOAA-EMC/WW3/pull/825) | 10/31  | Merged | Doxygen updates |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#825](https://github.com/NOAA-EMC/WW3/pull/825) | 11/1  | Merged | MTAG update |
 | [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Waiting for CI fixes | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#851](https://github.com/NOAA-EMC/WW3/pull/851) | -  | 11/14 |  charn for w3uice |
-| [DeniseWorthen](https://github.com/DeniseWorthen)| [#848](https://github.com/NOAA-EMC/WW3/pull/848) | -  | 11/15 |  memcheck cleanup|
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#851](https://github.com/NOAA-EMC/WW3/pull/851) | Merged  | 11/14 |  charn for w3uice |
+| [DeniseWorthen](https://github.com/DeniseWorthen)| [#848](https://github.com/NOAA-EMC/WW3/pull/848) | -  | issue in regrets |  memcheck cleanup|
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
