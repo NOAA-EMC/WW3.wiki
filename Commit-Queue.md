@@ -11,6 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Waiting for CI fixes | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#848](https://github.com/NOAA-EMC/WW3/pull/848) | -  | issue in regtests |  memcheck cleanup/refactor|
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#852](https://github.com/NOAA-EMC/WW3/pull/852) | -  | - | typo correction|
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#854](https://github.com/NOAA-EMC/WW3/pull/854) | -  | - | Regtest compiler update Intel 2022|
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
