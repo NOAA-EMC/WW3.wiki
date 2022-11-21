@@ -4,10 +4,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [MathieuDutSik](https://github.com/MathieuDutSik)| [#818](https://github.com/NOAA-EMC/WW3/pull/818)| 10/13 | Merged |  Simplification of #ifdef statements| 
-| [MathieuDutSik](https://github.com/MathieuDutSik)| [#820](https://github.com/NOAA-EMC/WW3/pull/820)| 10/17 | Merged |  Block 2 of #ifdef statements| 
-| [MathieuDutSik](https://github.com/MathieuDutSik)| [#824](https://github.com/NOAA-EMC/WW3/pull/824)| 10/19 |  Merged  |  Debug compile updates| 
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#841](https://github.com/NOAA-EMC/WW3/pull/825) | 10/31  | Merged | Doxygen updates |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#825](https://github.com/NOAA-EMC/WW3/pull/825) | 11/1  | Merged | MTAG update |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#851](https://github.com/NOAA-EMC/WW3/pull/851) | 11/14  | Merged |  charn for w3uice |
 | [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Waiting for CI fixes | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
