@@ -1,4 +1,6 @@
-The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here. 
+The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here.  
+
+**Note:** Given the Thanksgiving holiday in the US on Thursday, Nov 24 we except queue times to be slow this week. In the meantime, Happy Thanksgiving to all in the WW3 community - we are grateful for you!  Queue times will also likely be slow the last two weeks of December. 
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
