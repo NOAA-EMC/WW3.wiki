@@ -7,6 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#825](https://github.com/NOAA-EMC/WW3/pull/825) | 11/1  | Merged | MTAG update |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#851](https://github.com/NOAA-EMC/WW3/pull/851) | 11/14  | Merged |  charn for w3uice |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#854](https://github.com/NOAA-EMC/WW3/pull/854) | 11/18  | Merged | Regtest compiler update Intel 2022|
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#857](https://github.com/NOAA-EMC/WW3/pull/857) | 11/22  | Merged | ifdef fix for charn |
 | [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Waiting for CI fixes | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#848](https://github.com/NOAA-EMC/WW3/pull/848) | -  | issue in regtests |  memcheck cleanup/refactor|
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#852](https://github.com/NOAA-EMC/WW3/pull/852) | -  | - | typo correction|
