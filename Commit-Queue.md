@@ -9,7 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#866](https://github.com/NOAA-EMC/WW3/pull/866) | 12/14 | Merged | Update for hera modules for NCEP |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#862](https://github.com/NOAA-EMC/WW3/pull/862) | 12/15 | Reviewing | Doxygen marked files, 7th subset |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#852](https://github.com/NOAA-EMC/WW3/pull/852) | -  | Requested Changes | typo correction|
-| [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Waiting for develop to be merged, Reviewing PR | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
+| [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Troubleshooting SCOTCH/cmake issue | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
