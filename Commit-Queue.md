@@ -1,6 +1,6 @@
 The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here.  
 
-**Note:** Given the Thanksgiving holiday in the US on Thursday, Nov 24 we except queue times to be slow this week. In the meantime, Happy Thanksgiving to all in the WW3 community - we are grateful for you!  Queue times will also likely be slow the last two weeks of December. 
+**Note:** Given observed holidays in the US (Christmas, Monday 12/26/2022, and New Year's Day, Monday 01/02/2023) Queue times are expected be slow the last two weeks of December.  Additionally, we would like to extend our thanks to the WW3 Community for your collaboration during 2022, and wish you happy and safe holidays as we welcome the new year!
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
@@ -9,7 +9,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#866](https://github.com/NOAA-EMC/WW3/pull/866) | 12/14 | Merged | Update for hera modules for NCEP |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA)| [#862](https://github.com/NOAA-EMC/WW3/pull/862) | 12/16| Merged | Doxygen marked files, 7th subset |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#852](https://github.com/NOAA-EMC/WW3/pull/852) | -  | Requested Changes | typo correction|
-| [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Troubleshooting SCOTCH/cmake issue | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
+| [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Verifying SCOTCH build fix | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
+| [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | -  | Reviewing | STAB3 air-sea temp fix |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
