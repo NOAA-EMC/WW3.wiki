@@ -1,6 +1,4 @@
-The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here.  
-
-**Note:** Given observed holidays in the US (Christmas, Monday 12/26/2022, and New Year's Day, Monday 01/02/2023) Queue times are expected be slow the last two weeks of December.  Additionally, we would like to extend our thanks to the WW3 Community for your collaboration during 2022, and wish you happy and safe holidays as we welcome the new year!
+The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here.
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
