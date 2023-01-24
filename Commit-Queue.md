@@ -5,6 +5,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#852](https://github.com/NOAA-EMC/WW3/pull/852) | -  | Requested Changes | Typo correction|
 | [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | -  | Troubleshoot orion SCOTCH build | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Waiting for test case | STAB3 air-sea temp fix |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#858](https://github.com/NOAA-EMC/WW3/pull/858) | - | Starting Regtests | Duplicated oasis get calls |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
