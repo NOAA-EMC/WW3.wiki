@@ -13,5 +13,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#863](https://github.com/NOAA-EMC/WW3/pull/863) | 01/04 | Merged | Ungridded dims for partitioned Stokes drift in Mesh cap  | 
-| [pjpegion](https://github.com/pjpegion) | [#871](https://github.com/NOAA-EMC/WW3/pull/871) | - | Pending review | Fix clock initialization for restart |
+| [pjpegion](https://github.com/pjpegion) | [#871](https://github.com/NOAA-EMC/WW3/pull/871) | - | Approved by WW3 code manager, others are welcome to review.  Waiting for date of commit from ufs-weather-model | Fix clock initialization for restart |
 
