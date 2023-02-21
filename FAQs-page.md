@@ -180,7 +180,7 @@ The following scripts provide guidelines to install netcdf4 properly for use wit
 * [Intel netcdf installer](files/install_netcdf4_intel.sh.gz) (Download only)
 
 ## How to install Metis and Parmetis
-Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/parmetis/4.0.3-4/parmetis_4.0.3.orig.tar.gz), which includes both Metis and Parmetis.  Then build Metis, followed by Parmetis. 
+Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/parmetis/4.0.3-4/parmetis_4.0.3.orig.tar.gz), which includes both Metis and Parmetis.  Then build Metis, followed by Parmetis, as shown below 
 
 ```
 PARMETIS_INSTALL=<path-to-install>         # User sets location for where to install
@@ -212,7 +212,7 @@ make config cc=mpiicc                \
 make VERBOSE=1                       |& tee parmetis-make.out
 make install
 ```
-After a successful install the files _`libmetis.a`_ _`libparmetis.a`_, will be located at `$PARMETIS_INSTALL/lib`.  To reference these `.a` files in `bash` use
+After a successful install the files _`libmetis.a`_ _`libparmetis.a`_, will be located at `$PARMETIS_INSTALL/lib`.  To reference Metis/Parmetis from a `bash` script use
 ```
 export METIS_PATH=$PARMETIS_INSTALL
 ```
@@ -244,7 +244,7 @@ cmake -DCMAKE_Fortran_COMPILER=<F90-compiler>   \
 make  VERBOSE=1                                 |& tee make.out
 make  install
 ```
-After a successful install the files _`libptscotch.a`_ and _`libscotch.a`_ among others, will be located at `$SCOTCH_INSTALL/lib`.  To reference these `.a` files in `bash` use
+After a successful install the files _`libptscotch.a`_ and _`libscotch.a`_ among others, will be located at `$SCOTCH_INSTALL/lib`.  To reference SCOTCH from a `bash` script use
 ```
 export SCOTCH_PATH=$SCOTCH_INSTALL
 ```
