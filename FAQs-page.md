@@ -182,7 +182,7 @@ The following scripts provide guidelines to install netcdf4 properly for use wit
 Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/parmetis/4.0.3-4/parmetis_4.0.3.orig.tar.gz), which includes both Metis and Parmetis.  Then build Metis, followed by Parmetis. 
 
 ```
-PARMETIS_INSTALL=<path-to-install>         # User sets location for install
+PARMETIS_INSTALL=<path-to-install>         # User sets location for where to install
 
 # Dependencies
 #   * cmake
@@ -213,8 +213,41 @@ make install
 ```
 After a successful install the files _`libmetis.a`_ _`libparmetis.a`_, will be located at `$PARMETIS_INSTALL/lib`.  To reference these `.a` files in `bash` use
 ```
-export METIS_PATH=$PARMETIS_INSTALL/lib
+export METIS_PATH=$PARMETIS_INSTALL
 ```
+
+
+## How to install SCOTCH
+A recent version GNU is needed for part of the SCOTCH build, even if your Fortran90 compiler is not GNU (ex, Intel).  So in this case both
+compilers need to be available. In the instructions below the user needs to fill in the `SCOTCH_PATH` variable to your desired path, as well as replace
+the placeholders in the `cmake` command `<C-compiler>`, and `<F90-compiler>`
+```
+SCOTCH_INSTALL=<path-to-install>         # User sets location for where to install
+
+#  Dependencies:
+#    - cmake
+#    - Fortran90 compiler
+#    - MPI
+#    - GNU
+#
+
+git clone https://gitlab.inria.fr/scotch/scotch.git
+cd scotch
+git checkout v7.0.3
+mkdir build && cd build
+
+cmake -DCMAKE_Fortran_COMPILER=<F90-compiler>   \
+      -DCMAKE_C_COMPILER=<C-compiler>           \
+      -DCMAKE_INSTALL_PREFIX=$SCOTCH_INSTALL    \
+      -DCMAKE_BUILD_TYPE=Release ..             |& tee cmake.out
+make  VERBOSE=1                                 |& tee make.out
+make  install
+```
+After a successful install the files _`libptscotch.a`_ and _`libscotch.a`_ among others, will be located at `$SCOTCH_INSTALL/lib`.  To reference these `.a` files in `bash` use
+```
+export SCOTCH_PATH=$SCOTCH_INSTALL
+```
+
 
 ## How to compile WW3 with PDLIB      
 1. Compile metis and parmetis libraries following [link](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis).   
