@@ -20,6 +20,7 @@ Main Branch/Public Release (GNU Make build):
 * [How to debug error messages?](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-debug-error-messages)  
 * [How to install netcdf](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-netcdf)   
 * [How to install Metis/Parmetis](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis-and-Parmetis)  
+* [How to install SCOTCH](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-SCOTCH)  
 * [How to compile with PDLIB](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-compile-WW3-with-PDLIB)  
 * [For MACOSX with gfortran](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)    
 * [How to compile WW3 using NOAA hpc-stack](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)   
