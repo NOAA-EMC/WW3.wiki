@@ -178,25 +178,43 @@ The following scripts provide guidelines to install netcdf4 properly for use wit
 * [GNU netcdf installer](https://github.com/NOAA-EMC/WW3/wiki/files/install_netcdf4_gnu.sh.gz) (Download only)
 * [Intel netcdf installer](files/install_netcdf4_intel.sh.gz) (Download only)
 
-## How to install Metis and Parmetis   
-Download the Metis and Parmetis from the [link](https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/parmetis/4.0.3-4/parmetis_4.0.3.orig.tar.gz)   
-**for Metis**   
-`module purge`   
-load compiler and mpi libraries   
-`module load intel impi`   
-`setenv CFLAGS -fPIC`   
-`make config cc=mpiicc CXX=mpiicc prefix=</path/to/your/parmetis> | & tee config.out-rr`   
-`make install | & tee make-install.out-rr`   
-It adds _libmetis.a_ under > `/path/to/your/parmetis/lib/`_libmetis.a_   
-**For Parmetis**   
-`module purge`   
-`module load intel impi`   
-`setenv CFLAGS -fPIC`   
-`make config cc=mpiicc cxx=mpiicc prefix=/path/to/your/parmetis/ | & tee config.out-rr`   
-`make install | & tee make-install.out-rr`   
-It adds _libparmetis.a_ under `/path/to/your/parmetis/lib/` _libparmetis.a_   
-**set the path to metis/parmetis**   
-`setenv METIS_PATH /path/to/your/parmetis`   
+## How to install Metis and Parmetis
+Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/parmetis/4.0.3-4/parmetis_4.0.3.orig.tar.gz), which includes both Metis and Parmetis.  Then build Metis, followed by Parmetis. 
+
+```
+PARMETIS_INSTALL=<path-to-install>         # User sets location for install
+
+# Dependencies
+#   * cmake
+#   * Fortran90 compiler
+#   * MPI
+#
+export CFLAGS=-fPIC
+
+wget https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/parmetis/4.0.3-4/parmetis_4.0.3.orig.tar.gz
+tar xvfz parmetis_4.0.3.orig.tar.gz
+cd parmetis-4.0.3
+
+# Build: Metis
+cd metis
+make config cc=mpiicc                \
+            cxx=mpiicc               \
+            prefix=$PARMETIS_INSTALL |& tee metis-make-config.out
+make VERBOSE=1                       |& tee metis-make.out
+make install
+
+# Build: ParMetis
+cd ..
+make config cc=mpiicc                \
+            cxx=mpiicc               \
+            prefix=$PARMETIS_INSTALL |& tee parmetis-make-config.out
+make VERBOSE=1                       |& tee parmetis-make.out
+make install
+```
+After a successful install the files _`libmetis.a`_ _`libparmetis.a`_, will be located at `$PARMETIS_INSTALL/lib`.  To reference these `.a` files in `bash` use
+```
+export METIS_PATH=$PARMETIS_INSTALL/lib
+```
 
 ## How to compile WW3 with PDLIB      
 1. Compile metis and parmetis libraries following [link](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis).   
