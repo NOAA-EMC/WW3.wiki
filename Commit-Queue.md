@@ -11,6 +11,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
-| :------------- |  :------------- |  :------------- | :------------- | :------------- | 
-| [pjpegion](https://github.com/pjpegion) | [#871](https://github.com/NOAA-EMC/WW3/pull/871) | - | Approved by WW3 code manager. Waiting for date of commit from ufs-weather-model | Fix clock initialization for restart |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#914](https://github.com/NOAA-EMC/WW3/pull/914) | - | In review | Merge develop to dev/ufs-weather-model |
+| :------------- |  :------------- |  :------------- | :------------- | :------------- |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#914](https://github.com/NOAA-EMC/WW3/pull/914) | 3/7 | In review | Merge develop to dev/ufs-weather-model |
+| [pjpegion](https://github.com/pjpegion) | [#871](https://github.com/NOAA-EMC/WW3/pull/871) | 3/8 | Approved by WW3 code manager. Waiting for date of commit from ufs-weather-model | Fix clock initialization for restart |
