@@ -244,6 +244,8 @@ cmake -DCMAKE_Fortran_COMPILER=<F90-compiler>   \
 make  VERBOSE=1                                 |& tee make.out
 make  install
 ```
+SCOTCH has the ability to make use of [pthreads](https://man7.org/linux/man-pages/man7/pthreads.7.html) which are set to "ON" by default. If this functionality is not desired, the options to turn off threads (`-DTHREADS="OFF"`) and MPI multiple threads (`-DMPI_THREAD_MULTIPLE="OFF"`), can be added to the SCOTCH `cmake` build command above.
+
 After a successful install the files _`libptscotch.a`_ and _`libscotch.a`_ among others, will be located at `$SCOTCH_INSTALL/lib`.  To reference SCOTCH from a `bash` script use
 ```
 export SCOTCH_PATH=$SCOTCH_INSTALL
