@@ -2,9 +2,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
+| [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | 3/1  | Merged | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#852](https://github.com/NOAA-EMC/WW3/pull/852) | -  | Requested Changes | Typo correction|
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Test case received, testing ongoing | STAB3 air-sea temp fix |
-| [aliabdolali](https://github.com/aliabdolali)| [#849](https://github.com/NOAA-EMC/WW3/pull/849) | 3/1  | orion SCOTCH issues resolved. Pending community testing. | Add SCOTCH as domain decomp library option (SCOTCH v METIS switch now required for PDLIB) |
 | [aronroland](https://github.com/aronroland)| [#888](https://github.com/NOAA-EMC/WW3/pull/888) | - | Draft PR - Code managers ready to start testing when PR is moved from draft to ready to review.  | "wise" branch  |
 
 
