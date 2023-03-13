@@ -12,5 +12,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#914](https://github.com/NOAA-EMC/WW3/pull/914) | 3/7 | In commit queue | Merge develop to dev/ufs-weather-model |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#914](https://github.com/NOAA-EMC/WW3/pull/914) | 3/13 | Merged | Merge develop to dev/ufs-weather-model |
 | [pjpegion](https://github.com/pjpegion) | [#871](https://github.com/NOAA-EMC/WW3/pull/871) | 3/8 | In commit queue | Fix clock initialization for restart |
