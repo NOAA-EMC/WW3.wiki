@@ -6,7 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#943](https://github.com/NOAA-EMC/WW3/pull/943) | 3/14 | Merged | Bug fix for PDLIB output |
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#949](https://github.com/NOAA-EMC/WW3/pull/949) | 3/21 | Merged | Logic and restart corruption fixes |
 | [MathieuDutSik](https://github.com/MathieuDutSik)| [#951](https://github.com/NOAA-EMC/WW3/pull/951) | 3/21 | Merged | Typo fixes |
-| [aronroland](https://github.com/aronroland)| [#888](https://github.com/NOAA-EMC/WW3/pull/888) | 3/22 | Running regtests | "wise" branch  |
+| [aronroland](https://github.com/aronroland)| [#888](https://github.com/NOAA-EMC/WW3/pull/888) | 3/22 | Merged | "wise" branch  |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Working to get updated test case | STAB3 air-sea temp fix |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | - | - | NSEAL->NSEA in serial w3iors sections |
 
