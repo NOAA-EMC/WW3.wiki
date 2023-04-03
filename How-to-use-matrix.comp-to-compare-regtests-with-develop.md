@@ -63,5 +63,4 @@ ww3_ufs1.3/./work_a                     (3 files differ)
 
 
 The issue with the mww3_test_03 grid set d2 is described in Issue [#144](https://github.com/NOAA-EMC/WW3/issues/144)
-
-(See VLab issue #56247 for updates on reducing the list above.) 
+(See VLab issue #56247 for updates on reducing the list above.)   The issue with unstructured grid mod def files are documented in Issue [#700](https://github.com/NOAA-EMC/WW3/issues/700)
