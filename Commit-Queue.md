@@ -18,3 +18,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#957](https://github.com/NOAA-EMC/WW3/pull/957) | 3/28 | Merged | Merge develop to dev/ufs-weather-model |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#982](https://github.com/NOAA-EMC/WW3/pull/982) | - | - | Merge develop to dev/ufs-weather-model 4/13|
+
