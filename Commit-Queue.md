@@ -11,6 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#979](https://github.com/NOAA-EMC/WW3/pull/979) | 4/12 | Merged | Optimize do loops |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Working to get updated test case | STAB3 air-sea temp fix |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | -  | Draft-failed test | NSEAL->NSEA in serial w3iors sections |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#983](https://github.com/NOAA-EMC/WW3/pull/983) | 4/17  | Testing | Fix unstructured grid mod_def issue |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
@@ -18,5 +19,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#957](https://github.com/NOAA-EMC/WW3/pull/957) | 3/28 | Merged | Merge develop to dev/ufs-weather-model |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#982](https://github.com/NOAA-EMC/WW3/pull/982) | - | - | Merge develop to dev/ufs-weather-model 4/13|
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#982](https://github.com/NOAA-EMC/WW3/pull/982) | 4/17 | Merged | Merge develop to dev/ufs-weather-model 4/13|
 
