@@ -11,8 +11,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#979](https://github.com/NOAA-EMC/WW3/pull/979) | 4/12 | Merged | Optimize do loops |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Working to get updated test case | STAB3 air-sea temp fix |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | -  | Draft-failed test | NSEAL->NSEA in serial w3iors sections |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#983](https://github.com/NOAA-EMC/WW3/pull/983) | 4/17  | Testing | Fix unstructured grid mod_def issue |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#984](https://github.com/NOAA-EMC/WW3/pull/984) | 4/18  | - | Remove double definitions for UNST |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#983](https://github.com/NOAA-EMC/WW3/pull/983) | 4/17  | Merged | Fix unstructured grid mod_def issue |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#984](https://github.com/NOAA-EMC/WW3/pull/984) | 4/18  | Testing | Remove double definitions for UNST |
+| [DeniseWorthen](https://github.com/DeniseWorthen)| [#985](https://github.com/NOAA-EMC/WW3/pull/985) | 4/20 | - | Fix explicit pdlib case for fully coupled |
 
 
 
