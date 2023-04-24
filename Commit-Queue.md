@@ -9,6 +9,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#985](https://github.com/NOAA-EMC/WW3/pull/985) | 4/19 | Merged | Fix explicit pdlib case for fully coupled |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Working to get updated test case | STAB3 air-sea temp fix |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | -  | Draft-failed test | NSEAL->NSEA in serial w3iors sections |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#999](https://github.com/NOAA-EMC/WW3/pull/999) | -  | Needs sync | Coupling update error fix |
+
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
@@ -17,6 +19,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#957](https://github.com/NOAA-EMC/WW3/pull/957) | 3/28 | Merged | Merge develop to dev/ufs-weather-model |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#982](https://github.com/NOAA-EMC/WW3/pull/982) | 4/17 | Merged | Merge develop to dev/ufs-weather-model 4/13|
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#987](https://github.com/NOAA-EMC/WW3/pull/987) | - | - | Merge develop to dev/ufs-weather-model 4/19|
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#987](https://github.com/NOAA-EMC/WW3/pull/987) | 4/24 | Merged | Merge develop to dev/ufs-weather-model 4/19|
 
 
