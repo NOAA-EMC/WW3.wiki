@@ -12,6 +12,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#999](https://github.com/NOAA-EMC/WW3/pull/999) | 4/26  |testing | Coupling update error fix |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Have new test case, testing | STAB3 air-sea temp fix |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | -  | - | NSEAL->NSEA in serial w3iors sections |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#986](https://github.com/NOAA-EMC/WW3/pull/986) | -  | Waiting for Review | Unstructured documentation update |
 
 
 
