@@ -9,9 +9,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [DeniseWorthen](https://github.com/DeniseWorthen)| [#1001](https://github.com/NOAA-EMC/WW3/pull/1001) | 4/25 | Merged  | fix unassociated pointer |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo)| [#999](https://github.com/NOAA-EMC/WW3/pull/999) | 4/28  | Merged | Coupling update error fix |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#986](https://github.com/NOAA-EMC/WW3/pull/986) | 4/28  | Merged | Unstructured documentation update |
-| [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | - | Have new test case, testing | STAB3 air-sea temp fix |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | -  | Testing | NSEAL->NSEA in serial w3iors sections |
-| [dpzimmer](https://github.com/dpzimmer)| [#1005](https://github.com/NOAA-EMC/WW3/pull/1005) | -  | - | Unstructured boundary input fix |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | 5/2  | Testing | NSEAL->NSEA in serial w3iors sections |
+| [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 5/3 | Have new test case, testing | STAB3 air-sea temp fix |
+| [dpzimmer](https://github.com/dpzimmer)| [#1005](https://github.com/NOAA-EMC/WW3/pull/1005) | 5/4  | - | Unstructured boundary input fix |
 
 
 
