@@ -4,10 +4,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | 5/3  | Merged | NSEAL->NSEA in serial w3iors sections |
 | [dpzimmer](https://github.com/dpzimmer)| [#1005](https://github.com/NOAA-EMC/WW3/pull/1005) | 5/5  | Merged | Unstructured boundary input fix |
-| [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 5/16 | Continued testing | STAB3 air-sea temp fix |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1011](https://github.com/NOAA-EMC/WW3/pull/1011) | 5/23 | Merged | Bug fiexes|
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1011](https://github.com/NOAA-EMC/WW3/pull/1011) | 5/23 | Merged | Bug fixes|
 | ukmo-ccbunney| [#1013](https://github.com/NOAA-EMC/WW3/pull/1013) | 5/23 | Merged | Bug fix for pdlib variables |
+| [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 5/26 | Continued testing | STAB3 air-sea temp fix |
 | ukmo-ccbunney| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |   | Testing | Clean up of w3srce |
+| [benoitp-cmc](https://github.com/benoitp-cmc)| [#1014](https://github.com/NOAA-EMC/WW3/pull/1014) |   | Open for comments | Increase valid_max for f in ounp |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
