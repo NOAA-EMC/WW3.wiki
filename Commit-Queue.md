@@ -9,6 +9,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 5/26 | Continued testing | STAB3 air-sea temp fix |
 | ukmo-ccbunney| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |   | Testing | Clean up of w3srce |
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#1014](https://github.com/NOAA-EMC/WW3/pull/1014) |   | Open for comments | Increase valid_max for f in ounp |
+| ukmo-ccbunney| [#1016](https://github.com/NOAA-EMC/WW3/pull/1016) |   | Testing | bug fix for prnc |
+
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
