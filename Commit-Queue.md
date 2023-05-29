@@ -8,7 +8,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | ukmo-ccbunney| [#1013](https://github.com/NOAA-EMC/WW3/pull/1013) | 5/23 | Merged | Bug fix for pdlib variables |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 5/26 | Continued testing | STAB3 air-sea temp fix |
 | ukmo-ccbunney| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |   | Testing | Clean up of w3srce |
-| [benoitp-cmc](https://github.com/benoitp-cmc)| [#1014](https://github.com/NOAA-EMC/WW3/pull/1014) |   | Open for comments | Increase valid_max for f in ounp |
+| [benoitp-cmc](https://github.com/benoitp-cmc)| [#1014](https://github.com/NOAA-EMC/WW3/pull/1014) |   | Requested switch for testing | Increase valid_max for f in ounp |
 | ukmo-ccbunney| [#1016](https://github.com/NOAA-EMC/WW3/pull/1016) |   | Testing | bug fix for prnc |
 
 
