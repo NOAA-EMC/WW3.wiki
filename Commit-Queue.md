@@ -10,7 +10,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#1014](https://github.com/NOAA-EMC/WW3/pull/1014) | 5/31  | Merged | Increase valid_max for f in ounp |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 6/8 | Merged | STAB3 air-sea temp fix |
 | ukmo-ccbunney| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |  - | Testing trying to find cause of diffs  | Clean up of w3srce |
-
+| [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  - | Processing | Group 1 icec > icen |
 
 
 
