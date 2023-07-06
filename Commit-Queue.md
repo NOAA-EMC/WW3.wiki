@@ -9,7 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1016](https://github.com/NOAA-EMC/WW3/pull/1016) | 5/30  | Merged | bug fix for prnc |
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#1014](https://github.com/NOAA-EMC/WW3/pull/1014) | 5/31  | Merged | Increase valid_max for f in ounp |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 6/8 | Merged | STAB3 air-sea temp fix |
-| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1037](https://github.com/NOAA-EMC/WW3/pull/1037) |  7/7 | Testing trying to find cause of diffs  | Bugfix for uninitialized variables |
+| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1037](https://github.com/NOAA-EMC/WW3/pull/1037) |  7/7 | Testing   | Bugfix for uninitialized variables |
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |  7/10 | Waiting on   [#1037](https://github.com/NOAA-EMC/WW3/pull/1037) | Clean up of w3srce |
 | [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  - | Processing | Group 1 icec > icen |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) |  - | Requested changes | SCOTCH shared libs |
