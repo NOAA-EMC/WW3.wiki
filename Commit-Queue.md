@@ -5,11 +5,12 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#954](https://github.com/NOAA-EMC/WW3/pull/954) | 5/3  | Merged | NSEAL->NSEA in serial w3iors sections |
 | [dpzimmer](https://github.com/dpzimmer)| [#1005](https://github.com/NOAA-EMC/WW3/pull/1005) | 5/5  | Merged | Unstructured boundary input fix |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1011](https://github.com/NOAA-EMC/WW3/pull/1011) | 5/23 | Merged | Bug fixes|
-| ukmo-ccbunney| [#1013](https://github.com/NOAA-EMC/WW3/pull/1013) | 5/23 | Merged | Bug fix for pdlib variables |
-| ukmo-ccbunney| [#1016](https://github.com/NOAA-EMC/WW3/pull/1016) | 5/30  | Merged | bug fix for prnc |
+| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1013](https://github.com/NOAA-EMC/WW3/pull/1013) | 5/23 | Merged | Bug fix for pdlib variables |
+| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1016](https://github.com/NOAA-EMC/WW3/pull/1016) | 5/30  | Merged | bug fix for prnc |
 | [benoitp-cmc](https://github.com/benoitp-cmc)| [#1014](https://github.com/NOAA-EMC/WW3/pull/1014) | 5/31  | Merged | Increase valid_max for f in ounp |
 | [SanderHulst](https://github.com/SanderHulst)| [#869](https://github.com/NOAA-EMC/WW3/pull/869) | 6/8 | Merged | STAB3 air-sea temp fix |
-| ukmo-ccbunney| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |  - | Testing trying to find cause of diffs  | Clean up of w3srce |
+| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1037](https://github.com/NOAA-EMC/WW3/pull/1037) |  7/7 | Testing trying to find cause of diffs  | Bugfix for uninitialized variables |
+| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |  7/10 | Waiting on   [#1037](https://github.com/NOAA-EMC/WW3/pull/1037) | Clean up of w3srce |
 | [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  - | Processing | Group 1 icec > icen |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) |  - | Requested changes | SCOTCH shared libs |
 
