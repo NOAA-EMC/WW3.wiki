@@ -17,6 +17,4 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1004](https://github.com/NOAA-EMC/WW3/pull/1004) | 5/1 | Merged | Merge develop to dev/ufs-weather-model 4/26|
-| [DeniseWorthen](https://github.com/DeniseWorthen)| [#1002](https://github.com/NOAA-EMC/WW3/pull/1002) | 5/15 | Merged | NUOPC cap for unstructured meshes |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1029](https://github.com/NOAA-EMC/WW3/pull/1029) | - | Submitted | Merge develop to dev/ufs-weather-model 6/28|
