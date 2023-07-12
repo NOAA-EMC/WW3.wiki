@@ -166,7 +166,11 @@ fork.  Now, you can restart the development cycle with new branches created from
 
 ## Regression Testing in WAVEWATCH III<sup>&reg;</sup>
 
-A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new main or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below). If you add new features, it is also encouraged that you add a regtest for the new feature, as outlined in the [checklist for adding or modifying a regtest](https://github.com/NOAA-EMC/WW3/wiki/Checklist-for-Adding-or-Modifying-a-Regtest).
+A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations 
+with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when 
+new main or develop branches are created, and this typically involves running a complete set including all available regression tests with different 
+configurations (see “The Matrix” section below). If you add new features, it is strongly encouraged that you add a regtest for the new feature, as outlined 
+in the [checklist for adding or modifying a regtest](https://github.com/NOAA-EMC/WW3/wiki/Checklist-for-Adding-or-Modifying-a-Regtest).
 
 The following regression tests are available under retests directory:
 
@@ -238,6 +242,8 @@ _**./model/bin/ww3_from_ftp.sh**_
 
 Regression tests are run using the _**run_test**_ script in the _**regtests/bin**_ directory. How to run this script, including options, is shown by running _**run_test -h**_.
 
+Note, in the tranition from GNU to CMAKE regression testing an additional run_cmake_test exists.  It is recommended to use this instead. 
+
 **The Matrix: Comprehensive Regression Testing**
 
 A matrix of regression tests can be prepared in order to run a full suit of regression tests with different compiler options and HPC environment. This framework provides a way to run a larger set of regression tests, using a wider range of configurations. The practice is encouraged to ensure that changes made to the code will not unintentionally affect other parts of the code.
@@ -251,15 +257,12 @@ The following steps should be taken s part of the matrix comprehensive regressio
 1. Clone the WW3 repository in _**<Home>**_  (i.e. bf_branch or develop).
 2. Checkout the desired branch (develop/main if the control or the feature or bugfix branch to be tested.  Make sure the feature or bugfix branch is up to date with Develop.
 3. Download the large binary files from ftp site by executing _**./model/bin/ww3_from_ftp.sh**_
-4. load required modules, required for _**w3_setup**_ (i.e. compiler, MPI and NetCDF)
-5. set path to _**model/bin**_ and _**model/exe**_ directories. 
-6. execute _**w3_setup \<Home\>/model**_ to set the WW3 environment variables. 
-7. Edit the matrix_\<machine\> to select the test list, required modules, set path and compiler option. 
-8. generate matrix by executing matrix_\<machine\>.
+4. If you do not have access to a machine with an existing matrix file, create your own by copying and existing matrix_\<machine\>. 
+7. Edit the new matrix_\<machine\> to select the test list, required modules, set path and compiler option. 
+8. Generate matrix by executing matrix_\<machine\>.
 9. Submit the _**matrix**_. 
 
-
-The regression test matrix usually needs 14 hrs on NCEP’s R&D computer with 24 cores. If there is wall time limit (i.e.), the matrix is resubmitted. The submit script automatically skips tests that have been completed, and resumes the rest. This can be done in several steps if needed.
+The matrix takes a while to complete, so it is recommended to split the matrix into multiple subsets and then run the matrix to shorten the total runtime of regression tests. 
 
 During runtime, a matrix log file is stored in a file determined by the wrapper script (default: _**matrix.out**_). This log file can be checked for compilation or other runtime errors by using a command such as “_**grep nri error matrix.out**_”. In case errors are found, which can be labeled “error”, “Error” and “ERROR” within _**matrix.out**_, the code manager/developer should debug the problem and repeat the process until a successful outcome is achieved.
 
@@ -269,8 +272,5 @@ After a successful matrix run, regression test outputs for the new feature/bugfi
 2. execute _**./bin/matrix.comp all**_, which compares all the regression tests and generates summary and full comparison.
 
 If the differences are justified as a consequence of the new developments/changes in the feature branch, the code is ready for a pull request to the NOAA-EMC repo, or if from the latter, for a new release tag. If differences are unexpected, the proposed changes should be debugged until a successful outcome is attained.
-
-
-
 
  
