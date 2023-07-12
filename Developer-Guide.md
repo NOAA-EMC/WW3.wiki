@@ -151,33 +151,18 @@ Pull requests are proposed changes to a repository submitted by a user and accep
   - Use the base branch drop-down menu to select the branch of the upstream repository you'd like to merge changes into.
 * Use the head fork drop-down menu to select your fork, 
   - then use the compare branch drop-down menu to select the branch you made your changes in.
-* Type a title and description for your pull request.
+* Type a title and description for your pull request. Follow the PR template instructions to provide the necessary details. 
 * If you do not want to allow anyone with push access to the upstream repository to make changes to your PR, unselect Allow edits from maintainers.
 
 * To create a pull request that is ready for review, click Create Pull Request. 
   - To create a draft pull request, use the drop-down and select Create Draft Pull Request, then click Draft Pull Request. 
 
-For more information about draft pull requests, see [About pull requests](https://help.github.com/en/articles/about-pull-requests)"
+For more information about draft pull requests, see [About pull requests](https://help.github.com/en/articles/about-pull-requests).
 
-## 8. Clean up after your pull request is merged.
+## 8. Clean up after your pull request is merged
 
-Depending on if the code managers accept your new features/changes into the DEVELOP branch (note it will first go into a feature branch on the fork), you may either restart the development cycle, or have completed your work on that feature. If the work is complete and your changes are reintegrated into the develop branch (not just a branch on the fork), then its time to **clean up**!
-
-1. Update your local clone from the upstream `develop` branch (see [Sync with upstream remote](#sync-with-the-main-repo)). 
-
-2. The changes are already in the main repo's develop branch, its time to delete the feature branch locally,
-
-`git branch -d <branch name>`
-
-3. Update the main branch in your forked repository,
-
-`git push origin main`
-
-4. Push the deletion of the feature branch to your GitHub repo,
-
-`git push --delete origin <branch name>`
-
-Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any questions or suggestions that may improve our collaboration.
+After your changes have been merged into the develop branch, it can be helpful to delete the branch with the feature and do any other clean-up in your 
+fork.  Now, you can restart the development cycle with new branches created from an up-to-date develop branch of the authoritative repository. 
 
 ## Regression Testing in WAVEWATCH III<sup>&reg;</sup>
 
