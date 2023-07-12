@@ -1,6 +1,10 @@
-Development of WAVEWATCH III<sup>&reg;</sup> (henceforth WW3) is undertaken to add features to the existing framework, including new science and technological advancements, improve performance, fix bugs etc. WW3 is a community model, and thus requires that a collaborative model be established with clear rules and coding ethics that are strictly followed by all developers. For that purpose, current WW3 development will adopt the GitFlow model. 
+This page details instructions for developers of WAVEWATCH III<sup>&reg;</sup> (henceforth WW3) to add features to the existing framework, 
+including new science and technological advancements, improve performance, fix bugs etc. WW3 is a community model and we follow the GitFlow 
+model to facilitate collaboration and contributions to WW3.  
 
-This guide will take you through the main steps and practical actions that should be undertaken as part of this development model. If you are interested in further details, our page [[WW3 Gitflow]] provides more information. For information to clone, build and run WW3, see the [[Quick Start]] guide.
+This guide will take you through the main steps and practical actions for contributing to WW3. If you are interested in further details, 
+the [[WW3 Gitflow]] page provides more information on GitFlow. 
+For information to clone, build and run WW3, see the [[Quick Start]] guide.
 
 ## WW3 GitFlow Rationale
 
@@ -9,24 +13,22 @@ GitFlow is a branching style where there are two main branches, `main` and `deve
 WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted institutional repos. 
 
 * Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
-  + Code Managers: Matthew Masarik and Jessica Meixner
 * Trusted institutional repositories:
   + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
-    - Code Manager: Mickael Accensi
   + [ERDC/USACE](https://github.com/erdc/WW3)
-    - Code Manager: Tyler Hesser and Mary Bryant
   + [UK MetOffice](https://github.com/ukmo-waves/WW3)
-    - Code Manager: Chris Bunney
   + [E3SM](https://github.com/E3SM-Project/WW3)
-    - Code Manager: Steven Brus
 
 All development will be made by forks out of one of these trusted institutional repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
 
 Updates to the `main` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
 
-To contribute to WW3, developers will fork the authoritative repo or one of the trusted institutional repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate with the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
+To contribute to WW3, developers will fork the authoritative repo or one of the trusted institutional repos using their own GitHub accounts.  In the developer's fork,  
+new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate via GitHub issues with 
+the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
 
-Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative or institutional forks to start the process of reintegration.   
+Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative 
+or institutional forks to start the process of reintegration.   
 
 ## Development Workflow
 
@@ -37,19 +39,16 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 3. Clone the forked repository to your local system.
 4. Add a Git remote for the original repository.
 5. Create a feature branch, make changes, commit and push changes to your GitHub fork.
-6. Communicate with the source repository code manager to indicate what is being developed.
+6. Communicate via GitHub issues with the source repository code manager to indicate what is being developed.
 7. Open a pull request from the new branch to the original repo.
-8. Clean up after your pull request is merged.
+8. Clean up your fork after your pull request is merged.
 
 ## 1.Create an issue associated to the new development.
 
-* Include the issue in the commit message.
-
-* Include the list of regression test(s) with expected changes due to this development. 
-
-* Include the detail of the new/modified regression test to check this development. 
-
-* Update the issue with relevant details if needed. 
+Create a [new issue](https://github.com/NOAA-EMC/WW3/issues/new/choose) on the GitHub page, choosing between the options 
+for features or bugs.   In the issue, complete the template as much as possible detailing the work that is to be done. 
+If you are going to be doing the work, either assign yourself to the issue or indicate in the issue that you will 
+follow up with a Pull Request. 
 
 ## 2. Fork the WW3 GitHub Repo
 
@@ -63,11 +62,12 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
     - [E3SM](https://github.com/E3SM-Project/WW3)
 * Locate and click the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
 
-This creates a full copy of the WW3 repository under your user account.
+This creates a full copy of the WW3 repository under your user account. More information can be found on GitHub documentation [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo). 
 
 ## 3. Clone the Forked Repo Locally
 
-You can now navigate to your GitHub dashboard and choose the newly-created fork. To start your development work, you need to first create a local copy on your machine of your fork. To do that, you must `git clone` your fork locally. First, find the right address for the fork on your GitHub fork page clicking the "Clone or Download" dropdown menu. Then, on your local box:
+You can now navigate to your GitHub dashboard and choose the newly-created fork. To start your development work, you need a copy of your WW3 fork on your local machine.
+To do that, you must `git clone` your fork locally. First, find the right address for the fork on your GitHub fork page clicking the "Clone or Download" dropdown menu. Then, on your local box:
 
 `git clone https://github.com/<username>/WW3.git` 
 
@@ -107,13 +107,14 @@ Likewise, when the `main` changes, you will want to sync your fork accordingly.
 
 Using `git push` to upstream repos will fail, and should not be attempted.
 
-## 5. Creating a `feature` Branch for Development Work
+## 5. Creating a `feature` or `bugfix` Branch for Development Work
 
-Adding new or modifying existing features of WW3 should be done in a `feature` branch. This involves the development cycle steps below.
+Adding new or modifying existing features of WW3 should be done in a `feature` branch. Fixing a bug can be done in a `bugfix` branch.  
+This involves the development cycle steps below.
 
 Before you get started, please note some rules of engagement here:
 * Create an [issue](https://github.com/NOAA-EMC/WW3/issues) with the planned feature update or reporting the bug fix being worked on.  
-* Create one `feature` branch for every single feature or single bugfix you will be working on. Do not bundle all features or bugfixes in a single branch,
+* Create one `feature` or `bugfix` branch for every single feature or single bugfix you will be working on. Do not bundle all features or bugfixes in a single branch,
   - This creates a situation where undeveloped features will get in the way of reintegrating mature work,
   - Pull requests with more than one feature per branch will be asked to split their development into multiple pull requests. 
 
