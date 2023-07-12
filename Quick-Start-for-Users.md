@@ -1,5 +1,7 @@
 ## Quick Start for Users
 
+This quick start for users is describing how to run the public release version 6.07.1.  
+
 Users may access and install the WAVEWATCH III<sup>&reg;</sup> software package in two ways:
 * Clone the WW3 GitHub repo, or
 * Download the [[tar bundle|WW3 tar file]].
