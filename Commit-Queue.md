@@ -6,6 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1037](https://github.com/NOAA-EMC/WW3/pull/1037) |  7/7 | Merged| Bugfix for uninitialized variables |
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1035](https://github.com/NOAA-EMC/WW3/pull/1035) |  7/7 | Merged | Improvement for matrix.comp speed (Moved up in the queue as no answers will change and should help the rest of the queue move faster) |
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |  7/11 | Merged | Clean up of w3srce |
+| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1039](https://github.com/NOAA-EMC/WW3/pull/1039) |  7/14 | Running Regtests | Bug fix for clean up of w3srce |
 | [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  - | Running regtests | Group 1 icec > icen |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) |  - | Requested changes | SCOTCH shared libs |
 
