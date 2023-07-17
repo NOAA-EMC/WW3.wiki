@@ -4,6 +4,28 @@ WW3 is being used in multiple UFS models including the [ufs-weather-model](https
 
 # Frequently Asked Questions
 
+## How to make new mod_def files for regression tests?
+
+Use the routine in
+${INPUTDATA_ROOT_WW3}/createmoddefs/creategridfiles.sh
+where INPUTDATA_ROOT_WW3 is defined by ufs-weather-model/tests/rt.sh
+
+The creategridfiles.sh needs to be copied to a location you can edit.  Follow the instructions at the top of the script replacing the needed variables. Run this script, create your new mod_def files and then update your INPUTDATA_ROOT_WW3 to get new mod_def files.
+
+# Frequently Asked Questions for the mesh cap 
+
+## Which branch of WW3? 
+
+For the mesh cap, which is currently used by the ufs-weather-model, please see the dev/ufs-weather-model branch of WW3. Most information can be found on https://github.com/ufs-community/ufs-weather-model 
+
+## Which WW3 switch is used? 
+
+Two switches are used depending on if PDLIB=ON (default OFF).  
+Without PDLIB: model/bin/switch_meshcap
+With PDLIB: model/bin/switch_meshcap_pdlib
+
+# Frequently Asked Questions for the wmesmf cap
+
 ## Which WW3 switch is used? 
 
 model/esmf/switch 
@@ -11,43 +33,6 @@ model/esmf/switch
 ## Which program(s) is the NUOPC cap? 
 
 model/ftn/wmesmfmd.ftn
-
-## How to port WW3 to a new machine to use in a UFS model? 
-
-Here are two example commits of porting WW3 to new platforms: 
-
-* Orion: https://github.com/NOAA-EMC/WW3/commit/19f3126c832b26ae4c5b27bca6c1dcc676755602
-* Hera: https://github.com/NOAA-EMC/WW3/commit/5eaa60999a27c565a76858b0be64330972a7c30f
-
-Note that you will need to add the new machine in the following WW3 subroutines:  
-* model/esmf/Makefile
-* model/bin/w3_setup 
-* model/bin/cmplr.env
-
-In cmplr.env make sure the options for comp_seq and comp_mpi are appropriate for your machine.  Likely you can just follow a template of another machine that is similar to the one you are porting to.  If you also add your 'optc' flags, make sure to include '-assume byterecl'. 
-
-## How to make new mod_def files for regression tests? 
-
-Use the routine in 
-${INPUTDATA_ROOT_WW3}/createmoddefs/creategridfiles.sh
-where INPUTDATA_ROOT_WW3 is defined by ufs-weather-model/tests/rt.sh 
-
-The creategridfiles.sh needs to be copied to a location you can edit.  Follow the instructions at the top of the script replacing the needed variables. Run this script, create your new mod_def files and then update your INPUTDATA_ROOT_WW3 to get new mod_def files. 
-
-## How to turn on debug flags? 
-
-Currently, WW3 debug compiler flags cannot be triggered by top level build information, so if you wish to compile WW3 with debug flags, you will need to manually uncomment the "debug" options in ufs-weather-model/WW3/model/bin/cmplr.env for your particular machine/target/compiler setup.  For example, search for 
-`"$cmplr" == "orion.intel" `
-within cmplr.env and then scroll down to the debug option: 
-`  if [ ! -z "$(echo $cmplr | grep debug)" ] ; then`
-and uncomment the "if" parts so that you will get the compiler options: 
-
-    optc="$optc -O0 -debug all -warn all -check all -check noarg_temp_created -fp-stack-check -heap-arrays -traceback -fpe0"
-    optl="$optl -O0 -traceback"`
-
-Or modify them as your needs arise. 
-
-Eventually, this will be streamlined so that a top-level debug option can be passed down from ufs-weather-model, however this is currently not possible. 
 
 ## How to turn on field dumps? 
 
