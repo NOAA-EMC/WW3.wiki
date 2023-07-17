@@ -242,7 +242,7 @@ _**./model/bin/ww3_from_ftp.sh**_
 
 Regression tests are run using the _**run_test**_ script in the _**regtests/bin**_ directory. How to run this script, including options, is shown by running _**run_test -h**_.
 
-Note, in the tranition from GNU to CMAKE regression testing an additional run_cmake_test exists.  It is recommended to use this instead. 
+Note, in the transition from GNU to CMAKE regression testing an additional run_cmake_test exists.  It is recommended to use this instead. 
 
 **The Matrix: Comprehensive Regression Testing**
 
