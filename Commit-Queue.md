@@ -15,3 +15,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1029](https://github.com/NOAA-EMC/WW3/pull/1029) | 7/25 | Merged | Merge develop to dev/ufs-weather-model 6/28|
+
+
