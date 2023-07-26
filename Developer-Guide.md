@@ -1,6 +1,10 @@
-Development of WAVEWATCH III<sup>&reg;</sup> (henceforth WW3) is undertaken to add features to the existing framework, including new science and technological advancements, improve performance, fix bugs etc. WW3 is a community model, and thus requires that a collaborative model be established with clear rules and coding ethics that are strictly followed by all developers. For that purpose, current WW3 development will adopt the GitFlow model. 
+This page details instructions for developers of WAVEWATCH III<sup>&reg;</sup> (henceforth WW3) to add features to the existing framework, 
+including new science and technological advancements, improve performance, fix bugs etc. WW3 is a community model and we follow the GitFlow 
+model to facilitate collaboration and contributions to WW3.  
 
-This guide will take you through the main steps and practical actions that should be undertaken as part of this development model. If you are interested in further details, our page [[WW3 Gitflow]] provides more information. For information to clone, build and run WW3, see the [[Quick Start]] guide.
+This guide will take you through the main steps and practical actions for contributing to WW3. If you are interested in further details, 
+the [[WW3 Gitflow]] page provides more information on GitFlow. 
+For information to clone, build and run WW3, see the [[Quick Start]] guide.
 
 ## WW3 GitFlow Rationale
 
@@ -9,24 +13,22 @@ GitFlow is a branching style where there are two main branches, `main` and `deve
 WW3 has one authoritative repository part of the NOAA-EMC organization. This repository is maintained by NCEP/EMC code managers and will be used to produce public releases and is the central reference to all copies of the code. In addition to the authoritative repository, there are trusted **institutional** repositories/forks. A developer may choose to create a fork from the authoritative repo or from one of the trusted institutional repos. 
 
 * Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
-  + Code Managers: Matthew Masarik and Jessica Meixner
 * Trusted institutional repositories:
   + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
-    - Code Manager: Mickael Accensi
   + [ERDC/USACE](https://github.com/erdc/WW3)
-    - Code Manager: Tyler Hesser and Mary Bryant
   + [UK MetOffice](https://github.com/ukmo-waves/WW3)
-    - Code Manager: Chris Bunney
   + [E3SM](https://github.com/E3SM-Project/WW3)
-    - Code Manager: Steven Brus
 
 All development will be made by forks out of one of these trusted institutional repositories. The `develop` branch is the primary source of code that is currently being updated. All new feature branches are created from there, and completed development threads target updates to that branch via pull request. 
 
 Updates to the `main` branch will be done by the authoritative fork.  Updates to the `develop` branch should be done via a pull request to the authoritative or trusted institutional forks. 
 
-To contribute to WW3, developers will fork the authoritative repo or one of the trusted institutional repos using their own GitHub accounts.  In the developer's fork,  new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate with the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
+To contribute to WW3, developers will fork the authoritative repo or one of the trusted institutional repos using their own GitHub accounts.  In the developer's fork,  
+new developments should be made in a feature or bug fix branch created from the develop branch. Developers should make an effort to communicate via GitHub issues with 
+the code manager from the repository associated with the developer's fork to indicate what developments are being made. 
 
-Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative or institutional forks to start the process of reintegration.   
+Once a feature branch has been tested and is mature to become a candidate for reintegration to the main repo, the developer sends a pull request to the authoritative 
+or institutional forks to start the process of reintegration.   
 
 ## Development Workflow
 
@@ -37,19 +39,16 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
 3. Clone the forked repository to your local system.
 4. Add a Git remote for the original repository.
 5. Create a feature branch, make changes, commit and push changes to your GitHub fork.
-6. Communicate with the source repository code manager to indicate what is being developed.
+6. Communicate via GitHub issues with the source repository code manager to indicate what is being developed.
 7. Open a pull request from the new branch to the original repo.
-8. Clean up after your pull request is merged.
+8. Clean up your fork after your pull request is merged.
 
 ## 1.Create an issue associated to the new development.
 
-* Include the issue in the commit message.
-
-* Include the list of regression test(s) with expected changes due to this development. 
-
-* Include the detail of the new/modified regression test to check this development. 
-
-* Update the issue with relevant details if needed. 
+Create a [new issue](https://github.com/NOAA-EMC/WW3/issues/new/choose) on the GitHub page, choosing between the options 
+for features or bugs.   In the issue, complete the template as much as possible detailing the work that is to be done. 
+If you are going to be doing the work, either assign yourself to the issue or indicate in the issue that you will 
+follow up with a Pull Request. 
 
 ## 2. Fork the WW3 GitHub Repo
 
@@ -63,11 +62,12 @@ The "fork and branch" workflow we are adopting is explained in more detail in th
     - [E3SM](https://github.com/E3SM-Project/WW3)
 * Locate and click the `fork` icon on the upper right-hand corner of the WW3 GitHub page.
 
-This creates a full copy of the WW3 repository under your user account.
+This creates a full copy of the WW3 repository under your user account. More information can be found on GitHub documentation [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo). 
 
 ## 3. Clone the Forked Repo Locally
 
-You can now navigate to your GitHub dashboard and choose the newly-created fork. To start your development work, you need to first create a local copy on your machine of your fork. To do that, you must `git clone` your fork locally. First, find the right address for the fork on your GitHub fork page clicking the "Clone or Download" dropdown menu. Then, on your local box:
+You can now navigate to your GitHub dashboard and choose the newly-created fork. To start your development work, you need a copy of your WW3 fork on your local machine.
+To do that, you must `git clone` your fork locally. First, find the right address for the fork on your GitHub fork page clicking the "Clone or Download" dropdown menu. Then, on your local box:
 
 `git clone https://github.com/<username>/WW3.git` 
 
@@ -107,13 +107,14 @@ Likewise, when the `main` changes, you will want to sync your fork accordingly.
 
 Using `git push` to upstream repos will fail, and should not be attempted.
 
-## 5. Creating a `feature` Branch for Development Work
+## 5. Creating a `feature` or `bugfix` Branch for Development Work
 
-Adding new or modifying existing features of WW3 should be done in a `feature` branch. This involves the development cycle steps below.
+Adding new or modifying existing features of WW3 should be done in a `feature` branch. Fixing a bug can be done in a `bugfix` branch.  
+This involves the development cycle steps below.
 
 Before you get started, please note some rules of engagement here:
 * Create an [issue](https://github.com/NOAA-EMC/WW3/issues) with the planned feature update or reporting the bug fix being worked on.  
-* Create one `feature` branch for every single feature or single bugfix you will be working on. Do not bundle all features or bugfixes in a single branch,
+* Create one `feature` or `bugfix` branch for every single feature or single bugfix you will be working on. Do not bundle all features or bugfixes in a single branch,
   - This creates a situation where undeveloped features will get in the way of reintegrating mature work,
   - Pull requests with more than one feature per branch will be asked to split their development into multiple pull requests. 
 
@@ -150,37 +151,26 @@ Pull requests are proposed changes to a repository submitted by a user and accep
   - Use the base branch drop-down menu to select the branch of the upstream repository you'd like to merge changes into.
 * Use the head fork drop-down menu to select your fork, 
   - then use the compare branch drop-down menu to select the branch you made your changes in.
-* Type a title and description for your pull request.
+* Type a title and description for your pull request. Follow the PR template instructions to provide the necessary details. 
 * If you do not want to allow anyone with push access to the upstream repository to make changes to your PR, unselect Allow edits from maintainers.
 
 * To create a pull request that is ready for review, click Create Pull Request. 
   - To create a draft pull request, use the drop-down and select Create Draft Pull Request, then click Draft Pull Request. 
 
-For more information about draft pull requests, see [About pull requests](https://help.github.com/en/articles/about-pull-requests)"
+For more information about draft pull requests, see [About pull requests](https://help.github.com/en/articles/about-pull-requests).
 
-## 8. Clean up after your pull request is merged.
+## 8. Clean up after your pull request is merged
 
-Depending on if the code managers accept your new features/changes into the DEVELOP branch (note it will first go into a feature branch on the fork), you may either restart the development cycle, or have completed your work on that feature. If the work is complete and your changes are reintegrated into the develop branch (not just a branch on the fork), then its time to **clean up**!
-
-1. Update your local clone from the upstream `develop` branch (see [Sync with upstream remote](#sync-with-the-main-repo)). 
-
-2. The changes are already in the main repo's develop branch, its time to delete the feature branch locally,
-
-`git branch -d <branch name>`
-
-3. Update the main branch in your forked repository,
-
-`git push origin main`
-
-4. Push the deletion of the feature branch to your GitHub repo,
-
-`git push --delete origin <branch name>`
-
-Contact [WW3 Code Managers](mailto:NCEP.List.WAVEWATCH@noaa.gov) if you have any questions or suggestions that may improve our collaboration.
+After your changes have been merged into the develop branch, it can be helpful to delete the branch with the feature and do any other clean-up in your 
+fork.  Now, you can restart the development cycle with new branches created from an up-to-date develop branch of the authoritative repository. 
 
 ## Regression Testing in WAVEWATCH III<sup>&reg;</sup>
 
-A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when new main or develop branches are created, and this typically involves running a complete set including all available regression tests with different configurations (see “The Matrix” section below). If you add new features, it is also encouraged that you add a regtest for the new feature, as outlined in the [checklist for adding or modifying a regtest](https://github.com/NOAA-EMC/WW3/wiki/Checklist-for-Adding-or-Modifying-a-Regtest).
+A series of regression tests are prepared to check the WW3 with different options and physics. Developers are encouraged to check their implementations 
+with the regression tests to ensure the code compilation, consistency of model output and data reproducibility. Regression tests are enforced when 
+new main or develop branches are created, and this typically involves running a complete set including all available regression tests with different 
+configurations (see “The Matrix” section below). If you add new features, it is strongly encouraged that you add a regtest for the new feature, as outlined 
+in the [checklist for adding or modifying a regtest](https://github.com/NOAA-EMC/WW3/wiki/Checklist-for-Adding-or-Modifying-a-Regtest).
 
 The following regression tests are available under retests directory:
 
@@ -252,6 +242,8 @@ _**./model/bin/ww3_from_ftp.sh**_
 
 Regression tests are run using the _**run_test**_ script in the _**regtests/bin**_ directory. How to run this script, including options, is shown by running _**run_test -h**_.
 
+Note, in the transition from GNU to CMAKE regression testing an additional run_cmake_test exists.  It is recommended to use this instead. 
+
 **The Matrix: Comprehensive Regression Testing**
 
 A matrix of regression tests can be prepared in order to run a full suit of regression tests with different compiler options and HPC environment. This framework provides a way to run a larger set of regression tests, using a wider range of configurations. The practice is encouraged to ensure that changes made to the code will not unintentionally affect other parts of the code.
@@ -265,15 +257,12 @@ The following steps should be taken s part of the matrix comprehensive regressio
 1. Clone the WW3 repository in _**<Home>**_  (i.e. bf_branch or develop).
 2. Checkout the desired branch (develop/main if the control or the feature or bugfix branch to be tested.  Make sure the feature or bugfix branch is up to date with Develop.
 3. Download the large binary files from ftp site by executing _**./model/bin/ww3_from_ftp.sh**_
-4. load required modules, required for _**w3_setup**_ (i.e. compiler, MPI and NetCDF)
-5. set path to _**model/bin**_ and _**model/exe**_ directories. 
-6. execute _**w3_setup \<Home\>/model**_ to set the WW3 environment variables. 
-7. Edit the matrix_\<machine\> to select the test list, required modules, set path and compiler option. 
-8. generate matrix by executing matrix_\<machine\>.
+4. If you do not have access to a machine with an existing matrix file, create your own by copying and existing matrix_\<machine\>. 
+7. Edit the new matrix_\<machine\> to select the test list, required modules, set path and compiler option. 
+8. Generate matrix by executing matrix_\<machine\>.
 9. Submit the _**matrix**_. 
 
-
-The regression test matrix usually needs 14 hrs on NCEP’s R&D computer with 24 cores. If there is wall time limit (i.e.), the matrix is resubmitted. The submit script automatically skips tests that have been completed, and resumes the rest. This can be done in several steps if needed.
+The matrix takes a while to complete, so it is recommended to split the matrix into multiple subsets and then run the matrix to shorten the total runtime of regression tests. 
 
 During runtime, a matrix log file is stored in a file determined by the wrapper script (default: _**matrix.out**_). This log file can be checked for compilation or other runtime errors by using a command such as “_**grep nri error matrix.out**_”. In case errors are found, which can be labeled “error”, “Error” and “ERROR” within _**matrix.out**_, the code manager/developer should debug the problem and repeat the process until a successful outcome is achieved.
 
@@ -283,8 +272,5 @@ After a successful matrix run, regression test outputs for the new feature/bugfi
 2. execute _**./bin/matrix.comp all**_, which compares all the regression tests and generates summary and full comparison.
 
 If the differences are justified as a consequence of the new developments/changes in the feature branch, the code is ready for a pull request to the NOAA-EMC repo, or if from the latter, for a new release tag. If differences are unexpected, the proposed changes should be debugged until a successful outcome is attained.
-
-
-
 
  

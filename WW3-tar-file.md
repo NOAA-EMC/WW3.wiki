@@ -1,5 +1,7 @@
 ## Installing WW3 from the tar bundle
 
+The following instructions are for the Public Release version 6.07.
+
 Download the tar.gz bundle and unpack:
 
 https://github.com/NOAA-EMC/WW3/releases/download/6.07/wwatch3.v6.07.tar.gz
