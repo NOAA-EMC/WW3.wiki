@@ -12,7 +12,7 @@ This is not a new idea, we have followed some of them and many code development 
 
 * **develop**: This is the main development trunk. All code development uses this branch for syncing and coordinating. This is different from the master in very definite ways. For example, updates to develop can only be done by the code manager of a trusted institutional fork after the code has been approved by a team of assigned reviewers. 
 
-* **master**: This is the branch that contains the mature part of the development. It is the one that will either be considered for a public release, or will be put in operations at NCEP etc. It is updated much less frequently than the develop branch. It follows a strict testing protocol process before it is updated. Updates to master can only be done by the code manager after all the tests have been completed and reviewed by assigned reviewers. In addition, updates to master will only be done by the authoritative fork (NCEP).
+* **main**: This is the branch that contains the mature part of the development. It is the one that will either be considered for a public release, or will be put in operations at NCEP etc. It is updated much less frequently than the develop branch. It follows a strict testing protocol process before it is updated. Updates to master can only be done by the code manager after all the tests have been completed and reviewed by assigned reviewers. In addition, updates to master will only be done by the authoritative fork (NCEP).
  
 * **feature**: These are the branches where developers work. They are always created off of the develop branch to develop new ideas. 
 
