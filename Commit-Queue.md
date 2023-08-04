@@ -6,11 +6,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1035](https://github.com/NOAA-EMC/WW3/pull/1035) |  7/7 | Merged | Improvement for matrix.comp speed (Moved up in the queue as no answers will change and should help the rest of the queue move faster) |
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |  7/11 | Merged | Clean up of w3srce |
 | [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1039](https://github.com/NOAA-EMC/WW3/pull/1039) |  7/14 | Merged | Bug fix for clean up of w3srce |
-| [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  7/31 | Review ongoing - documenting changes | Group 1 icec > icen |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1049](https://github.com/NOAA-EMC/WW3/pull/1049) |  7/31 | Merged | Matrix minor bugfixes |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1048](https://github.com/NOAA-EMC/WW3/pull/1048) |  8/02 | Closed by author | Fix duplicated OASIS calls |
+| [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  8/04 | Merged | Group 1 icec > icen |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1046](https://github.com/NOAA-EMC/WW3/pull/1046) |  8/09 | Under review | Doxygen markdown subset 8 |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) |  - | Requested changes | SCOTCH shared libs |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1046](https://github.com/NOAA-EMC/WW3/pull/1046) |  - | - | Doxygen markdown subset 8 |
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1048](https://github.com/NOAA-EMC/WW3/pull/1048) |  - | Under review | Fix duplicated OASIS calls |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1049](https://github.com/NOAA-EMC/WW3/pull/1049) |  - | Under review | Matrix minor bugfixes |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) |  - | Requested changes | QP |
 
 
