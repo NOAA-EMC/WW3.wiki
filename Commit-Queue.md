@@ -10,6 +10,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1048](https://github.com/NOAA-EMC/WW3/pull/1048) |  8/02 | Closed by author | Fix duplicated OASIS calls |
 | [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  8/04 | Merged | Group 1 icec > icen |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1046](https://github.com/NOAA-EMC/WW3/pull/1046) |  8/09 | Merged | Doxygen markdown subset 8 |
+| Ghazal | [#1054](https://github.com/NOAA-EMC/WW3/pull/1054) | 8/11 | Merged | Clean up outdated switches from regtest | 
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) |  - | Requested changes | SCOTCH shared libs |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) |  - | Requested changes | QP |
 
