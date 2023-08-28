@@ -13,7 +13,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Ghazal | [#1054](https://github.com/NOAA-EMC/WW3/pull/1054) | 8/11 | Merged | Clean up outdated switches from regtest | 
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) |  - | Requested changes | SCOTCH shared libs |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) |  - | Requested changes | QP |
-
+| [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) |  - | Requested changes | Langmuir turbulence |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
