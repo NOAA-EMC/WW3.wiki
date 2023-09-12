@@ -2,11 +2,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1037](https://github.com/NOAA-EMC/WW3/pull/1037) |  7/7 | Merged| Bugfix for uninitialized variables |
-| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1035](https://github.com/NOAA-EMC/WW3/pull/1035) |  7/7 | Merged | Improvement for matrix.comp speed (Moved up in the queue as no answers will change and should help the rest of the queue move faster) |
-| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1010](https://github.com/NOAA-EMC/WW3/pull/1010) |  7/11 | Merged | Clean up of w3srce |
-| [ukmo-ccbunney](https://github.com/NOAA-EMC/WW3/pulls/ukmo-ccbunney)| [#1039](https://github.com/NOAA-EMC/WW3/pull/1039) |  7/14 | Merged | Bug fix for clean up of w3srce |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1049](https://github.com/NOAA-EMC/WW3/pull/1049) |  7/31 | Merged | Matrix minor bugfixes |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1048](https://github.com/NOAA-EMC/WW3/pull/1048) |  8/02 | Closed by author | Fix duplicated OASIS calls |
 | [benoitp-cmc](https://github.com/benoitp-cmc) | [#1019](https://github.com/NOAA-EMC/WW3/pull/1019) |  8/04 | Merged | Group 1 icec > icen |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1046](https://github.com/NOAA-EMC/WW3/pull/1046) |  8/09 | Merged | Doxygen markdown subset 8 |
