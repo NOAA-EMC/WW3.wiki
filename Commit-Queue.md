@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1046](https://github.com/NOAA-EMC/WW3/pull/1046) |  8/09 | Merged | Doxygen markdown subset 8 |
 | Ghazal | [#1054](https://github.com/NOAA-EMC/WW3/pull/1054) | 8/11 | Merged | Clean up outdated switches from regtest | 
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1064](https://github.com/NOAA-EMC/WW3/pull/1064) |  9/02 | Merged | CI fix for Intel |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) |  9/12 | Being reviewed | QP |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) |  9/14 | Merged | QP |
 | [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) |  - | Requested changes | Langmuir turbulence |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) |  - | Requested changes | SCOTCH shared libs |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1070](https://github.com/NOAA-EMC/WW3/pull/1050) | - | - | Bugfix/nml |
