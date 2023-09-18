@@ -251,6 +251,20 @@ After a successful install the files _`libptscotch.a`_ and _`libscotch.a`_ among
 export SCOTCH_PATH=$SCOTCH_INSTALL
 ```
 
+#### Note: PRIu64 error
+If compiling scotch leads to the following error
+```
+error: expected ‘)’ before ‘PRIu64’
+```
+(or similar), the fix is as follows.  Edit the file `scotch/src/libscotch/common_integer.c` by
+adding the following two lines at the top of the file:
+```
+#define __STDC_FORMAT_MACROS
+#include <inttypes.h>
+```
+save and then recompile.
+
+<br />
 
 ## How to compile WW3 with PDLIB      
 1. Compile metis and parmetis libraries following [link](https://github.com/NOAA-EMC/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis).   
