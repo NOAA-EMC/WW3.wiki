@@ -3,16 +3,17 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) | 9/14 | Merged | QP |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1070](https://github.com/NOAA-EMC/WW3/pull/1070) |  - | Requested sync | Bugfix/nml |
-| [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
-| [camilleanne](https://github.com/camilleanne) | [#1072](https://github.com/NOAA-EMC/WW3/pull/1072) | - | In Review | NETCDFF_CONFIG |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1070](https://github.com/NOAA-EMC/WW3/pull/1070) |  9/21 | Merged | Bugfix/nml |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  9/25 | In review | Bugfix/trnc |
 | [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes | Init bugs |
 | [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes | Ww3 gse |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  - | Received | Bugfix/trnc |
+| [camilleanne](https://github.com/camilleanne) | [#1072](https://github.com/NOAA-EMC/WW3/pull/1072) | - | In Review | NETCDFF_CONFIG |
+| [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
+
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1069](https://github.com/NOAA-EMC/WW3/pull/1069) | 9/11 | Merged | Fix Intel CI |
-| [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) | - | Requested changes | Langmuir turbulence |
+| [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) | - | Received | Langmuir turbulence |
