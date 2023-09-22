@@ -4,10 +4,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) | 9/14 | Merged | QP |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1070](https://github.com/NOAA-EMC/WW3/pull/1070) |  9/21 | Merged | Bugfix/nml |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  9/25 | In review | Bugfix/trnc |
+| [camilleanne](https://github.com/camilleanne) | [#1072](https://github.com/NOAA-EMC/WW3/pull/1072) | 9/21 | Closed by author | NETCDFF_CONFIG |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  9/22 | Merged | Bugfix/trnc |
 | [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes | Init bugs |
 | [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes | Ww3 gse |
-| [camilleanne](https://github.com/camilleanne) | [#1072](https://github.com/NOAA-EMC/WW3/pull/1072) | - | In Review | NETCDFF_CONFIG |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
 
 
