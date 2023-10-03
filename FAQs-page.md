@@ -234,7 +234,7 @@ SCOTCH_INSTALL=<path-to-install>         # User sets location for where to insta
 
 git clone https://gitlab.inria.fr/scotch/scotch.git
 cd scotch
-git checkout v7.0.3
+git checkout v7.0.4
 mkdir build && cd build
 
 cmake -DCMAKE_Fortran_COMPILER=<F90-compiler>   \
@@ -250,6 +250,8 @@ After a successful install the files _`libptscotch.a`_ and _`libscotch.a`_ among
 ```
 export SCOTCH_PATH=$SCOTCH_INSTALL
 ```
+
+Note that using SCOTCH 7.0.4 is recommended as it has fixes for issues encountered when using large number of MPI tasks and an issue when building with OpenMPI. 
 
 #### Note: PRIu64 error
 If compiling scotch leads to the following error
