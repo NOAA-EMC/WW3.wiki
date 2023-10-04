@@ -11,7 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes (waiting for changes) | Ww3 gse |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) |  - | Regtests not passing | GQM |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1086](https://github.com/NOAA-EMC/WW3/pull/1086) |  - | Regtest passed, trying to confirm new feature is working | STAB3: fix cmake build for ST4 or ST3|
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  - | Regtests running |  Add Ascii output  (this is an effort to help determin issues in [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) so testing has been moved up to assist debugging)  |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  - | Regtests failed - need testing from PR submitter |  Add Ascii output  (this is an effort to help determin issues in [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) so testing has been moved up to assist debugging)  |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  -  | Update ww3_ounp.F90 |
 
 
