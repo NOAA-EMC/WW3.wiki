@@ -6,9 +6,17 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1070](https://github.com/NOAA-EMC/WW3/pull/1070) |  9/21 | Merged | Bugfix/nml |
 | [camilleanne](https://github.com/camilleanne) | [#1072](https://github.com/NOAA-EMC/WW3/pull/1072) | 9/21 | Closed by author | NETCDFF_CONFIG |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  9/22 | Merged | Bugfix/trnc |
-| [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes | Init bugs |
-| [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes | Ww3 gse |
+| [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes (waiting for testing) | Init bugs |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
+| [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes (waiting for changes) | Ww3 gse |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) |  - | Regtests not passing | GQM |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1086](https://github.com/NOAA-EMC/WW3/pull/1086) |  - | Regtest passed, trying to confirm new feature is working | STAB3: fix cmake build for ST4 or ST3|
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  - | Regtests running |  Add Ascii output  (this is an effort to help determin issues in [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) so testing has been moved up to assist debugging)  |
+| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  -  | Update ww3_ounp.F90 |
+
+
+
+
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
@@ -16,4 +24,4 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1069](https://github.com/NOAA-EMC/WW3/pull/1069) | 9/11 | Merged | Fix Intel CI |
-| [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) | - | Received | Langmuir turbulence |
+| [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) | - | Requested changes | Langmuir turbulence |
