@@ -6,6 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1070](https://github.com/NOAA-EMC/WW3/pull/1070) |  9/21 | Merged | Bugfix/nml |
 | [camilleanne](https://github.com/camilleanne) | [#1072](https://github.com/NOAA-EMC/WW3/pull/1072) | 9/21 | Closed by author | NETCDFF_CONFIG |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  9/22 | Merged | Bugfix/trnc |
+| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1091](https://github.com/NOAA-EMC/WW3/pull/1001) |  10/10 | Merged | Bugfix for things in #1089 mod def and track file updates |
 | [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes (waiting for testing) | Init bugs |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
 | [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes (waiting for changes) | Ww3 gse |
