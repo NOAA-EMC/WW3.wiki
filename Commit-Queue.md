@@ -12,9 +12,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1086](https://github.com/NOAA-EMC/WW3/pull/1086) |  - | Regtest passed, trying to confirm new feature is working | STAB3: fix cmake build for ST4 or ST3|
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1093](https://github.com/NOAA-EMC/WW3/pull/1093) |  - | In queue | Removed reference to PHIOC in PHICE output section. |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  Requested additional explanation  | Update ww3_ounp.F90 |
-| [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes (waiting for testing) | Init bugs |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
-| [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes (waiting for changes) | WW3 gse |
+| [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes (waiting for testing by ERDC) | Init bugs |
+| [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes (waiting for testing by ERDC) | WW3 gse |
 
 
 
