@@ -8,8 +8,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  9/22 | Merged | Bugfix/trnc |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1091](https://github.com/NOAA-EMC/WW3/pull/1091) |  10/10 | Merged | Bugfix for things in #1089 mod def and track file updates |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1086](https://github.com/NOAA-EMC/WW3/pull/1086) | 10/10 | Merged | STAB3: fix cmake build for ST4 or ST3|
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  - | Regtests not passing |  Add Ascii output  (this is an effort to help determin issues in [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) so testing has been moved up to assist debugging)  |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) |  - | Regtests not passing, working on 1089 to help with debugging | GQM |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  10/12 | Merged |  Add Ascii output  (this is an effort to help determin issues in [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) so testing has been moved up to assist debugging)  |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) |  - | Running tests / merge-conflict | GQM |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1093](https://github.com/NOAA-EMC/WW3/pull/1093) |  - | In queue | Removed reference to PHIOC in PHICE output section. |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  Requested additional explanation  | Update ww3_ounp.F90 |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
