@@ -2,16 +2,12 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1050](https://github.com/NOAA-EMC/WW3/pull/1050) | 9/14 | Merged | QP |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1070](https://github.com/NOAA-EMC/WW3/pull/1070) |  9/21 | Merged | Bugfix/nml |
-| [camilleanne](https://github.com/camilleanne) | [#1072](https://github.com/NOAA-EMC/WW3/pull/1072) | 9/21 | Closed by author | NETCDFF_CONFIG |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1079](https://github.com/NOAA-EMC/WW3/pull/1079) |  9/22 | Merged | Bugfix/trnc |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1091](https://github.com/NOAA-EMC/WW3/pull/1091) |  10/10 | Merged | Bugfix for things in #1089 mod def and track file updates |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1086](https://github.com/NOAA-EMC/WW3/pull/1086) | 10/10 | Merged | STAB3: fix cmake build for ST4 or ST3|
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  10/12 | Merged |  Add Ascii output |
-| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1098](https://github.com/NOAA-EMC/WW3/pull/1098) |  - | Testing | Bugfix: inconsistent arrays NDS/MDS |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) |  - | In review | GQM |
-| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1093](https://github.com/NOAA-EMC/WW3/pull/1093) |  - | In queue | Removed reference to PHIOC in PHICE output section. |
+| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1098](https://github.com/NOAA-EMC/WW3/pull/1098) | 10/16 | Merged | Bugfix: inconsistent arrays NDS/MDS |
+| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1093](https://github.com/NOAA-EMC/WW3/pull/1093) | 10/18 | Merged | Removed reference to PHIOC in PHICE output section. |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) |  - | Requested reply | GQM |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  Requested additional explanation  | Update ww3_ounp.F90 |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
 | [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes (waiting for testing by ERDC) | Init bugs |
