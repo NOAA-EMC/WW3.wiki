@@ -7,8 +7,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  10/12 | Merged |  Add Ascii output |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1098](https://github.com/NOAA-EMC/WW3/pull/1098) | 10/16 | Merged | Bugfix: inconsistent arrays NDS/MDS |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1093](https://github.com/NOAA-EMC/WW3/pull/1093) | 10/18 | Merged | Removed reference to PHIOC in PHICE output section. |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) |  - | Requested reply | GQM |
-| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  Requested additional explanation  | Update ww3_ounp.F90 |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) | 10/19 | Merged | GQM |
+| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  Under review  | Update ww3_ounp.F90 |
 | [ulmononian](https://github.com/ulmononian) | [#1024](https://github.com/NOAA-EMC/WW3/pull/1024) | - | Requested changes | SCOTCH shared libs |
 | [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes (waiting for testing by ERDC) | Init bugs |
 | [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes (waiting for testing by ERDC) | WW3 gse |
