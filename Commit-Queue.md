@@ -28,5 +28,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1069](https://github.com/NOAA-EMC/WW3/pull/1069) | 9/11 | Merged | Fix Intel CI |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1112](https://github.com/NOAA-EMC/WW3/pull/1112) | -  | Merged | Fix uninitialized bug found on Hercules |
 | [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) | - | Requested changes | Langmuir turbulence |
