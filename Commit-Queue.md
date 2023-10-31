@@ -2,10 +2,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1091](https://github.com/NOAA-EMC/WW3/pull/1091) |  10/10 | Merged | Bugfix for things in #1089 mod def and track file updates |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1086](https://github.com/NOAA-EMC/WW3/pull/1086) | 10/10 | Merged | STAB3: fix cmake build for ST4 or ST3|
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1089](https://github.com/NOAA-EMC/WW3/pull/1089) |  10/12 | Merged |  Add Ascii output |
-| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1098](https://github.com/NOAA-EMC/WW3/pull/1098) | 10/16 | Merged | Bugfix: inconsistent arrays NDS/MDS |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1093](https://github.com/NOAA-EMC/WW3/pull/1093) | 10/18 | Merged | Removed reference to PHIOC in PHICE output section. |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1083](https://github.com/NOAA-EMC/WW3/pull/1083) | 10/19 | Merged | GQM |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1114](https://github.com/NOAA-EMC/WW3/pull/1114) | -  | Testing | Update logic for uninitialized dates |
