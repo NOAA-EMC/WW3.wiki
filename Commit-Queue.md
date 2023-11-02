@@ -7,6 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1114](https://github.com/NOAA-EMC/WW3/pull/1114) | 10/31 | Merged | Update logic for uninitialized dates |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1115](https://github.com/NOAA-EMC/WW3/pull/1115) | 11/1 | Merged | bug fix |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1088](https://github.com/NOAA-EMC/WW3/pull/1088) |  - |  Under review  | Update ww3_ounp.F90 |
+| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1118](https://github.com/NOAA-EMC/WW3/pull/1118) | - | -  | ASCII bug fix |
 | [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | - | Requested changes (waiting for testing by ERDC) | Init bugs |
 | [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | - | Requested changes (waiting for testing by ERDC) | WW3 gse |
 
