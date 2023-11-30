@@ -8,8 +8,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [aronroland](https://github.com/aronroland) | [#1073](https://github.com/NOAA-EMC/WW3/pull/1073) | 11/14 | Closed | Init bugs |
 | [aronroland](https://github.com/aronroland) | [#1076](https://github.com/NOAA-EMC/WW3/pull/1076) | 11/14 | Closed | WW3 gse |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1127](https://github.com/NOAA-EMC/WW3/pull/1127) | 11/28 | Merged | Bugfix for gqm |
+| [edwardhartnett](https://github.com/edwardhartnett) | [#1131](https://github.com/NOAA-EMC/WW3/pull/1131) | 11/30 | Merged | Documentation update |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1124](https://github.com/NOAA-EMC/WW3/pull/1124) | - | Waiting for other updates | ST4 updates and cleanup  |
-| [edwardhartnett](https://github.com/edwardhartnett) | [#1131](https://github.com/NOAA-EMC/WW3/pull/1131) | - | -  | Documentation update |
 
 
 
