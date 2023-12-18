@@ -4,7 +4,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA]) | [#1137](https://github.com/NOAA-EMC/WW3/pull/1137) | 12/7 | Merged | Updating NCEP Module files for regtests|
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA]) | [#1138](https://github.com/NOAA-EMC/WW3/pull/1138) | 12/12 | Merged | Minor updates to NCEP regtest script|
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA]) | [#1145](https://github.com/NOAA-EMC/WW3/pull/1145) | - | - | Add gnu and hercules to NCEP regtests|
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1124](https://github.com/NOAA-EMC/WW3/pull/1124) | - | Waiting for other updates | ST4 updates and cleanup  |
+| [aronroland](https://github.com/aronroland)| [#1142](https://github.com/NOAA-EMC/WW3/pull/1142) | - | Waiting for testing from PR authors | uninitialized variables issues |
+| [aronroland](https://github.com/aronroland)| [#1143](https://github.com/NOAA-EMC/WW3/pull/1143) | - | Waiting for testing from PR authors | GSE  |
+| [aronroland](https://github.com/aronroland)| [#1144](https://github.com/NOAA-EMC/WW3/pull/1144) | - | Waiting for testing from PR authors | diffraction  |
 
 
 
