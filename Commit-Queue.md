@@ -9,8 +9,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [aronroland](https://github.com/aronroland)| [#1142](https://github.com/NOAA-EMC/WW3/pull/1142) | - | Waiting for testing from PR authors | uninitialized variables issues |
 | [aronroland](https://github.com/aronroland)| [#1143](https://github.com/NOAA-EMC/WW3/pull/1143) | - | Waiting for testing from PR authors | GSE  |
 | [aronroland](https://github.com/aronroland)| [#1144](https://github.com/NOAA-EMC/WW3/pull/1144) | - | Waiting for testing from PR authors | diffraction  |
-
-
+| [aronroland](https://github.com/aronroland)| [#1147](https://github.com/NOAA-EMC/WW3/pull/1147) | - | Waiting for testing from PR authors | Implicit scheme accuracy |
+| [aronroland](https://github.com/aronroland)| [#1148](https://github.com/NOAA-EMC/WW3/pull/1148) | - | Waiting for testing from PR authors | 2dm file format |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
