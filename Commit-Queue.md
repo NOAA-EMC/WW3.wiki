@@ -2,8 +2,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA]) | [#1137](https://github.com/NOAA-EMC/WW3/pull/1137) | 12/7 | Merged | Updating NCEP Module files for regtests|
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA]) | [#1138](https://github.com/NOAA-EMC/WW3/pull/1138) | 12/12 | Merged | Minor updates to NCEP regtest script|
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1137](https://github.com/NOAA-EMC/WW3/pull/1137) | 12/7 | Merged | Updating NCEP Module files for regtests |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1138](https://github.com/NOAA-EMC/WW3/pull/1138) | 12/12 | Merged | Minor updates to NCEP regtest script |
+| [edwardhartnett](https://github.com/edwardhartnett) | [#1157](https://github.com/NOAA-EMC/WW3/pull/1157) | 12/26 | Merged | Update intel compiler in CI |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1124](https://github.com/NOAA-EMC/WW3/pull/1124) | - | Waiting for other updates | ST4 updates and cleanup  |
 | [aronroland](https://github.com/aronroland)| [#1142](https://github.com/NOAA-EMC/WW3/pull/1142) | - | Waiting for testing from PR authors | uninitialized variables issues |
 | [aronroland](https://github.com/aronroland)| [#1143](https://github.com/NOAA-EMC/WW3/pull/1143) | - | Waiting for testing from PR authors | GSE  |
