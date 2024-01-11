@@ -9,7 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [aronroland](https://github.com/aronroland)| [#1147](https://github.com/NOAA-EMC/WW3/pull/1147) | - | Waiting for testing from PR authors | Implicit scheme accuracy |
 | [aronroland](https://github.com/aronroland)| [#1148](https://github.com/NOAA-EMC/WW3/pull/1148) | - | Waiting for testing from PR authors | 2dm file format |
 | [aronroland](https://github.com/aronroland)| [#1149](https://github.com/NOAA-EMC/WW3/pull/1149) | - | Waiting for testing from PR authors | Ww3 homp |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1165](https://github.com/NOAA-EMC/WW3/pull/1165) | - | In Review | initialize USSP_WN for mod_def  |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1165](https://github.com/NOAA-EMC/WW3/pull/1165) | - | Testing | initialize USSP_WN for mod_def  |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1164](https://github.com/NOAA-EMC/WW3/pull/1164) | - | Testing | Add timers and mod_def timesteps |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1163](https://github.com/NOAA-EMC/WW3/pull/1163) | - | Testing | WW3-CICE division by 0 |
 | [AlexanderRichert-NOAA](https://github.com/AlexanderRichert-NOAA) | [#1161](https://github.com/NOAA-EMC/WW3/pull/1161) | - | In review | Intel CI update |
