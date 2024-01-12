@@ -20,5 +20,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) | - | Under review | Langmuir turbulence |
-| [DeniseWorthen](https://github.com/DeniseWorthen) | [#1164](https://github.com/NOAA-EMC/WW3/pull/1164) | - | Testing (in queue) | Add timers and mod_def timesteps |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1163](https://github.com/NOAA-EMC/WW3/pull/1163) | - | Testing (in queue) | WW3-CICE division by 0 |
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#1164](https://github.com/NOAA-EMC/WW3/pull/1164) | - | Testing (in queue) | Add timers and mod_def timesteps |
