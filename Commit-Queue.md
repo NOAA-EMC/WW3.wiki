@@ -6,7 +6,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [AlexanderRichert-NOAA](https://github.com/AlexanderRichert-NOAA) | [#1161](https://github.com/NOAA-EMC/WW3/pull/1161) | 1/11 | Merged | Intel CI update |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1124](https://github.com/NOAA-EMC/WW3/pull/1124) | 1/16 | In Review | ST4 updates and cleanup  |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1165](https://github.com/NOAA-EMC/WW3/pull/1165) | 1/22 | Testing  | initialize USSP_WN for mod_def  |
-| [edwardhartnett](https://github.com/edwardhartnett)| [#1174](https://github.com/NOAA-EMC/WW3/pull/1149) | 1/24 |  Waiting for Matt | doxygen updates |
+| [edwardhartnett](https://github.com/edwardhartnett)| [#1174](https://github.com/NOAA-EMC/WW3/pull/1174) | 1/24 |  Waiting for Matt | doxygen updates |
+| [ErickRogers](https://github.com/ErickRogers)| [#1176](https://github.com/NOAA-EMC/WW3/pull/1176) | - |   Testing | R21B in IC4  |
+
+
+
 
 
 
