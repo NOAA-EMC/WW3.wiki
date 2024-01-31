@@ -9,9 +9,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ErickRogers](https://github.com/ErickRogers) | [#1176](https://github.com/NOAA-EMC/WW3/pull/1176) | 1/23 |   Merged  | R21B in IC4  |
 | [edwardhartnett](https://github.com/edwardhartnett)| [#1174](https://github.com/NOAA-EMC/WW3/pull/1174) | 1/25 | Closed | doxygen updates |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1124](https://github.com/NOAA-EMC/WW3/pull/1124) | 1/25 | Merged | clean up and add ST4 variables |
-
-
-
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1184](https://github.com/NOAA-EMC/WW3/pull/1184) | - | Submitted | Bugfix for w3fld1md.F90 stability parameter |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1185](https://github.com/NOAA-EMC/WW3/pull/1185) | - | Submitted | Bugfix for ww3_prnc.F90 diagnostic write |
 
 
 
