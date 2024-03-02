@@ -8,6 +8,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1192](https://github.com/NOAA-EMC/WW3/pull/1192) | 2/23 | Merged | Update for SMC |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1193](https://github.com/NOAA-EMC/WW3/pull/1193) | - | In Review | prnc calendar update |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1194](https://github.com/NOAA-EMC/WW3/pull/1194) | - | In Review | bug fix for run_cmake_test |
+| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1191](https://github.com/NOAA-EMC/WW3/pull/1191) | - | In Review | omp updates |
 
 
 
