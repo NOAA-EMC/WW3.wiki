@@ -2,9 +2,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
+| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1191](https://github.com/NOAA-EMC/WW3/pull/1191) | 3/11 | Merged | omp updates / build log |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1193](https://github.com/NOAA-EMC/WW3/pull/1193) | - | Waiting for comment resolution | prnc calendar update |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1194](https://github.com/NOAA-EMC/WW3/pull/1194) | 3/11 | In Review | bug fix for run_cmake_test |
-| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1191](https://github.com/NOAA-EMC/WW3/pull/1191) | 3/11 | In Review | omp updates |
+
 
 
 
