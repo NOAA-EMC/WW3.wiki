@@ -6,7 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1194](https://github.com/NOAA-EMC/WW3/pull/1194) | 3/12 | Merged | bug fix for run_cmake_test |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1193](https://github.com/NOAA-EMC/WW3/pull/1193) | 3/13 | Merged | prnc calendar update |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1201](https://github.com/NOAA-EMC/WW3/pull/1201) | 3/13 | Merged | Fix build remarks |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1206](https://github.com/NOAA-EMC/WW3/pull/1206) | - | Testing | Fix build remarks part 2|
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1206](https://github.com/NOAA-EMC/WW3/pull/1206) | 3/20 | Approved | Fix build remarks part 2|
 
 
 
