@@ -6,7 +6,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1194](https://github.com/NOAA-EMC/WW3/pull/1194) | 3/12 | Merged | bug fix for run_cmake_test |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1193](https://github.com/NOAA-EMC/WW3/pull/1193) | 3/13 | Merged | prnc calendar update |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1201](https://github.com/NOAA-EMC/WW3/pull/1201) | 3/13 | Merged | Fix build remarks |
+
+* Note there have been some updates to machines at NOAA, and to properly process regression tests moving forward, we are working on PR #1145. This PR will go in next, but will require a few days for testing.  It is anticipated to be merged no later than Friday, March 29th.  The commit queue after that will be as follows:  
+
+| PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
+| :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1206](https://github.com/NOAA-EMC/WW3/pull/1206) | 3/20 | Approved | Fix build remarks part 2|
+
 
 
 
