@@ -11,10 +11,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1206](https://github.com/NOAA-EMC/WW3/pull/1206) | 3/20 | Approved | Fix build remarks part 2|
-
-
-
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1145](https://github.com/NOAA-EMC/WW3/pull/1145) | 3/28 |  Testing  | Enable Regtests on Rocky8 for hera, add hercules and gnu |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1206](https://github.com/NOAA-EMC/WW3/pull/1206) | 4/1 | Approved | Fix build remarks part 2|
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1209](https://github.com/NOAA-EMC/WW3/pull/1209) | 4/2 | - |Add output for skewness|
 
 
 
