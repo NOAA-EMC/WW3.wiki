@@ -19,4 +19,4 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [alperaltuntas](https://github.com/alperaltuntas) | [#1034](https://github.com/NOAA-EMC/WW3/pull/1034) | 3/29 | Merged | Langmuir turbulence |
-
+| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Submitted | meshcap pdlib IC4 |
