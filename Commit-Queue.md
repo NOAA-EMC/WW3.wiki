@@ -8,7 +8,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1201](https://github.com/NOAA-EMC/WW3/pull/1201) | 3/13 | Merged | Fix build remarks |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1145](https://github.com/NOAA-EMC/WW3/pull/1145) | 4/2 |  Merged  | Enable Regtests on Rocky8 for hera, add hercules and gnu |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1206](https://github.com/NOAA-EMC/WW3/pull/1206) | 4/2 | Merged | Fix build remarks part 2|
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1209](https://github.com/NOAA-EMC/WW3/pull/1209) | 4/4 | - |Add output for skewness|
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1209](https://github.com/NOAA-EMC/WW3/pull/1209) | 4/4 | Merged |Add output for skewness|
 
 
 
