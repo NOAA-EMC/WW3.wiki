@@ -16,7 +16,7 @@ In a clone of WW3 that contains the model version of restart that is the target 
 
 Then in model/src/w3iorsmdold.F90  update the following: 
 * Rename  `MODULE  W3IORSMD` to  `MODULE  W3IORSMDOLD`
-* Rename  `SUBROUTINE W3IORSOLD` to  `SUBROUTINE W3IORSOLD` 
+* Rename  `SUBROUTINE W3IORS` to  `SUBROUTINE W3IORSOLD` 
 * If you are converting from different switches, you will need to manually update W3IORSOLD to use the switches that you used before as you will compile the code with "new" switches.  Again, note this is not necessarily recommended. 
 * Depending on how different the old and new versions of the code are, additional changes might be required. This will have to be based on your specific differences between the old and new that you found during the "compare". 
 
