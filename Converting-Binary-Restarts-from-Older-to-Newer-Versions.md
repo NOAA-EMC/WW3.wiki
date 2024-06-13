@@ -34,10 +34,12 @@ Note, other updates might need to be made depending on the differences between t
 
 ## Create new restart file by running `ww3_gint`
 
-Create your input files (ww3_gint.inp, the mod_defs of the original restart file and the mod_def for the targeted output grid), compile ww3_gint and run to generate your new input file.  Note there's an example of converting restart files in the regression tests (see https://github.com/NOAA-EMC/WW3/pull/962 for details about adding this feature): 
+Create your input files (ww3_gint.inp, the mod_defs using the new code, but for the grid ofthat is associated with the original restart file and a mod_def for the grid of the targeted output), compile ww3_gint and run to generate your new input file.  Note there's an example of converting restart files in the regression tests (see https://github.com/NOAA-EMC/WW3/pull/962 for details about adding this feature): 
 ```
 ./bin/run_cmake_test -b slurm -o all -S -T -s MPI_OMPH -w work_c -m grdset_c -f -p srun -n 140  -t 4 ../model ww3_ufs1.2
 mkdir -p ww3_ufs1.2/work_l
 cp ww3_ufs1.2/work_c/restart.hafsl ww3_ufs1.2/work_l/restart.hafsl
 ./bin/run_cmake_test -b slurm -o all -S -T -s MPI_OMPH -w work_l -m grdset_l -f -p srun -n 140  -t 4 ../model ww3_ufs1.2
 ```
+
+Note: If the grid is the same for the orignal and target, you might need to use a different name for each one, even if they are the same. 
