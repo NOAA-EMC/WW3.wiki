@@ -6,7 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1225](https://github.com/NOAA-EMC/WW3/pull/1225) | 5/10 | Merged | Charnock cap |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1230](https://github.com/NOAA-EMC/WW3/pull/1230) | 6/14 | Merged | NetCDF point output option |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1253](https://github.com/NOAA-EMC/WW3/pull/1253) | 6/24 | Merged | CI Fixes |
-
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1258](https://github.com/NOAA-EMC/WW3/pull/1258) | - | Submitted | Fix for stability of ww3_outp |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
