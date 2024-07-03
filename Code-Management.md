@@ -23,7 +23,7 @@ In general we will strongly discourage any additional general GOTOs as if you ad
  ensure that you update the relevant `VERxxx` string. This string is located near the top of the module and should be updated to the modification date in "YYYY-MM-DD" format. 
 * Are required manual updates included?  
 * Should this be a new version number X.XX? 
-* Run the full set of the regtests (for example at EMC we use regtests/bin/matrix_ncep to generate the list of tests with information on submitting to queue). To confirm all tests ran without error 'grep -nri error matrix.out'  Then, we use matrix.comp (see: [[How to use matrix.comp to compare regtests with develop]]) to confirm if answers have changed between the current main and the tested branch. 
+* Run the full set of the regtests (for example at EMC we use regtests/bin/matrix_ncep to generate the list of tests with information on submitting to queue). To confirm all tests ran without error 'grep -nri error matrix.out'  Then, we use matrix.comp (see: [[How to use matrix.comp to compare regtests with develop]]) to confirm if answers have changed between the current develop and the tested branch. 
 
 
 #  Checklist for a Developer Submitting to develop
@@ -40,7 +40,7 @@ but in general, we will strongly discourage any additional general GOTOs as if y
 * Have you updated a module that reads/writes one of the WW3 binary files (*.ww3), i.e: w3iobcmd, w3iogomd, w3iopomd, w3iorsmd, w3iosfmd, w3iotrmd, w3iogrmd, or w3src4md? If so, and you have changed the format the binary file, then ensure that you update the relevant `VERxxx` string. This string is located near the top of the module and should be updated to the modification date in "YYYY-MM-DD" format.
 * Have you made the required manual updates? 
 * Will this correspond to a new version X.XX? If yes, make a comment in your issue indicating that this including information about that the "about" description in the manual page should be.   
-* Code managers will run a full set of the regtests (for example at EMC we use regtests/bin/matrix_ncep to generate the list of tests with information on submitting to queue). To confirm all tests ran without error 'grep -nri error matrix.out'  then, we use matrix.comp (see: [[How to use matrix.comp to compare regtests with main]]) to confirm if answers have changed between the current main and the tested branch. 
+* Code managers will run a full set of the regtests (for example at EMC we use regtests/bin/matrix_ncep to generate the list of tests with information on submitting to queue). To confirm all tests ran without error 'grep -nri error matrix.out'  then, we use matrix.comp (see: [[How to use matrix.comp to compare regtests with develop]]) to confirm if answers have changed between the current develop and the tested branch. 
 
 
 
