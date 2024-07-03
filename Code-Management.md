@@ -23,7 +23,7 @@ In general we will strongly discourage any additional general GOTOs as if you ad
  ensure that you update the relevant `VERxxx` string. This string is located near the top of the module and should be updated to the modification date in "YYYY-MM-DD" format. 
 * Are required manual updates included?  
 * Should this be a new version number X.XX? 
-* Run the full set of the regtests (for example at EMC we use regtests/bin/matrix_ncep to generate the list of tests with information on submitting to queue). To confirm all tests ran without error 'grep -nri error matrix.out'  Then, we use matrix.comp (see: [[How to use matrix.comp to compare regtests with main]]) to confirm if answers have changed between the current main and the tested branch. 
+* Run the full set of the regtests (for example at EMC we use regtests/bin/matrix_ncep to generate the list of tests with information on submitting to queue). To confirm all tests ran without error 'grep -nri error matrix.out'  Then, we use matrix.comp (see: [[How to use matrix.comp to compare regtests with develop]]) to confirm if answers have changed between the current main and the tested branch. 
 
 
 #  Checklist for a Developer Submitting to develop
