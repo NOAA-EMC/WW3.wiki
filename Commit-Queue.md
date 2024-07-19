@@ -16,3 +16,4 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Submitted | meshcap pdlib IC4 |
 | [uturuncoglu](https://github.com/uturuncoglu) | [#1272](https://github.com/NOAA-EMC/WW3/pull/1272) | - | Submitted | meshcap update for coastal app  |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1274](https://github.com/NOAA-EMC/WW3/pull/1274) | - | Submitted | initialize fields in mesh cap |
+| [DusanJovic-NOAA](https://github.com/DusanJovic-NOAA) | [#1276](https://github.com/NOAA-EMC/WW3/pull/1276) | - | Submitted | support for IntelLLVM compiler |
