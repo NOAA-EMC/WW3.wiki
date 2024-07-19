@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1263](https://github.com/NOAA-EMC/WW3/pull/1263) | 7/15 | Merged | NCEP regtest update for Orion Rocky9 |
 | [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1264](https://github.com/NOAA-EMC/WW3/pull/1264) | 7/19 | Merged | Fix incorrect depth scaling in SMC regtests |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1266](https://github.com/NOAA-EMC/WW3/pull/1266) | 7/19 | Merged | Simplify MPI ifdefs in W3MPIO |
-| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Addressing reviewer comments | SCRIP MPI |
+| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Requested change | SCRIP MPI |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
