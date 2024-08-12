@@ -1,13 +1,15 @@
+## Temporary PR Policy
+_Due to temporary staffing changes, effective immediately through mid-November:  The processing of all PR’s not directly needed for GFSv17/GEFSv13 implementation shall be temporarily paused to prioritize meeting those deadlines with current resource levels.  Thanks in advance for your patience._
+
+
 The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here.
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
-| [ukmo-ccbunney](https://github.com/ukmo-ccbunney) | [#1264](https://github.com/NOAA-EMC/WW3/pull/1264) | 7/19 | Merged | Fix incorrect depth scaling in SMC regtests |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1266](https://github.com/NOAA-EMC/WW3/pull/1266) | 7/19 | Merged | Simplify MPI ifdefs in W3MPIO |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1281](https://github.com/NOAA-EMC/WW3/pull/1281) | 8/01 | Merged | Enable doxygen in cmake |
-| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Requested change | SCRIP MPI |
-| [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Testing | MPI communicator generalizations |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | - | Submitted | Host doxygen on github pages |
+| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Processing paused | SCRIP MPI |
+| [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Processing paused | MPI communicator generalizations |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | - | Processing paused | Host doxygen on github pages |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
