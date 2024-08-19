@@ -11,6 +11,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Processing paused | SCRIP MPI |
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Processing paused | MPI communicator generalizations |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | - | Processing paused | Host doxygen on github pages |
+| [erinethomas](https://github.com/erinethomas) | [#1293](https://github.com/NOAA-EMC/WW3/pull/1293) | - | Processing paused | IC4M10: New wave attenuation scheme |
+| [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Processing paused | Updated numerical solution wave attenuation in sea ice |
+
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
