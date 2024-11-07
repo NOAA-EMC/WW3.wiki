@@ -3,7 +3,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1281](https://github.com/NOAA-EMC/WW3/pull/1281) | 8/01 | Merged | Enable doxygen in cmake |
-| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | -| SCRIP MPI |
+| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Changes Requested | SCRIP MPI |
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | - | MPI communicator generalizations |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | - | - | Host doxygen on github pages |
 | [erinethomas](https://github.com/erinethomas) | [#1293](https://github.com/NOAA-EMC/WW3/pull/1293) | - | - | IC4M10: New wave attenuation scheme |
