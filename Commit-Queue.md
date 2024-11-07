@@ -1,8 +1,3 @@
-## Temporary PR Policy 
-### (Posted: 8/13/2024 - 11/15/2024)
-_Due to temporary staffing changes, effective immediately through mid-November:  The processing of all PR’s not directly needed for GFSv17/GEFSv13 implementation shall be temporarily paused to prioritize meeting those deadlines with current resource levels.  Thank you in advance for your patience._
-
-
 The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here.
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
