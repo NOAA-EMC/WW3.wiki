@@ -15,5 +15,4 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1303](https://github.com/NOAA-EMC/WW3/pull/1303) | Testing to start on 11/12 | Waiting for Commit in UWM| Add netCDF PIO capability |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Submitted | meshcap pdlib IC4 |
-| [uturuncoglu](https://github.com/uturuncoglu) | [#1272](https://github.com/NOAA-EMC/WW3/pull/1272) | - | Submitted | meshcap update for coastal app  |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1291](https://github.com/NOAA-EMC/WW3/pull/1291) | - | Submitted | Add fields and fixes Coastal App |
