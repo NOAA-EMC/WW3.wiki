@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | 11/8 | Merged to gh-pages branch | Host doxygen on github pages |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1316](https://github.com/NOAA-EMC/WW3/pull/1316) | 11/8 | Merged to develop branch | READMD.md: add doxygen link |
-| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Changes requested | SCRIP MPI |
+| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | - | SCRIP MPI |
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations |
 | [erinethomas](https://github.com/erinethomas) | [#1293](https://github.com/NOAA-EMC/WW3/pull/1293) | - | - | IC4M10: New wave attenuation scheme |
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | - | Updated numerical solution wave attenuation in sea ice |
