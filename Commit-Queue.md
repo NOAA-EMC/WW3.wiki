@@ -2,8 +2,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | 11/8 | Merged to gh-pages branch | Host doxygen on github pages | | 
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1316](https://github.com/NOAA-EMC/WW3/pull/1316) | 11/8 | Merged to develop branch | READMD.md: add doxygen link | | 
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | 11/8 | Merged to gh-pages branch | Host doxygen on github pages | Jessica | 
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1316](https://github.com/NOAA-EMC/WW3/pull/1316) | 11/8 | Merged to develop branch | READMD.md: add doxygen link | Jessica | 
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | - | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1293](https://github.com/NOAA-EMC/WW3/pull/1293) | - | - | IC4M10: New wave attenuation scheme | Saeideh | 
