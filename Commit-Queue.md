@@ -1,6 +1,6 @@
 The issue numbers and pull request number below refer to the issues/PRs in the github repository for the develop branch. Draft PRs are not listed here.
 
-| PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager | 
+| PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- |
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1286](https://github.com/NOAA-EMC/WW3/pull/1286) | 11/8 | Merged to gh-pages branch | Host doxygen on github pages | | 
 | [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1316](https://github.com/NOAA-EMC/WW3/pull/1316) | 11/8 | Merged to develop branch | READMD.md: add doxygen link | | 
@@ -11,8 +11,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
-| PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments |
-| :------------- |  :------------- |  :------------- | :------------- | :------------- |
+| PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
+| :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1303](https://github.com/NOAA-EMC/WW3/pull/1303) | 11/14 | Merged | Add netCDF PIO capability | Matt | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | - | meshcap pdlib IC4 | -  | 
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1291](https://github.com/NOAA-EMC/WW3/pull/1291) | - | - | Add fields and fixes Coastal App | Matt | 
