@@ -17,7 +17,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1303](https://github.com/NOAA-EMC/WW3/pull/1303) | 11/14 | Merged | Add netCDF PIO capability | Matt | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1324](https://github.com/NOAA-EMC/WW3/pull/1324) | 12/6  | Merged | Add PIO switch to address bug | Matt | 
-| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1320](https://github.com/NOAA-EMC/WW3/pull/1320) | - | Approved | Flexible restart times | Saeideh | 
+| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1320](https://github.com/NOAA-EMC/WW3/pull/1320) | - | Approved, Currently beign tested| Flexible restart times | Saeideh | 
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1291](https://github.com/NOAA-EMC/WW3/pull/1291) | - | In Review | Add fields and fixes Coastal App | Matt | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 
