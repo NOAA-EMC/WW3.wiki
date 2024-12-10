@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1293](https://github.com/NOAA-EMC/WW3/pull/1293) | -| Requested additional material | IC4M10: New wave attenuation scheme | Saeideh | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | In Review | Updated numerical solution wave attenuation in sea ice | Saeideh | 
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1325](https://github.com/NOAA-EMC/WW3/pull/1325) | -| Received | Updated to find points in unstructured grids | Matt | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1325](https://github.com/NOAA-EMC/WW3/pull/1325) | -| In Review | Updated to find points in unstructured grids | Matt | 
 | [aronroland](https://github.com/aronroland) | [#1142](https://github.com/NOAA-EMC/WW3/pull/1142) | -| In Review | Bug fixes for unst grid | Jessica | 
 
 
