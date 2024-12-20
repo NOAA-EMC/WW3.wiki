@@ -7,10 +7,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [erinethomas](https://github.com/erinethomas) | [#1293](https://github.com/NOAA-EMC/WW3/pull/1293) | 12/12 | Merged | IC4M10: New wave attenuation scheme | Saeideh | 
 | [aronroland](https://github.com/aronroland) | [#1142](https://github.com/NOAA-EMC/WW3/pull/1142) | 12/12 | Merged | Bug fixes for unst grid | Jessica | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1325](https://github.com/NOAA-EMC/WW3/pull/1325) | 12/13 | Merged | Updated to find points in unstructured grids | Matt |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1333](https://github.com/NOAA-EMC/WW3/pull/1333) | 12/20 | Merged | Save unstructured points to file | Matt | 
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | In Review | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1333](https://github.com/NOAA-EMC/WW3/pull/1333) | -| In Review | Save unstructured points to file | Matt | 
+
 
 
 
