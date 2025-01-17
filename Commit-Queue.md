@@ -12,7 +12,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1342](https://github.com/NOAA-EMC/WW3/pull/1342) | -   | Approved  | First PR to sync develop -> dev/ufs-weather-model |  Matt |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1342](https://github.com/NOAA-EMC/WW3/pull/1342) | 1/17   | Merged  | First PR to sync develop -> dev/ufs-weather-model |  Matt & Saeideh |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1291](https://github.com/NOAA-EMC/WW3/pull/1291) | - | Approved | Add fields and fixes Coastal App | Matt | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | -  | Waiting on [#1342](https://github.com/NOAA-EMC/WW3/pull/1342)  | Next PR in sync develop -> dev/ufs-weather-model  |  | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | -  | Waiting on Review  | Next PR in sync develop -> dev/ufs-weather-model  |  | 
