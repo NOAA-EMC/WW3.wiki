@@ -7,7 +7,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1354](https://github.com/NOAA-EMC/WW3/pull/1354) | - | In Review | Improve oasis grid writing | Jessica |  
-| [AliS-Noaa](https://github.com/AliS-Noaa) | [#1355](https://github.com/NOAA-EMC/WW3/pull/1355) | - | In review | GFSv16 optimized point output | Matt |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1357](https://github.com/NOAA-EMC/WW3/pull/1357) | - | Testing requested | Fix for point weight file | - |
 
 
@@ -20,4 +19,11 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | -  | Testing found bug, working on fix | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Changes Requested/Trying to find UFS branch  | Updates for HAFS coupling |  Jessica | 
+
+
+
+Production Branch updates: 
+| PR Author | Pull request number | Production Branch | Status |	Description/Comments | Main EMC Code Manager for PR| 
+| :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
+| [AliS-Noaa](https://github.com/AliS-Noaa) | [#1355](https://github.com/NOAA-EMC/WW3/pull/1355) | GFSv16 | - | GFSv16 optimized point output | Jessica |
 
