@@ -25,5 +25,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 Production Branch updates: 
 | PR Author | Pull request number | Production Branch | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
-| [AliS-Noaa](https://github.com/AliS-Noaa) | [#1355](https://github.com/NOAA-EMC/WW3/pull/1355) | GFSv16 | - | GFSv16 optimized point output | Jessica |
+| [AliS-Noaa](https://github.com/AliS-Noaa) | [#1355](https://github.com/NOAA-EMC/WW3/pull/1355) | GFSv16 | Merged | GFSv16 optimized point output | Jessica |
 
