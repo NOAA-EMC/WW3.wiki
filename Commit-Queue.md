@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1354](https://github.com/NOAA-EMC/WW3/pull/1354) | - | In Review | Improve oasis grid writing | Jessica |  
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1357](https://github.com/NOAA-EMC/WW3/pull/1357) | - | Testing requested | Fix for point weight file | - |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1357](https://github.com/NOAA-EMC/WW3/pull/1357) | - | Testing in progress | Fix for point weight file | - |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
