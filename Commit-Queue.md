@@ -27,4 +27,4 @@ Production Branch updates:
 | PR Author | Pull request number | Production Branch | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 | [AliS-Noaa](https://github.com/AliS-Noaa) | [#1355](https://github.com/NOAA-EMC/WW3/pull/1355) | GFSv16 | Merged | GFSv16 optimized point output | Jessica |
-
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1347](https://github.com/NOAA-EMC/WW3/pull/1347) | GFSv16 | - | Indicator log for gridded output | - |
