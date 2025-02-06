@@ -17,14 +17,15 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1342](https://github.com/NOAA-EMC/WW3/pull/1342) | 1/17   | Merged  | First PR to sync develop -> dev/ufs-weather-model |  Matt & Saeideh |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1291](https://github.com/NOAA-EMC/WW3/pull/1291) | 1/21 | Merged | Add fields and fixes Coastal App | Matt | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1359](https://github.com/NOAA-EMC/WW3/pull/1359) | 2/5  | Merged | Fix IC issue  |  Saeideh | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | -  | Testing found bug, working on fix | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Waiting for ufs PR for final review/testing  | Updates for HAFS coupling |  Jessica | 
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1359](https://github.com/NOAA-EMC/WW3/pull/1359) | -  | Approved | Fix IC issue  |  Saeideh | 
+
 
 
 Production Branch updates: 
 | PR Author | Pull request number | Production Branch | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 | [AliS-Noaa](https://github.com/AliS-Noaa) | [#1355](https://github.com/NOAA-EMC/WW3/pull/1355) | GFSv16 | Merged | GFSv16 optimized point output | Jessica |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1347](https://github.com/NOAA-EMC/WW3/pull/1347) | GFSv16 | - | Indicator log for gridded output | - |
+| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1347](https://github.com/NOAA-EMC/WW3/pull/1347) | GFSv16 | In Review | Indicator log for gridded output | Jessica |
