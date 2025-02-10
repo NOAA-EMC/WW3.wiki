@@ -4,11 +4,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1339](https://github.com/NOAA-EMC/WW3/pull/1339) | 1/13 | Merged | Fix white space | Saeideh |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1357](https://github.com/NOAA-EMC/WW3/pull/1357) | 2/7 | Merged | Fix for point weight file | Matt |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1354](https://github.com/NOAA-EMC/WW3/pull/1354) | 2/10 | Merged | Improve oasis grid writing | Jessica |  
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Author addressing segfault | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1354](https://github.com/NOAA-EMC/WW3/pull/1354) | - | In Review - waiting for  [#1357](https://github.com/NOAA-EMC/WW3/pull/1357) | Improve oasis grid writing | Jessica |  
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1361](https://github.com/NOAA-EMC/WW3/pull/1361) | - |  - | Orange to points partition OASIS decomposition | - | 
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1361](https://github.com/NOAA-EMC/WW3/pull/1361) | - | Merge conflict needs resolved | Orange to points partition OASIS decomposition | - | 
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
