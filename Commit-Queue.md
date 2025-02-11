@@ -10,7 +10,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1361](https://github.com/NOAA-EMC/WW3/pull/1361) | - | In review | Orange to points partition OASIS decomposition | Matt | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1368](https://github.com/NOAA-EMC/WW3/pull/1368) | - | - | Initialize SATINDICES to 1 | Saeideh |
-| [AliS-NOAA](https://github.com/AliS-NOAA) | [#1365](https://github.com/NOAA-EMC/WW3/pull/1365) | - | - | Optimized ww3_outp | Jessica |
+| [AliS-NOAA](https://github.com/AliS-NOAA) | [#1365](https://github.com/NOAA-EMC/WW3/pull/1365) | - | In Review | Optimized ww3_outp | Jessica |
 
 
 
