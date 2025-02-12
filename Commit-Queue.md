@@ -9,7 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Author updates need testing | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1368](https://github.com/NOAA-EMC/WW3/pull/1368) | - | - | Initialize SATINDICES to 1 | Saeideh |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1368](https://github.com/NOAA-EMC/WW3/pull/1368) | - | Approved | Initialize SATINDICES to 1 | Saeideh |
 | [AliS-NOAA](https://github.com/AliS-NOAA) | [#1365](https://github.com/NOAA-EMC/WW3/pull/1365) | - | In Review | Optimized ww3_outp | Jessica |
 
 
