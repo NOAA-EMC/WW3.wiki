@@ -21,8 +21,8 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1342](https://github.com/NOAA-EMC/WW3/pull/1342) | 1/17   | Merged  | First PR to sync develop -> dev/ufs-weather-model |  Matt & Saeideh |
 | [DeniseWorthen](https://github.com/DeniseWorthen) | [#1291](https://github.com/NOAA-EMC/WW3/pull/1291) | 1/21 | Merged | Add fields and fixes Coastal App | Matt | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1359](https://github.com/NOAA-EMC/WW3/pull/1359) | 2/5  | Merged | Fix IC issue  |  Saeideh | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | 2/21  | Merged | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | -  | Approved by WW3 CM | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 
 
