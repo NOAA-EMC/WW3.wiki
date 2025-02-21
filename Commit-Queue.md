@@ -8,7 +8,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1361](https://github.com/NOAA-EMC/WW3/pull/1361) | 2/12 | Merged | Orange to points partition OASIS decomposition | Matt | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1368](https://github.com/NOAA-EMC/WW3/pull/1368) | 2/13 | Merged | Initialize SATINDICES to 1 | Saeideh |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1369](https://github.com/NOAA-EMC/WW3/pull/1369) | 2/14 | Merged | Write configurable paths | Matt |
-| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Author updates need testing | SCRIP MPI | Matt | 
+| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Testing authors updates | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [AliS-NOAA](https://github.com/AliS-NOAA) | [#1365](https://github.com/NOAA-EMC/WW3/pull/1365) | - | In Review | Optimized ww3_outp | Jessica |
