@@ -2,7 +2,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1339](https://github.com/NOAA-EMC/WW3/pull/1339) | 1/13 | Merged | Fix white space | Saeideh |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1357](https://github.com/NOAA-EMC/WW3/pull/1357) | 2/7 | Merged | Fix for point weight file | Matt |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1354](https://github.com/NOAA-EMC/WW3/pull/1354) | 2/10 | Merged | Improve oasis grid writing | Jessica |  
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1361](https://github.com/NOAA-EMC/WW3/pull/1361) | 2/12 | Merged | Orange to points partition OASIS decomposition | Matt | 
@@ -19,16 +18,10 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1342](https://github.com/NOAA-EMC/WW3/pull/1342) | 1/17   | Merged  | First PR to sync develop -> dev/ufs-weather-model |  Matt & Saeideh |
-| [DeniseWorthen](https://github.com/DeniseWorthen) | [#1291](https://github.com/NOAA-EMC/WW3/pull/1291) | 1/21 | Merged | Add fields and fixes Coastal App | Matt | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1359](https://github.com/NOAA-EMC/WW3/pull/1359) | 2/5  | Merged | Fix IC issue  |  Saeideh | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | 2/21  | Merged | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 
 
-Production Branch updates: 
-| PR Author | Pull request number | Production Branch | Status |	Description/Comments | Main EMC Code Manager for PR| 
-| :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
-| [AliS-Noaa](https://github.com/AliS-Noaa) | [#1355](https://github.com/NOAA-EMC/WW3/pull/1355) | GFSv16 | Merged | GFSv16 optimized point output | Jessica |
-| [MatthewMasarik-NOAA](https://github.com/MatthewMasarik-NOAA) | [#1347](https://github.com/NOAA-EMC/WW3/pull/1347) | GFSv16 | Merged | Indicator log for gridded output | Jessica |
+
