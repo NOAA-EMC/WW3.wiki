@@ -12,7 +12,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [AliS-NOAA](https://github.com/AliS-NOAA) | [#1365](https://github.com/NOAA-EMC/WW3/pull/1365) | - | In Review | Optimized ww3_outp | Jessica |
-| [adarmenov](https://github.com/adarmenov) | [#1379](https://github.com/NOAA-EMC/WW3/pull/1379) | - | In Review | Bug fix | Matt |
+| [adarmenov](https://github.com/adarmenov) | [#1379](https://github.com/NOAA-EMC/WW3/pull/1379) | - | Requested response / review | Bug fix | Matt |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
@@ -20,7 +20,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1359](https://github.com/NOAA-EMC/WW3/pull/1359) | 2/5  | Merged | Fix IC issue  |  Saeideh | 
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1343](https://github.com/NOAA-EMC/WW3/pull/1343) | 2/21  | Merged | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1381](https://github.com/NOAA-EMC/WW3/pull/1381) | -  | In Review | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1381](https://github.com/NOAA-EMC/WW3/pull/1381) | -  | Approved | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 
