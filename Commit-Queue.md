@@ -3,7 +3,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 | [adarmenov](https://github.com/adarmenov) | [#1379](https://github.com/NOAA-EMC/WW3/pull/1379) | 3/04 | Merged | Bug fix | Matt |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1384](https://github.com/NOAA-EMC/WW3/pull/1384) | - | Approved | Write output log file | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1378](https://github.com/NOAA-EMC/WW3/pull/1378) | 3/5 | Merged | Write output log file | Jessica |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Testing authors updates | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
