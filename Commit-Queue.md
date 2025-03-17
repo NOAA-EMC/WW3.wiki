@@ -5,11 +5,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [adarmenov](https://github.com/adarmenov) | [#1379](https://github.com/NOAA-EMC/WW3/pull/1379) | 3/04 | Merged | Bug fix | Matt |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1378](https://github.com/NOAA-EMC/WW3/pull/1378) | 3/5 | Merged | Write output log file | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1388](https://github.com/NOAA-EMC/WW3/pull/1388) | 3/10 | Merged | No required slash at end of outputdir | Jessica |
+| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1384](https://github.com/NOAA-EMC/WW3/pull/1384) | 3/17 | Merged| Update w3srcemd.F90 TR1  | Saeideh |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Testing authors updates | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [AliS-NOAA](https://github.com/AliS-NOAA) | [#1365](https://github.com/NOAA-EMC/WW3/pull/1365) | - | In Review | Optimized ww3_outp | Jessica |
-| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1384](https://github.com/NOAA-EMC/WW3/pull/1384) | 3/17 | Merged| Update w3srcemd.F90 TR1  | Saeideh |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
