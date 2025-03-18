@@ -13,7 +13,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested Changes + requested Erick Rogers as second reviewer | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 | [dahonegger](https://github.com/dahonegger)| [#1392](https://github.com/NOAA-EMC/WW3/pull/1392) | - | Review Requested | Calculate ww3_bounc geographic distances with haversines and utilize verbose=2 output | Keston & Saeideh |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1395](https://github.com/NOAA-EMC/WW3/pull/1395) | - | Received |  p2I attribute issue | Saeideh |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1395](https://github.com/NOAA-EMC/WW3/pull/1395) | - | Received |  p2I attribute issue | Jessica |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
