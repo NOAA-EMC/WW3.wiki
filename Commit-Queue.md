@@ -20,7 +20,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1381](https://github.com/NOAA-EMC/WW3/pull/1381) | -  | Approved | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1381](https://github.com/NOAA-EMC/WW3/pull/1381) | 3/19  | Merged | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 
