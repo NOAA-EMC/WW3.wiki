@@ -9,11 +9,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1384](https://github.com/NOAA-EMC/WW3/pull/1384) | 3/17 | Merged| Update w3srcemd.F90 TR1  | Saeideh |
 | [pvc1989](https://github.com/pvc1989) | [#1396](https://github.com/NOAA-EMC/WW3/pull/1396) | 3/17 | Merged| Fix a typo which breaks build of manual | Saeideh |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1395](https://github.com/NOAA-EMC/WW3/pull/1395) | 3/19 | Merged |  p2I attribute issue | Jessica |
+| [dahonegger](https://github.com/dahonegger)| [#1392](https://github.com/NOAA-EMC/WW3/pull/1392) | 03/25| Merged | Calculate ww3_bounc geographic distances with haversines and utilize verbose=2 output | Keston & Saeideh |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Testing authors updates | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
-| [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Second Round of Review | Updated numerical solution wave attenuation in sea ice | Saeideh |  
+| [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested change | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
-| [dahonegger](https://github.com/dahonegger)| [#1392](https://github.com/NOAA-EMC/WW3/pull/1392) | - | In Review | Calculate ww3_bounc geographic distances with haversines and utilize verbose=2 output | Keston & Saeideh |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
