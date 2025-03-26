@@ -11,7 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1395](https://github.com/NOAA-EMC/WW3/pull/1395) | 3/19 | Merged |  p2I attribute issue | Jessica |
 | [dahonegger](https://github.com/dahonegger)| [#1392](https://github.com/NOAA-EMC/WW3/pull/1392) | 3/25| Merged | Calculate ww3_bounc geographic distances with haversines and utilize verbose=2 output | Keston & Saeideh |
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | 3/26 | Merged | Updated numerical solution wave attenuation in sea ice | Saeideh |  
-| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Testing authors updates | SCRIP MPI | Matt | 
+| [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | 3/26 | Merged | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 
