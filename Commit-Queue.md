@@ -9,7 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1384](https://github.com/NOAA-EMC/WW3/pull/1384) | 3/17 | Merged| Update w3srcemd.F90 TR1  | Saeideh |
 | [pvc1989](https://github.com/pvc1989) | [#1396](https://github.com/NOAA-EMC/WW3/pull/1396) | 3/17 | Merged| Fix a typo which breaks build of manual | Saeideh |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1395](https://github.com/NOAA-EMC/WW3/pull/1395) | 3/19 | Merged |  p2I attribute issue | Jessica |
-| [dahonegger](https://github.com/dahonegger)| [#1392](https://github.com/NOAA-EMC/WW3/pull/1392) | 03/25| Merged | Calculate ww3_bounc geographic distances with haversines and utilize verbose=2 output | Keston & Saeideh |
+| [dahonegger](https://github.com/dahonegger)| [#1392](https://github.com/NOAA-EMC/WW3/pull/1392) | 3/25| Merged | Calculate ww3_bounc geographic distances with haversines and utilize verbose=2 output | Keston & Saeideh |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | - | Testing authors updates | SCRIP MPI | Matt | 
 | [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | - | Requested change | Updated numerical solution wave attenuation in sea ice | Saeideh |  
@@ -21,6 +21,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1381](https://github.com/NOAA-EMC/WW3/pull/1381) | 3/19  | Merged | Next PR in sync develop -> dev/ufs-weather-model  |  Matt | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1397](https://github.com/NOAA-EMC/WW3/pull/1397) | -  | Approved, waiting for UFS testing/queue |Update dev/ufs-weather-model with develop from 2025-03-20  |  Saeideh | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 
