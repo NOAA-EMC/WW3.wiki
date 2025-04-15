@@ -16,6 +16,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | In Review| Fix zero boundary and orbital velocity issue in the cap| Saeideh| 
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1407](https://github.com/NOAA-EMC/WW3/pull/1407)| - | Received | Add restart NetCDF indicator log with free unit | - | 
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1407](https://github.com/NOAA-EMC/WW3/pull/1407)| - | Waiting to see if this is going to be required | Add restart NetCDF indicator log with free unit | Jessica | 
 
 
