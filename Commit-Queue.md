@@ -18,5 +18,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | In Review| Fix zero boundary and orbital velocity issue in the cap| Saeideh| 
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1407](https://github.com/NOAA-EMC/WW3/pull/1407)| - | Waiting to see if this is going to be required | Add restart NetCDF indicator log with free unit | Jessica | 
 |  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1408](https://github.com/NOAA-EMC/WW3/pull/1408)| - | Approved, waiting for UFS testing/queue | Fix bugs with gnu | Jessica | 
+|  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1415](https://github.com/NOAA-EMC/WW3/pull/1415)| - | In review | Improve wave initialization | Jessica | 
 
 
