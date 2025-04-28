@@ -4,7 +4,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 | [erinethomas](https://github.com/erinethomas) | [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) | 3/26 | Merged | Updated numerical solution wave attenuation in sea ice | Saeideh |  
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1268](https://github.com/NOAA-EMC/WW3/pull/1268) | 3/26 | Merged | SCRIP MPI | Matt | 
-| [jmsexton03](https://github.com/jmsexton03) | [#1277](https://github.com/NOAA-EMC/WW3/pull/1277) | - | Changes requested | MPI communicator generalizations | Jessica | 
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 | [sbanihash](https://github.com/sbanihash) | [#1413](https://github.com/NOAA-EMC/WW3/pull/1413) | - | In Review  | Fix [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) and add missing regression test | Jessica |
 
