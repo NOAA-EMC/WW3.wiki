@@ -7,6 +7,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [sbanihash](https://github.com/sbanihash) | [#1413](https://github.com/NOAA-EMC/WW3/pull/1413) | 4/29 | Merged  | Fix [#1294](https://github.com/NOAA-EMC/WW3/pull/1294) and add missing regression test | Jessica |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 |[JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1427](https://github.com/NOAA-EMC/WW3/pull/1427) | - | - | Bring [#1408](https://github.com/NOAA-EMC/WW3/pull/1408) to develop branch | Saeideh |
+|[JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1430](https://github.com/NOAA-EMC/WW3/pull/1430) | - | - | Bring [#1426](https://github.com/NOAA-EMC/WW3/pull/1426) to develop branch | Saeideh |
+
 
 
 
