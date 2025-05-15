@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 |[JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1427](https://github.com/NOAA-EMC/WW3/pull/1427) | 5/15 | Merged| Bring [#1408](https://github.com/NOAA-EMC/WW3/pull/1408) to develop branch | Saeideh |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
-|[JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1430](https://github.com/NOAA-EMC/WW3/pull/1430) | - | - | Bring [#1426](https://github.com/NOAA-EMC/WW3/pull/1426) to develop branch | Saeideh |
+|[JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1430](https://github.com/NOAA-EMC/WW3/pull/1430) | - | Testing| Bring [#1426](https://github.com/NOAA-EMC/WW3/pull/1426) to develop branch | Saeideh |
 
 
 
