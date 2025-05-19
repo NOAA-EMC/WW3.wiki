@@ -13,7 +13,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 |  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1415](https://github.com/NOAA-EMC/WW3/pull/1415)| 5/2 | Merged | Improve wave initialization | Jessica | 
-|  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1408](https://github.com/NOAA-EMC/WW3/pull/1408)| 5/19 | Merged  | Fix bugs with gnu | Jessica | 
+|  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1408](https://github.com/NOAA-EMC/WW3/pull/1408)| 5/15 | Merged  | Fix bugs with gnu | Jessica | 
 |  [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#1426](https://github.com/NOAA-EMC/WW3/pull/1426)| - | Approved, waiting for UFS testing/queue  | Fix bugs with saving points for initialization | Saeideh | 
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1420](https://github.com/NOAA-EMC/WW3/pull/1420)| - | Approved, waiting for UFS testing/queue  | Fix bug for restart folder output | Jessica | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
