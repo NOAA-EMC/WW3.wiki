@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 |[mickaelaccensi](https://github.com/mickaelaccensi) | [#1435](https://github.com/NOAA-EMC/WW3/pull/1435) | 5/20 | Merged | bottom friction BT4 bug| Jessica |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 |[MHBalsmeier](https://github.com/MHBalsmeier) | [#1437](https://github.com/NOAA-EMC/WW3/pull/1437) | - | - | CMake: MPI flags always added when OASIS is compiled | Jessica |
-|[mickaelaccensi](https://github.com/mickaelaccensi) | [#1438](https://github.com/NOAA-EMC/WW3/pull/1438) | - | - | correct field exchange for air density | Jessica |
+|[mickaelaccensi](https://github.com/mickaelaccensi) | [#1438](https://github.com/NOAA-EMC/WW3/pull/1438) | - | - | correct field exchange for air density | Jessica/Ming |
 |[mickaelaccensi](https://github.com/mickaelaccensi) | [#1439](https://github.com/NOAA-EMC/WW3/pull/1439) | - | - | correction lambda computation | Jessica |
 
 
