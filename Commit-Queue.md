@@ -4,8 +4,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 |[JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1427](https://github.com/NOAA-EMC/WW3/pull/1427) | 5/15 | Merged| Bring [#1408](https://github.com/NOAA-EMC/WW3/pull/1408) to develop branch | Saeideh |
 |[JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1430](https://github.com/NOAA-EMC/WW3/pull/1430) | 5/19 | Merged | Bring [#1426](https://github.com/NOAA-EMC/WW3/pull/1426) to develop branch | Saeideh |
-| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review- requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
-|[mickaelaccensi](https://github.com/mickaelaccensi) | [#1435](https://github.com/NOAA-EMC/WW3/pull/1435) | - | Testing | bottom friction BT4 bug| Jessica |
+| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
+|[mickaelaccensi](https://github.com/mickaelaccensi) | [#1435](https://github.com/NOAA-EMC/WW3/pull/1435) | 5/21 | Testing | bottom friction BT4 bug| Jessica |
+|[MHBalsmeier](https://github.com/MHBalsmeier) | [#1437](https://github.com/NOAA-EMC/WW3/pull/1437) | - | - | CMake: MPI flags always added when OASIS is compiled | Jessica |
+|[MHBalsmeier](https://github.com/MHBalsmeier) | [#1437](https://github.com/NOAA-EMC/WW3/pull/1437) | - | - | CMake: MPI flags always added when OASIS is compiled | Jessica |
+|[mickaelaccensi](https://github.com/mickaelaccensi) | [#1438](https://github.com/NOAA-EMC/WW3/pull/1438) | - | - | correct field exchange for air density | Jessica |
+|[mickaelaccensi](https://github.com/mickaelaccensi) | [#1439](https://github.com/NOAA-EMC/WW3/pull/1439) | - | - | correction lambda computation | Jessica |
+
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
@@ -14,7 +19,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 |  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1415](https://github.com/NOAA-EMC/WW3/pull/1415)| 5/2 | Merged | Improve wave initialization | Jessica | 
 |  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1408](https://github.com/NOAA-EMC/WW3/pull/1408)| 5/15 | Merged  | Fix bugs with gnu | Jessica | 
-|  [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#1426](https://github.com/NOAA-EMC/WW3/pull/1426)| - | Approved, waiting for UFS testing/queue  | Fix bugs with saving points for initialization | Saeideh | 
+|  [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#1426](https://github.com/NOAA-EMC/WW3/pull/1426)| - | Approved, waiting for UFS testing/queue  | Fix bugs with saving points for initialization and adding in [#1420](https://github.com/NOAA-EMC/WW3/pull/1420) | Saeideh | 
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1420](https://github.com/NOAA-EMC/WW3/pull/1420)| - | Approved, waiting for UFS testing/queue  | Fix bug for restart folder output | Jessica | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | -  | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
