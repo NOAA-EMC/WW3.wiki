@@ -31,20 +31,23 @@ to compare all of the regression tests, or to just compare one regression test
 
 ## 4. Look at results
 
-The output will be two files "matrixCompFull.out" and "matrixCompSummary.out" which will list the tests that are identical or not and which files differ.  Not all of WW3 is bit-identical, meaning we expect some tests to come out with differences. For now (as of 4/18/2023 commit d609a49), the known list of not bit-identical tests from matrix.base are: 
+The output will be two files "matrixCompFull.out" and "matrixCompSummary.out" which will list the tests that are identical or not and which files differ.  Not all of WW3 is bit-identical, meaning we expect some tests to come out with differences. For now (as of 5/22/2025 commit 351119b (hera intel)), the known list of not bit-identical tests from matrix.base are: 
 <pre>
 mww3_test_03/./work_PR1_MPI_e                     (1 files differ)
-mww3_test_03/./work_PR2_UNO_MPI_d2                     (17 files differ)
-mww3_test_03/./work_PR1_MPI_d2                     (10 files differ)
-mww3_test_03/./work_PR3_UNO_MPI_d2_c                     (11 files differ)
-mww3_test_03/./work_PR3_UQ_MPI_d2_c                     (13 files differ)
-mww3_test_03/./work_PR3_UNO_MPI_d2                     (13 files differ)
-mww3_test_03/./work_PR2_UQ_MPI_d2                     (16 files differ)
+mww3_test_03/./work_PR3_UNO_MPI_e                     (1 files differ)
+mww3_test_03/./work_PR2_UQ_MPI_e                     (1 files differ)
+mww3_test_03/./work_PR2_UNO_MPI_d2                     (16 files differ)
+mww3_test_03/./work_PR1_MPI_d2                     (12 files differ)
+mww3_test_03/./work_PR3_UNO_MPI_d2_c                     (10 files differ)
+mww3_test_03/./work_PR3_UQ_MPI_d2_c                     (16 files differ)
+mww3_test_03/./work_PR3_UNO_MPI_d2                     (16 files differ)
+mww3_test_03/./work_PR2_UQ_MPI_d2                     (15 files differ)
 mww3_test_03/./work_PR3_UQ_MPI_e                     (1 files differ)
-mww3_test_03/./work_PR3_UQ_MPI_d2                     (15 files differ)
-ww3_ta1/./work_UPD0F_U                     (0 files differ)
+mww3_test_03/./work_PR3_UQ_MPI_d2                     (13 files differ)
+mww3_test_09/./work_MPI_ASCII                     (0 files differ)
 ww3_tp2.10/./work_MPI_OMPH                     (7 files differ)
 ww3_tp2.16/./work_MPI_OMPH                     (4 files differ)
+ww3_tp2.6/./work_ST4_ASCII                     (0 files differ)
 ww3_ufs1.3/./work_a                     (3 files differ)
 </pre>
 
