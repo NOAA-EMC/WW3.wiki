@@ -31,9 +31,5 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1423](https://github.com/NOAA-EMC/WW3/pull/1423) | - | Approved, waiting for UFS testing/queue  | Use ymd instead of uninitialized date in timeInit for (unused?) optDate in alarmInit   | Jessica  | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1433](https://github.com/NOAA-EMC/WW3/pull/1433) | - |Approved, waiting for UFS testing/queue  |  Consistent character(len=80) :: stdname  | Jessica  | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - |Approved, waiting for UFS testing/queue  |  Fix 3/2 integer division in W3FLD1  | Jessica | 
-
-
-
-
-
+|  [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#1425](https://github.com/NOAA-EMC/WW3/pull/1425)| - | In Review  | Update to SCOTCH 7.0.7 | Saeideh/Ming | 
 
