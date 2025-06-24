@@ -11,7 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 |[mickaelaccensi](https://github.com/mickaelaccensi) | [#1438](https://github.com/NOAA-EMC/WW3/pull/1438) | 5/29 | Merged | correct field exchange for air density | Jessica/Ming |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1448](https://github.com/NOAA-EMC/WW3/pull/1448) | 6/9 | Merged | Update to UKMet | Jessica |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
-| [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | - | In Review  | Update fetch in some initialization | Jessica |
+| [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | - | Review comments made  | Update fetch in some initialization | Jessica |
 
 
 
