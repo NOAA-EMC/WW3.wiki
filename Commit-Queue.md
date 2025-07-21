@@ -4,7 +4,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
 | [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1462](https://github.com/NOAA-EMC/WW3/pull/1462) | 7/21 | Merged | Update of NCEP libraries for regtests | Jessica |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1457](https://github.com/NOAA-EMC/WW3/pull/1457) | - | In Review | Remove Labeled Statements | Jessica & Ming |
-| [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | - | Review comments made  | Update fetch in some initialization | Jessica |
+| [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | - | Reviewing after updates | Update fetch in some initialization | Jessica |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | - | Shift the OASIS SMC grid one grid cell to the south-west | - |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 
 
