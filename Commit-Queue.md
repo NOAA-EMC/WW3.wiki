@@ -2,12 +2,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR| 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | ------------- | 
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1448](https://github.com/NOAA-EMC/WW3/pull/1448) | 6/9 | Merged | Update to UKMet | Jessica |
-| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
+| [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1462](https://github.com/NOAA-EMC/WW3/pull/1462) | 7/21 | Merged | Update of NCEP libraries for regtests | Jessica |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1457](https://github.com/NOAA-EMC/WW3/pull/1457) | - | In Review | Remove Labeled Statements | Jessica & Ming |
 | [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | - | Review comments made  | Update fetch in some initialization | Jessica |
-
-
-
+| [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
