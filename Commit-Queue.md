@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | - | Reviewing after updates | Update fetch in some initialization | Jessica |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | - | Shift the OASIS SMC grid one grid cell to the south-west | - |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
-
+| [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1472](https://github.com/NOAA-EMC/WW3/pull/1472) | - | In Review | fixes uninitialized TRHO variable | Jessica |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
