@@ -7,9 +7,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1472](https://github.com/NOAA-EMC/WW3/pull/1472) | 7/25 | Merged| Fixes uninitialized TRHO variable | Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1473](https://github.com/NOAA-EMC/WW3/pull/1473) | 7/25 | Merged | SCOTCH 7.0.7 Updates | Ming |
 | [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | 7/28 | Merged | Update fetch in some initialization | Jessica |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1474](https://github.com/NOAA-EMC/WW3/pull/1474) | 7/28 | Merged | FLD1 bug | Ming |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1475](https://github.com/NOAA-EMC/WW3/pull/1475) | 7/28 | Merged | NCO debug flag | Ming |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | In Review | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1474](https://github.com/NOAA-EMC/WW3/pull/1474) | - | In Review | FLD1 bug | Ming |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1475](https://github.com/NOAA-EMC/WW3/pull/1475) | - | In review | NCO debug flag | Ming |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
