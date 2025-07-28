@@ -5,10 +5,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1462](https://github.com/NOAA-EMC/WW3/pull/1462) | 7/21 | Merged | Update of NCEP libraries for regtests | Jessica |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1457](https://github.com/NOAA-EMC/WW3/pull/1457) | 7/23 | Merged | Remove Labeled Statements | Jessica & Ming |
 | [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1472](https://github.com/NOAA-EMC/WW3/pull/1472) | 7/25 | Merged| Fixes uninitialized TRHO variable | Jessica |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1473](https://github.com/NOAA-EMC/WW3/pull/1473) | 7/25 | Merged | SCOTCH 7.0.7 Updates | Ming |
 | [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | - | Reviewing after updates | Update fetch in some initialization | Jessica |
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | waiting on other reviews | Shift the OASIS SMC grid one grid cell to the south-west | - |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | In Review | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1473](https://github.com/NOAA-EMC/WW3/pull/1473) | - | - | SCOTCH 7.0.7 Updates | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1474](https://github.com/NOAA-EMC/WW3/pull/1474) | - | - | FLD1 bug | - |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1475](https://github.com/NOAA-EMC/WW3/pull/1475) | - | - | NCO debug flag | - |
 
