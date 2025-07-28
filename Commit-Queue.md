@@ -10,7 +10,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | In Review | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
 | [Biao-Zhao](https://github.com/Biao-Zhao) | [#1387](https://github.com/NOAA-EMC/WW3/pull/1387) | - | In Review - requested second reviewer | Update w3srcemd.F90 IS1 | Saeideh |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1474](https://github.com/NOAA-EMC/WW3/pull/1474) | - | In Review | FLD1 bug | Ming |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1475](https://github.com/NOAA-EMC/WW3/pull/1475) | - | - | NCO debug flag | - |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1475](https://github.com/NOAA-EMC/WW3/pull/1475) | - | In review | NCO debug flag | Ming |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
