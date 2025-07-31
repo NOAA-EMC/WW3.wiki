@@ -9,6 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MHBalsmeier](https://github.com/MHBalsmeier) | [#1451](https://github.com/NOAA-EMC/WW3/pull/1451) | 7/28 | Merged | Update fetch in some initialization | Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1474](https://github.com/NOAA-EMC/WW3/pull/1474) | 7/28 | Merged | FLD1 bug | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1475](https://github.com/NOAA-EMC/WW3/pull/1475) | 7/28 | Merged | NCO debug flag | Ming |
+| [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1478](https://github.com/NOAA-EMC/WW3/pull/1478) | 7/31 | Merged| Fixes uninitialized  variable | Jessica |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | In Review | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
 
 
