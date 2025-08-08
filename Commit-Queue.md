@@ -21,4 +21,4 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1476](https://github.com/NOAA-EMC/WW3/pull/1476) | - |Approved, waiting for UFS testing/queue  |  Netcdf parallel output extensions and bug repairs  | Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) | - | Approved, waiting for UFS testing/queue |  Sync develop -> dev/ufs-weather-model  | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1481](https://github.com/NOAA-EMC/WW3/pull/1481) | - |In Review  |  Fix Restart IAU and Ultra-Low Reproducibility Issues  | Jessica |
-
+| [DusanJovic-NOAA](https://github.com/DusanJovic-NOAA) | [#1482](https://github.com/NOAA-EMC/WW3/pull/1482) | - |Approved, waiting for UFS testing/queue  |  Remove local copy of FindESMF.cmake and rename esmf target to ESMF::ESMF  | Jessica |
