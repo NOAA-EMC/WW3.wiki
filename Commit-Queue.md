@@ -12,7 +12,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 |  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1317](https://github.com/NOAA-EMC/WW3/pull/1317)| 7/1 | Merged | Jessica | 
 |  [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#1425](https://github.com/NOAA-EMC/WW3/pull/1425)| 7/3 | Merged  | Update to SCOTCH 7.0.7 | Saeideh/Ming | 
-| [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | - | Approved, waiting for UFS testing/queue  | Updates for HAFS coupling |  Jessica |
+| [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | 8/11 | Merged  | Updates for HAFS coupling |  Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | In Review| Fix zero boundary and orbital velocity issue in the cap| Saeideh| 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1423](https://github.com/NOAA-EMC/WW3/pull/1423) | - | Approved, waiting for UFS testing/queue  | Use ymd instead of uninitialized date in timeInit for (unused?) optDate in alarmInit   | Jessica  | 
