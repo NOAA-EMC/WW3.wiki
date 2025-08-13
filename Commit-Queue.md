@@ -3,8 +3,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [MingChen-NOAA](https://github.com/mingchen-NOAA) | [#1478](https://github.com/NOAA-EMC/WW3/pull/1478) | 7/31 | Merged| Fixes uninitialized  variable | Jessica |
+| [MHBalsmeier](https://github.com/MHBalsmeier) | [#1483](https://github.com/NOAA-EMC/WW3/pull/1483) | 8/13 | Merged | One-line bugfix or JONSWAP fetch initialization | Ming |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | Waiting for input update | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
-| [MHBalsmeier](https://github.com/MHBalsmeier) | [#1483](https://github.com/NOAA-EMC/WW3/pull/1483) | - | In Review | One-line bugfix or JONSWAP fetch initialization | Ming |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
