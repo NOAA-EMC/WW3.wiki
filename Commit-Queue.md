@@ -15,12 +15,12 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 |  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1317](https://github.com/NOAA-EMC/WW3/pull/1317)| 7/1 | Merged | Jessica | 
 |  [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#1425](https://github.com/NOAA-EMC/WW3/pull/1425)| 7/3 | Merged  | Update to SCOTCH 7.0.7 | Saeideh/Ming | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | 8/11 | Merged  | Updates for HAFS coupling |  Jessica |
-| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  | 
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) | 8/19 | Merged |  Sync develop -> dev/ufs-weather-model  | Ming |
+| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1431](https://github.com/NOAA-EMC/WW3/pull/1431) | 8/19 | Merged with [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) |  Fix 3/2 integer division in W3FLD1  | Jessica |  
+| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  |
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | In Review| Fix zero boundary and orbital velocity issue in the cap| Saeideh| 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1423](https://github.com/NOAA-EMC/WW3/pull/1423) | - | Approved, waiting for UFS testing/queue  | Use ymd instead of uninitialized date in timeInit for (unused?) optDate in alarmInit   | Jessica  | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1433](https://github.com/NOAA-EMC/WW3/pull/1433) | - |Approved, waiting for UFS testing/queue  |  Consistent character(len=80) :: stdname  | Jessica  | 
-| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1431](https://github.com/NOAA-EMC/WW3/pull/1431) | - |Approved, waiting for UFS testing/queue  |  Fix 3/2 integer division in W3FLD1  | Jessica | 
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1476](https://github.com/NOAA-EMC/WW3/pull/1476) | - |Approved, waiting for UFS testing/queue  |  Netcdf parallel output extensions and bug repairs  | Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) | - | Approved, waiting for UFS testing/queue |  Sync develop -> dev/ufs-weather-model  | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1481](https://github.com/NOAA-EMC/WW3/pull/1481) | - |Approved, waiting for UFS testing/queue  |  Fix Restart IAU and Ultra-Low Reproducibility Issues  | Jessica |
 | [DusanJovic-NOAA](https://github.com/DusanJovic-NOAA) | [#1482](https://github.com/NOAA-EMC/WW3/pull/1482) | - |Approved, waiting for UFS testing/queue  |  Remove local copy of FindESMF.cmake and rename esmf target to ESMF::ESMF  | Jessica |
