@@ -12,8 +12,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-|  [DeniseWorthen](https://github.com/DeniseWorthen)| [#1317](https://github.com/NOAA-EMC/WW3/pull/1317)| 7/1 | Merged | Jessica | 
-|  [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA)| [#1425](https://github.com/NOAA-EMC/WW3/pull/1425)| 7/3 | Merged  | Update to SCOTCH 7.0.7 | Saeideh/Ming | 
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | 8/11 | Merged  | Updates for HAFS coupling |  Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) | 8/19 | Merged |  Sync develop -> dev/ufs-weather-model  | Ming |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1431](https://github.com/NOAA-EMC/WW3/pull/1431) | 8/19 | Merged with [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) |  Fix 3/2 integer division in W3FLD1  | Jessica |  
