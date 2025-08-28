@@ -5,7 +5,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [MHBalsmeier](https://github.com/MHBalsmeier) | [#1483](https://github.com/NOAA-EMC/WW3/pull/1483) | 8/13 | Merged | One-line bugfix or JONSWAP fetch initialization | Ming |
 | [ErickRogers](https://github.com/ErickRogers) | [#1485](https://github.com/NOAA-EMC/WW3/pull/1485) | 8/20 | Merged | branch=IC4_safety_fix | Ming |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | Waiting for input update | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1490](https://github.com/NOAA-EMC/WW3/pull/1490) | - | - | Update CMAKE so that OASIS requires MPI |  |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1490](https://github.com/NOAA-EMC/WW3/pull/1490) | - | - | Update CMAKE so that OASIS requires MPI | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1491](https://github.com/NOAA-EMC/WW3/pull/1491) | - | - | remove model/esmf directory |  |
 
 
