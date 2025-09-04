@@ -4,8 +4,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [MHBalsmeier](https://github.com/MHBalsmeier) | [#1483](https://github.com/NOAA-EMC/WW3/pull/1483) | 8/13 | Merged | One-line bugfix or JONSWAP fetch initialization | Ming |
 | [ErickRogers](https://github.com/ErickRogers) | [#1485](https://github.com/NOAA-EMC/WW3/pull/1485) | 8/20 | Merged | branch=IC4_safety_fix | Ming |
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | - | Waiting for input update | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1490](https://github.com/NOAA-EMC/WW3/pull/1490) | - | - | Update CMAKE so that OASIS requires MPI | Ming |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | 9/4 | Merged | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1490](https://github.com/NOAA-EMC/WW3/pull/1490) | 9/4 | Merged | Update CMAKE so that OASIS requires MPI | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1491](https://github.com/NOAA-EMC/WW3/pull/1491) | - | - | remove model/esmf directory | Ming |
 
 
@@ -15,11 +15,11 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [binli2337](https://github.com/binli2337)| [#1348](https://github.com/NOAA-EMC/WW3/pull/1348) | 8/11 | Merged  | Updates for HAFS coupling |  Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) | 8/19 | Merged |  Sync develop -> dev/ufs-weather-model  | Ming |
-| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1431](https://github.com/NOAA-EMC/WW3/pull/1431) | 8/19 | Merged with [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) |  Fix 3/2 integer division in W3FLD1  | Jessica |  
+| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1431](https://github.com/NOAA-EMC/WW3/pull/1431) | 8/19 | Merged with [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) |  Fix 3/2 integer division in W3FLD1  | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1481](https://github.com/NOAA-EMC/WW3/pull/1481) | 8/22 |Merged |  Fix Restart IAU and Ultra-Low Reproducibility Issues  | Jessica |  
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  |
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | In Review| Fix zero boundary and orbital velocity issue in the cap| Saeideh| 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1423](https://github.com/NOAA-EMC/WW3/pull/1423) | - | Approved, waiting for UFS testing/queue  | Use ymd instead of uninitialized date in timeInit for (unused?) optDate in alarmInit   | Jessica  | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1433](https://github.com/NOAA-EMC/WW3/pull/1433) | - |Approved, waiting for UFS testing/queue  |  Consistent character(len=80) :: stdname  | Jessica  | 
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1476](https://github.com/NOAA-EMC/WW3/pull/1476) | - |Approved, waiting for UFS testing/queue  |  Netcdf parallel output extensions and bug repairs  | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1481](https://github.com/NOAA-EMC/WW3/pull/1481) | - |Approved, waiting for UFS testing/queue  |  Fix Restart IAU and Ultra-Low Reproducibility Issues  | Jessica |
 | [DusanJovic-NOAA](https://github.com/DusanJovic-NOAA) | [#1482](https://github.com/NOAA-EMC/WW3/pull/1482) | - |Approved, waiting for UFS testing/queue  |  Remove local copy of FindESMF.cmake and rename esmf target to ESMF::ESMF  | Jessica |
