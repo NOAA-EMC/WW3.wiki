@@ -5,6 +5,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | 9/4 | Merged | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1490](https://github.com/NOAA-EMC/WW3/pull/1490) | 9/4 | Merged | Update CMAKE so that OASIS requires MPI | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1491](https://github.com/NOAA-EMC/WW3/pull/1491) | 9/5 | Merged | remove model/esmf directory | Ming |
+| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1495](https://github.com/NOAA-EMC/WW3/pull/1495) | 9/17 | Merged | Remove gotos in smc_docs | Jessica |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
