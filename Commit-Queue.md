@@ -21,3 +21,4 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1433](https://github.com/NOAA-EMC/WW3/pull/1433) | - |Approved, waiting for UFS testing/queue  |  Consistent character(len=80) :: stdname  | Jessica  | 
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1476](https://github.com/NOAA-EMC/WW3/pull/1476) | - |Approved, waiting for UFS testing/queue  |  Netcdf parallel output extensions and bug repairs  | Jessica |
 | [DusanJovic-NOAA](https://github.com/DusanJovic-NOAA) | [#1482](https://github.com/NOAA-EMC/WW3/pull/1482) | - |Approved, waiting for UFS testing/queue  |  Remove local copy of FindESMF.cmake and rename esmf target to ESMF::ESMF  | Jessica |
+| [DusanJovic-NOAA](https://github.com/DusanJovic-NOAA) | [#1494](https://github.com/NOAA-EMC/WW3/pull/1494) |  | Approved, waiting for UFS testing/queue | Add tracing instrumentation to nuopc driver | Jessica |
