@@ -10,9 +10,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) | 8/19 | Merged |  Sync develop -> dev/ufs-weather-model  | Ming |
-| [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1431](https://github.com/NOAA-EMC/WW3/pull/1431) | 8/19 | Merged with [#1480](https://github.com/NOAA-EMC/WW3/pull/1480) |  Fix 3/2 integer division in W3FLD1  | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1481](https://github.com/NOAA-EMC/WW3/pull/1481) | 8/22 |Merged |  Fix Restart IAU and Ultra-Low Reproducibility Issues  | Jessica |  
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  |
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | In Review| Fix zero boundary and orbital velocity issue in the cap| Saeideh| 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1423](https://github.com/NOAA-EMC/WW3/pull/1423) | - | Approved, waiting for UFS testing/queue  | Use ymd instead of uninitialized date in timeInit for (unused?) optDate in alarmInit   | Jessica  | 
