@@ -2,9 +2,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1465](https://github.com/NOAA-EMC/WW3/pull/1465) | 9/4 | Merged | Shift the OASIS SMC grid one grid cell to the south-west | Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1490](https://github.com/NOAA-EMC/WW3/pull/1490) | 9/4 | Merged | Update CMAKE so that OASIS requires MPI | Ming |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1491](https://github.com/NOAA-EMC/WW3/pull/1491) | 9/5 | Merged | remove model/esmf directory | Ming |
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1495](https://github.com/NOAA-EMC/WW3/pull/1495) | 9/17 | Merged | Remove gotos in smc_docs | Jessica |
 | [sbanihash](https://github.com/sbanihash) | [#1496](https://github.com/NOAA-EMC/WW3/pull/1496) | - | In review | Update grib2 outputs to have complex packing | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1498](https://github.com/NOAA-EMC/WW3/pull/1498) | - | In review | Update include mpif.h to use mpif08 | Ming |
