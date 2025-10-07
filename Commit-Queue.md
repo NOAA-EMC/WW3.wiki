@@ -5,6 +5,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-juan-castillo](https://github.com/ukmo-juan-castillo) | [#1495](https://github.com/NOAA-EMC/WW3/pull/1495) | 9/17 | Merged | Remove gotos in smc_docs | Jessica |
 | [sbanihash](https://github.com/sbanihash) | [#1496](https://github.com/NOAA-EMC/WW3/pull/1496) | 10/1 | Merged | Update grib2 outputs to have complex packing | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1498](https://github.com/NOAA-EMC/WW3/pull/1498) | - | In review | Update include mpif.h to use mpif08 | Ming |
+| [alcoat](https://github.com/alcoat) | [#1503](https://github.com/NOAA-EMC/WW3/pull/1503) | - | In review | Fix missing comma | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1504](https://github.com/NOAA-EMC/WW3/pull/1504) | - | In review | Fix WW3/Global Workflow debug build warnings and postprocess errors | Jessica |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
