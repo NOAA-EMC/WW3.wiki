@@ -2,13 +2,12 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [sbanihash](https://github.com/sbanihash) | [#1496](https://github.com/NOAA-EMC/WW3/pull/1496) | 10/1 | Merged | Update grib2 outputs to have complex packing | Ming |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1504](https://github.com/NOAA-EMC/WW3/pull/1504) | 10/7 | Merged | Fix WW3/Global Workflow debug build warnings and postprocess errors | Jessica |
-| [alcoat](https://github.com/alcoat) | [#1503](https://github.com/NOAA-EMC/WW3/pull/1503) | 10/9 | Merged | Fix missing comma | Ming |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1498](https://github.com/NOAA-EMC/WW3/pull/1498) | Merged | 10/16 | Update include mpif.h to use mpif08 | Ming |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1506](https://github.com/NOAA-EMC/WW3/pull/1506) | Merged  |  10/16 | Fix: resolve compiler remarks in WW3 and operational workflow in Debug build | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1508](https://github.com/NOAA-EMC/WW3/pull/1508) | Merged  |  10/16 | Fix: resolve compiler remarks in WW3 and operational workflow in Debug build | Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1507](https://github.com/NOAA-EMC/WW3/pull/1507) | - | In review | Update regtest ww3_ufs1.1 | Ming |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1498](https://github.com/NOAA-EMC/WW3/pull/1498) | 10/16 | Merged | Update include mpif.h to use mpif08 | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1506](https://github.com/NOAA-EMC/WW3/pull/1506) | 10/16 | Merged | Fix: resolve compiler remarks in WW3 and operational workflow in Debug build | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1508](https://github.com/NOAA-EMC/WW3/pull/1508) | 10/16 | Merged | Resolve compiler remarks in WW3 and operational workflow in Debug mode | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1512](https://github.com/NOAA-EMC/WW3/pull/1512) | 10/20 | Merged | Resolve GNU build issues and clean up EXTERNAL declarations | Jessica |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1507](https://github.com/NOAA-EMC/WW3/pull/1507) | 10/21 | Merged | Update regtest ww3_ufs1.1 | Ming |
+| [alcoat](https://github.com/alcoat) | [#1509](https://github.com/NOAA-EMC/WW3/pull/1509) | - | - | Solve GNU & Intel build and allow to compile with switches S and T | - |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
