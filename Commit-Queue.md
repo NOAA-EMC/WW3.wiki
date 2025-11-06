@@ -2,11 +2,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1512](https://github.com/NOAA-EMC/WW3/pull/1512) | 10/20 | Merged | Resolve GNU build issues and clean up EXTERNAL declarations | Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1507](https://github.com/NOAA-EMC/WW3/pull/1507) | 10/21 | Merged | Update regtest ww3_ufs1.1 | Ming |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1517](https://github.com/NOAA-EMC/WW3/pull/1517) | 10/28 | Merged | Bugfix th2m | Ming |
-| [alcoat](https://github.com/alcoat) | [#1509](https://github.com/NOAA-EMC/WW3/pull/1509) | 11/5 | In Merged | Solve GNU & Intel build and allow to compile with switches S and T | Jessica |
+| [alcoat](https://github.com/alcoat) | [#1509](https://github.com/NOAA-EMC/WW3/pull/1509) | 11/5 | Merged | Solve GNU & Intel build and allow to compile with switches S and T | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1522](https://github.com/NOAA-EMC/WW3/pull/1522) | 11/5 | Merged | Fix Fortran compile flag scope to avoid ifx real-size override warning in WW3 and operational workflow | Jessica |
+| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1524](https://github.com/NOAA-EMC/WW3/pull/1524) | - | In review | Bit for bit reproducible implicit time stepping on unstructured mesh | Ming |
+| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1525](https://github.com/NOAA-EMC/WW3/pull/1525) | - | In review | Bugfix multi | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
