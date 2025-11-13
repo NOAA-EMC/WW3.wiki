@@ -6,6 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1522](https://github.com/NOAA-EMC/WW3/pull/1522) | 11/5 | Merged | Fix Fortran compile flag scope to avoid ifx real-size override warning in WW3 and operational workflow | Jessica |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1525](https://github.com/NOAA-EMC/WW3/pull/1525) | 11/7 | Merged | Bugfix multi | Ming |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1524](https://github.com/NOAA-EMC/WW3/pull/1524) | - | In review | Bit for bit reproducible implicit time stepping on unstructured mesh | Ming |
+| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1528](https://github.com/NOAA-EMC/WW3/pull/1528) | - | In review | Make implicit time stepping scheme on unstructured meshes reproducible | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
