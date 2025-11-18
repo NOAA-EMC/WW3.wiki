@@ -6,6 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1522](https://github.com/NOAA-EMC/WW3/pull/1522) | 11/5 | Merged | Fix Fortran compile flag scope to avoid ifx real-size override warning in WW3 and operational workflow | Jessica |
 | [mickaelaccensi](https://github.com/mickaelaccensi) | [#1525](https://github.com/NOAA-EMC/WW3/pull/1525) | 11/7 | Merged | Bugfix multi | Ming |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1528](https://github.com/NOAA-EMC/WW3/pull/1528) | 11/13 | Merged | Make implicit time stepping scheme on unstructured meshes reproducible | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1521](https://github.com/NOAA-EMC/WW3/pull/1521) | 11/17 | Merged | Replace EXTERNAL declarations with INTERFACE and CONTAINS for safer procedure referencing in WW3 and operational workflow | Jessica |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1524](https://github.com/NOAA-EMC/WW3/pull/1524) | - | In review | Bit for bit reproducible implicit time stepping on unstructured mesh | Ming |
 
 
