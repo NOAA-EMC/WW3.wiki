@@ -2,12 +2,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [alcoat](https://github.com/alcoat) | [#1509](https://github.com/NOAA-EMC/WW3/pull/1509) | 11/5 | Merged | Solve GNU & Intel build and allow to compile with switches S and T | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1522](https://github.com/NOAA-EMC/WW3/pull/1522) | 11/5 | Merged | Fix Fortran compile flag scope to avoid ifx real-size override warning in WW3 and operational workflow | Jessica |
-| [mickaelaccensi](https://github.com/mickaelaccensi) | [#1525](https://github.com/NOAA-EMC/WW3/pull/1525) | 11/7 | Merged | Bugfix multi | Ming |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1528](https://github.com/NOAA-EMC/WW3/pull/1528) | 11/13 | Merged | Make implicit time stepping scheme on unstructured meshes reproducible | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1521](https://github.com/NOAA-EMC/WW3/pull/1521) | 11/17 | Merged | Replace EXTERNAL declarations with INTERFACE and CONTAINS for safer procedure referencing in WW3 and operational workflow | Jessica |
-| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1524](https://github.com/NOAA-EMC/WW3/pull/1524) | - | In review | Bit for bit reproducible implicit time stepping on unstructured mesh | Ming |
+| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1524](https://github.com/NOAA-EMC/WW3/pull/1524) | 11/19 | Merged | Bit for bit reproducible implicit time stepping on unstructured mesh | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1531](https://github.com/NOAA-EMC/WW3/pull/1531) | - | In review | Fix SCOTCH and MPI_COMM_RANK explicit-interface warnings for debug build | Jessica |
 
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
