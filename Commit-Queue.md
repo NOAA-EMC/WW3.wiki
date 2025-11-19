@@ -12,7 +12,6 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1476](https://github.com/NOAA-EMC/WW3/pull/1476) | 10/1 | Merged  |  Netcdf parallel output extensions and bug repairs  | Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1510](https://github.com/NOAA-EMC/WW3/pull/1510) | 10/27 | Merged  | Update dev/ufs-weather-model to fix warnings and add develop (including [#1423](https://github.com/NOAA-EMC/WW3/pull/1423) and [#1433](https://github.com/NOAA-EMC/WW3/pull/1433)) | Ming |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1423](https://github.com/NOAA-EMC/WW3/pull/1423) | 10/27 | Merged with [#1510](https://github.com/NOAA-EMC/WW3/pull/1510) | Use ymd instead of uninitialized date in timeInit for (unused?) optDate in alarmInit   | Jessica  | 
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1433](https://github.com/NOAA-EMC/WW3/pull/1433) | 10/27 |Merged with [#1510](https://github.com/NOAA-EMC/WW3/pull/1510) |  Consistent character(len=80) :: stdname  | Jessica  | 
