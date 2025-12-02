@@ -2,12 +2,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1528](https://github.com/NOAA-EMC/WW3/pull/1528) | 11/13 | Merged | Make implicit time stepping scheme on unstructured meshes reproducible | Ming |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1521](https://github.com/NOAA-EMC/WW3/pull/1521) | 11/17 | Merged | Replace EXTERNAL declarations with INTERFACE and CONTAINS for safer procedure referencing in WW3 and operational workflow | Jessica |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1524](https://github.com/NOAA-EMC/WW3/pull/1524) | 11/19 | Merged | Bit for bit reproducible implicit time stepping on unstructured mesh | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1531](https://github.com/NOAA-EMC/WW3/pull/1531) | 11/21 | Merged | Fix SCOTCH and MPI_COMM_RANK explicit-interface warnings for debug build | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1536](https://github.com/NOAA-EMC/WW3/pull/1536) | 11/26 | Merged | Add explicit interfaces for BACIO and g2 routines to remove Intel #8889 warnings | Jessica |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1538](https://github.com/NOAA-EMC/WW3/pull/1538) | - | In review | Bcs imp b4 b | Ming |
+| [ukmo-daisybrown](https://github.com/ukmo-daisybrown) | [#1542](https://github.com/NOAA-EMC/WW3/pull/1542) | - | In review | Initiatlise XFT variable outside of ST2 switch | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
