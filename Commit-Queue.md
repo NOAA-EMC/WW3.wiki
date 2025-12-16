@@ -5,6 +5,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [ukmo-daisybrown](https://github.com/ukmo-daisybrown) | [#1542](https://github.com/NOAA-EMC/WW3/pull/1542) | 12/4 | Merged | Initiatlise XFT variable outside of ST2 switch | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1546](https://github.com/NOAA-EMC/WW3/pull/1546) | 12/5 | Merged | Fix non-B4B issue in ww3_tp2.1 by using separate output filenames for dual postprocessing steps | Jessica |
 | [AliS-Noaa](https://github.com/AliS-Noaa) | [#1463](https://github.com/NOAA-EMC/WW3/pull/1463) | 12/10 | Merged | Revising file access in ww3_outp for writing point spectra for cray compiler | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1548](https://github.com/NOAA-EMC/WW3/pull/1548) | 12/16 | Merged | Partial fix WW3 and operational workflows compiler remarks in debug build | Jessica |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1538](https://github.com/NOAA-EMC/WW3/pull/1538) | - | In review | Bcs imp b4 b | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
