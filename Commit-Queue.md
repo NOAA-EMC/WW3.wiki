@@ -5,6 +5,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1556](https://github.com/NOAA-EMC/WW3/pull/1556) | 1/12 | Merged | Partially address compiler remarks in WW3 and operational workflow when using debug build | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1557](https://github.com/NOAA-EMC/WW3/pull/1557) | 1/23 | Merged | Partially remove compiler remarks in WW3 and operational workflow when using debug build | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1558](https://github.com/NOAA-EMC/WW3/pull/1558) | 1/26 | Merged | Partially remove compiler remarks in WW3 and operational workflow when using debug build | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1561](https://github.com/NOAA-EMC/WW3/pull/1561) | 2/2 | Merged | Remove compiler remarks in WW3 and operational workflow when using debug build | Jessica |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1538](https://github.com/NOAA-EMC/WW3/pull/1538) | - | Waiting for updates from PR author | Bcs imp b4 b | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
