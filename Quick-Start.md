@@ -6,6 +6,8 @@ These are the essential things you need to know to get started with WW3:
 
 Given you know what WW3 and GitHub, this is a quick-start guide for developers to forking, cloning and building WW3.
 
+For reference, training information from a summer school from IFREMER can be found at https://gitlab.ifremer.fr/wave/Training/-/wikis/WW3-2025 
+
 Note that the WW3 package has **two parts** that need to be combined if you want to run the regression tests: the GitHub repo itself and a binary data file bundle that needs to be obtained from our ftp site. To do that follow the steps below.
 
 ### Step 1 _Create a GitHub Account_ 
