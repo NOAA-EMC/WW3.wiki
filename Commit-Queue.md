@@ -2,9 +2,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1556](https://github.com/NOAA-EMC/WW3/pull/1556) | 1/12 | Merged | Partially address compiler remarks in WW3 and operational workflow when using debug build | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1557](https://github.com/NOAA-EMC/WW3/pull/1557) | 1/23 | Merged | Partially remove compiler remarks in WW3 and operational workflow when using debug build | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1558](https://github.com/NOAA-EMC/WW3/pull/1558) | 1/26 | Merged | Partially remove compiler remarks in WW3 and operational workflow when using debug build | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1561](https://github.com/NOAA-EMC/WW3/pull/1561) | 2/2 | Merged | Remove compiler remarks in WW3 and operational workflow when using debug build | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1562](https://github.com/NOAA-EMC/WW3/pull/1562) | - | In review | Address compiler remarks in WW3 and operational workflow when using debug build | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1564](https://github.com/NOAA-EMC/WW3/pull/1564) | - | In review | Fix compiler remarks in WW3 and operational workflow when using debug build | Jessica |
