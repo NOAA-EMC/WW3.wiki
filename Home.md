@@ -25,14 +25,14 @@ Previous Release Tags
 
 Trusted Institutional Forks of WW3 Repositories 
 * Authoritative repository: [NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)
-  + Code Managers: Jessica Meixner and Saeideh Banihashemi 
+  + Code Managers: Ming Chen, Jessica Meixner and Saeideh Banihashemi 
 * Trusted institutional repositories:
   + [Ifremer (UMR-LOPS)](https://github.com/umr-lops/WW3)
     - Code Manager: Mickael Accensi
   + [ERDC/USACE](https://github.com/erdc/WW3)
     - Code Manager: Tyler Hesser and Mary Bryant
   + [UK MetOffice](https://github.com/ukmo-waves/WW3)
-    - Code Manager: Chris Bunney
+    - Code Manager: Kit Stokes
   + [E3SM](https://github.com/E3SM-Project/WW3)
     - Code Manager: Steven Brus 
 
