@@ -1,4 +1,4 @@
-## Quick Start for Developers
+## Quick Start  
 
 These are the essential things you need to know to get started with WW3:
 * [[What is WW3|About WW3]]
