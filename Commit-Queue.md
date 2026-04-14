@@ -3,6 +3,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1538](https://github.com/NOAA-EMC/WW3/pull/1538) | 3/26 | merged | Bcs imp b4 b | Ming |
+| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1588](https://github.com/NOAA-EMC/WW3/pull/1588) | - | in review | Changes to the scaling of lateral boundary conditions - removes unnecessary computation and allows B4B restarts for cases with BCS and time varying water level
+ | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
