@@ -2,7 +2,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1588](https://github.com/NOAA-EMC/WW3/pull/1588) | 4/16 | merged | Changes to the scaling of lateral boundary conditions | Ming |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1589](https://github.com/NOAA-EMC/WW3/pull/1589) | 4/23 | merged | Add deep tp2.17 | Ming |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1591](https://github.com/NOAA-EMC/WW3/pull/1591) | 4/24 | merged | Fix failure of restart reproducability in cases with variable water level and deep bathymetry | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1594](https://github.com/NOAA-EMC/WW3/pull/1594) | 5/6 | merged | Add a unique NDSTABSPC for each point for ww3_outp ITYPE=1, OTYPE=3 | Ming |
