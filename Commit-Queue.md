@@ -4,6 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1594](https://github.com/NOAA-EMC/WW3/pull/1594) | 5/6 | merged | Add a unique NDSTABSPC for each point for ww3_outp ITYPE=1, OTYPE=3 | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1599](https://github.com/NOAA-EMC/WW3/pull/1599) | 5/19 | merged | revert grib2 back to jpeg | Ming |
+| [ukmo-rwdavies](https://github.com/ukmo-rwdavies) | [#1602](https://github.com/NOAA-EMC/WW3/pull/1602) | - | In review | Bugfix for spurious wave energy along coastlines of nested SMC grid models | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
