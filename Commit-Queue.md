@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1594](https://github.com/NOAA-EMC/WW3/pull/1594) | 5/6 | merged | Add a unique NDSTABSPC for each point for ww3_outp ITYPE=1, OTYPE=3 | Ming |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1599](https://github.com/NOAA-EMC/WW3/pull/1599) | 5/19 | merged | revert grib2 back to jpeg | Ming |
-| [ukmo-rwdavies](https://github.com/ukmo-rwdavies) | [#1602](https://github.com/NOAA-EMC/WW3/pull/1602) | - | In review | Bugfix for spurious wave energy along coastlines of nested SMC grid models | Ming |
+| [ukmo-rwdavies](https://github.com/ukmo-rwdavies) | [#1602](https://github.com/NOAA-EMC/WW3/pull/1602) | 6/15 | merged | Bugfix for spurious wave energy along coastlines of nested SMC grid models | Ming |
 | [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1603](https://github.com/NOAA-EMC/WW3/pull/1603) | - | In review | Fixes issue #1585 by removing extra comma on line 1355 of w3iogrmd.F90 | Ming |
 | [stefanzieger](https://github.com/stefanzieger) | [#1605](https://github.com/NOAA-EMC/WW3/pull/1605) | - | In review | ST6 Charnock and memory leak | Ming |
 
