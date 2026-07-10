@@ -6,6 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1603](https://github.com/NOAA-EMC/WW3/pull/1603) | 6/17 | Merged | Fixes issue #1585 by removing extra comma on line 1355 of w3iogrmd.F90 | Ming |
 | [stefanzieger](https://github.com/stefanzieger) | [#1605](https://github.com/NOAA-EMC/WW3/pull/1605) | - | In review | ST6 Charnock and memory leak | Ming |
 | [leahcicon](https://github.com/leahcicon) | [#1608](https://github.com/NOAA-EMC/WW3/pull/1608) | - | In review | Fix convergence stall in IMPTOTAL solver with REF1 and JGS_TERMINATE_DIFFERENCE on unstructured grids | Ming |
+| [ukmo-daisybrown](https://github.com/ukmo-daisybrown) | [#1610](https://github.com/NOAA-EMC/WW3/pull/1610) | - | In review | Double precision option for regridded SMC coordinate output in ounfs | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
