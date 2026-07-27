@@ -2,10 +2,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [ukmo-rwdavies](https://github.com/ukmo-rwdavies) | [#1602](https://github.com/NOAA-EMC/WW3/pull/1602) | 6/15 | merged | Bugfix for spurious wave energy along coastlines of nested SMC grid models | Ming |
-| [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1603](https://github.com/NOAA-EMC/WW3/pull/1603) | 6/17 | Merged | Fixes issue #1585 by removing extra comma on line 1355 of w3iogrmd.F90 | Ming |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1612](https://github.com/NOAA-EMC/WW3/pull/1612) | 7/24 | Merged | Changed switches related to numerics in regtest ww3_tp2.17 to reflect desired switches in switch_NCEP_rwps | Ming |
-| [stefanzieger](https://github.com/stefanzieger) | [#1605](https://github.com/NOAA-EMC/WW3/pull/1605) | - | In review | ST6 Charnock and memory leak | Ming |
+| [stefanzieger](https://github.com/stefanzieger) | [#1605](https://github.com/NOAA-EMC/WW3/pull/1605) | 7/27 | Merged | ST6 Charnock and memory leak | Ming |
 | [leahcicon](https://github.com/leahcicon) | [#1608](https://github.com/NOAA-EMC/WW3/pull/1608) | - | In review | Fix convergence stall in IMPTOTAL solver with REF1 and JGS_TERMINATE_DIFFERENCE on unstructured grids | Ming |
 | [ukmo-daisybrown](https://github.com/ukmo-daisybrown) | [#1610](https://github.com/NOAA-EMC/WW3/pull/1610) | - | In review | Double precision option for regridded SMC coordinate output in ounfs | Ming |
 
