@@ -12,9 +12,8 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1595](https://github.com/NOAA-EMC/WW3/pull/1595) | 5/14 | merged | [v17] Add a unique NDSTABSPC for each point for ww3_outp ITYPE=1, OTYPE=3 | Ming/Jessica |
-| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1598](https://github.com/NOAA-EMC/WW3/pull/1598) | 5/14 | merged | [v17] update grib2 packing back to jpeg | Ming/Saeideh/Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1604](https://github.com/NOAA-EMC/WW3/pull/1604) | 6/10 | merged | HAFSv2.2: remove overwriting of time0/N for inp file | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1618](https://github.com/NOAA-EMC/WW3/pull/1618) | - | approved | Sync WW3 develop to dev/ufs-weather-model | Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  |
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | Waiting for feedback from PR author| Fix zero boundary and orbital velocity issue in the cap| Saeideh|
 
