@@ -4,9 +4,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [kestonsmith-noaa](https://github.com/kestonsmith-noaa) | [#1612](https://github.com/NOAA-EMC/WW3/pull/1612) | 7/24 | Merged | Changed switches related to numerics in regtest ww3_tp2.17 to reflect desired switches in switch_NCEP_rwps | Ming |
 | [stefanzieger](https://github.com/stefanzieger) | [#1605](https://github.com/NOAA-EMC/WW3/pull/1605) | 7/27 | Merged | ST6 Charnock and memory leak | Ming |
+| [ukmo-daisybrown](https://github.com/ukmo-daisybrown) | [#1610](https://github.com/NOAA-EMC/WW3/pull/1610) | 8/18 | Merged | Double precision option for regridded SMC coordinate output in ounfs | Ming |
 | [leahcicon](https://github.com/leahcicon) | [#1616](https://github.com/NOAA-EMC/WW3/pull/1616) | - | In review | Fix convergence stall in IMPTOTAL solver with JGS_TERMINATE_DIFFERENCE=T | Ming |
-| [ukmo-daisybrown](https://github.com/ukmo-daisybrown) | [#1610](https://github.com/NOAA-EMC/WW3/pull/1610) | - | In review | Double precision option for regridded SMC coordinate output in ounfs | Ming |
-
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
