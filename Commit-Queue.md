@@ -6,6 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1619](https://github.com/NOAA-EMC/WW3/pull/1619) | 8/28 | Merged | Fixed prexisting nml files of ww3_ufs1.1 test case to match existing inp file output | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1624](https://github.com/NOAA-EMC/WW3/pull/1624) | 9/4 | Merged | Fix additional compiler warnings and remarks | Jessica |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Ming |
+| [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1629](https://github.com/NOAA-EMC/WW3/pull/1629) | - | In review | Adding additional functionality namelists to ww3_outp | Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
