@@ -2,11 +2,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1624](https://github.com/NOAA-EMC/WW3/pull/1624) | 9/4 | Merged | Fix additional compiler warnings and remarks | Jessica |
-| [ukmo-kitstokes](https://github.com/ukmo-kitstokes) | [#1613](https://github.com/NOAA-EMC/WW3/pull/1613) | 9/10 | Merged | Bf: increase PEP valid_max | Ming |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1631](https://github.com/NOAA-EMC/WW3/pull/1631) | 9/11 | Merged | Fix GitHub CI workflow and Spack environment issues | Jessica |
+| [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1629](https://github.com/NOAA-EMC/WW3/pull/1629) | 10/1 | Merged | Adding additional functionality namelists to ww3_outp | Ming |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Saeideh/Ming |
-| [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1629](https://github.com/NOAA-EMC/WW3/pull/1629) | - | In review | Adding additional functionality namelists to ww3_outp | Ming |
+
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
  
