@@ -2,8 +2,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1629](https://github.com/NOAA-EMC/WW3/pull/1629) | 10/1 | Merged | Adding additional functionality namelists to ww3_outp | Ming |
-| [EJRainville-NOAA](https://github.com/EJRainville-NOAA) | [#1635](https://github.com/NOAA-EMC/WW3/pull/1635) | 10/5 | Merged | refactor(ndsn) in namelist module files: convert unit allocations from static to dynamic | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1639](https://github.com/NOAA-EMC/WW3/pull/1639) | 10/22 | merged | Fix incorrect propagation time step in PDLIB block-explicit solver- #1639 | Jessica |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Saeideh/Ming |
 
 
