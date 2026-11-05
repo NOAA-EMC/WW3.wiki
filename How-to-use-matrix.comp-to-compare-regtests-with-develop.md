@@ -44,10 +44,8 @@ mww3_test_03/./work_PR3_UNO_MPI_d2                     (16 files differ)
 mww3_test_03/./work_PR2_UQ_MPI_d2                     (15 files differ)
 mww3_test_03/./work_PR3_UQ_MPI_e                     (1 files differ)
 mww3_test_03/./work_PR3_UQ_MPI_d2                     (13 files differ)
-mww3_test_09/./work_MPI_ASCII                     (0 files differ)
 ww3_tp2.10/./work_MPI_OMPH                     (7 files differ)
 ww3_tp2.16/./work_MPI_OMPH                     (4 files differ)
-ww3_tp2.6/./work_ST4_ASCII                     (0 files differ)
 ww3_ufs1.3/./work_a                     (3 files differ)
 </pre>
 
