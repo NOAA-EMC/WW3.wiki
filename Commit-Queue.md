@@ -9,7 +9,7 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
  
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [gspetro-NOAA](https://github.com/gspetro-NOAA) | [#1614](https://github.com/NOAA-EMC/WW3/pull/1641) | 11/5 | merged | Upgrade UFS WM to spack-stack v2.1.x | Ming |
+| [gspetro-NOAA](https://github.com/gspetro-NOAA) | [#1614](https://github.com/NOAA-EMC/WW3/pull/1614) | 11/5 | merged | Upgrade UFS WM to spack-stack v2.1.x | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1642](https://github.com/NOAA-EMC/WW3/pull/1642) | - | approved, waiting for UFSWM | Sync WW3 develop to dev/ufs-weather-model 20261026 | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1652](https://github.com/NOAA-EMC/WW3/pull/1652) | - | - | [v17] Fix GitHub CI workflow failures | Jessica |
 | [NickSzapiro-NOAA](https://github.com/NickSzapiro-NOAA) | [#1211](https://github.com/NOAA-EMC/WW3/pull/1211) | - | Waiting for other PRs | meshcap pdlib IC4 | -  |
