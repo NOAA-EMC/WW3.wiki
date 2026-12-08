@@ -3,6 +3,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1651](https://github.com/NOAA-EMC/WW3/pull/1651) | 11/4 | merged | Fix compiler warnings in debug builds | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1659](https://github.com/NOAA-EMC/WW3/pull/1659) | - | In review | Fix WMIOPO segfault by using local pointers for unified point output | Jessica |
+| [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1663](https://github.com/NOAA-EMC/WW3/pull/1663) | - | In review | W3SLN1: avoid division by zero for USTAR = 0 in the filter frequency | Ming |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Saeideh/Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
