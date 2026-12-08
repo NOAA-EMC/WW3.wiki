@@ -7,6 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1661](https://github.com/NOAA-EMC/WW3/pull/1661) | - | In review | Fix uninitialized ST4 cutoff frequency in ww3_ounp | Jessica |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1663](https://github.com/NOAA-EMC/WW3/pull/1663) | - | In review | W3SLN1: avoid division by zero for USTAR = 0 in the filter frequency | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1665](https://github.com/NOAA-EMC/WW3/pull/1665) | - | In review | W3SIN2: edge values of the beta table outside its range | Ming |
+| [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1667](https://github.com/NOAA-EMC/WW3/pull/1667) | - | In review | ST2 fix; using FPIMIN (= 0.009) instead of hardwired value of 0.008 | Ming |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Saeideh/Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
