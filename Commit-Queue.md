@@ -3,12 +3,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1651](https://github.com/NOAA-EMC/WW3/pull/1651) | 11/4 | merged | Fix compiler warnings in debug builds | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1659](https://github.com/NOAA-EMC/WW3/pull/1659) | - | In review | Fix WMIOPO segfault by using local pointers for unified point output | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1661](https://github.com/NOAA-EMC/WW3/pull/1661) | 12/10 | Merged | Fix uninitialized ST4 cutoff frequency in ww3_ounp | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1659](https://github.com/NOAA-EMC/WW3/pull/1659) | - | In review | Fix WMIOPO segfault by using local pointers for unified point output | Jessica |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1663](https://github.com/NOAA-EMC/WW3/pull/1663) | - | In review | W3SLN1: avoid division by zero for USTAR = 0 in the filter frequency | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1665](https://github.com/NOAA-EMC/WW3/pull/1665) | - | In review | W3SIN2: edge values of the beta table outside its range | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1667](https://github.com/NOAA-EMC/WW3/pull/1667) | - | In review | ST2 fix; using FPIMIN (= 0.009) instead of hardwired value of 0.008 | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1669](https://github.com/NOAA-EMC/WW3/pull/1669) | - | In review | W3SDS2: lower limit 1 for the frequency index IKHW of the mixing scale | Ming |
+| [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1671](https://github.com/NOAA-EMC/WW3/pull/1671) | - | In review | Fix inconsistencies of constants in Xnl library | Ming |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Saeideh/Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
