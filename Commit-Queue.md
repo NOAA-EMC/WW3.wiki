@@ -2,10 +2,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1651](https://github.com/NOAA-EMC/WW3/pull/1651) | 11/4 | merged | Fix compiler warnings in debug builds | Jessica |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1651](https://github.com/NOAA-EMC/WW3/pull/1651) | 11/4 | Merged | Fix compiler warnings in debug builds | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1661](https://github.com/NOAA-EMC/WW3/pull/1661) | 12/10 | Merged | Fix uninitialized ST4 cutoff frequency in ww3_ounp | Jessica |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1673](https://github.com/NOAA-EMC/WW3/pull/1673) | 12/10 | Merged | Have workflow pinned to ubuntu 24.04 | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1659](https://github.com/NOAA-EMC/WW3/pull/1659) | 12/11 | Merged | Fix WMIOPO segfault by using local pointers for unified point output | Jessica |
+| [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1676](https://github.com/NOAA-EMC/WW3/pull/1676) | 12/11 | Merged | Update PR template to add transparency on Generative AI | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1663](https://github.com/NOAA-EMC/WW3/pull/1663) | - | In review | W3SLN1: avoid division by zero for USTAR = 0 in the filter frequency | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1665](https://github.com/NOAA-EMC/WW3/pull/1665) | - | In review | W3SIN2: edge values of the beta table outside its range | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1667](https://github.com/NOAA-EMC/WW3/pull/1667) | - | In review | ST2 fix; using FPIMIN (= 0.009) instead of hardwired value of 0.008 | Ming |
