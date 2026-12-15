@@ -7,13 +7,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1673](https://github.com/NOAA-EMC/WW3/pull/1673) | 12/10 | Merged | Have workflow pinned to ubuntu 24.04 | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1659](https://github.com/NOAA-EMC/WW3/pull/1659) | 12/11 | Merged | Fix WMIOPO segfault by using local pointers for unified point output | Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1676](https://github.com/NOAA-EMC/WW3/pull/1676) | 12/11 | Merged | Update PR template to add transparency on Generative AI | Ming |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1677](https://github.com/NOAA-EMC/WW3/pull/1677) | 12/14 | Merged | Update WW3 to Spack-Stack 2.1.1 | Jessica |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1663](https://github.com/NOAA-EMC/WW3/pull/1663) | - | In review | W3SLN1: avoid division by zero for USTAR = 0 in the filter frequency | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1665](https://github.com/NOAA-EMC/WW3/pull/1665) | - | In review | W3SIN2: edge values of the beta table outside its range | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1667](https://github.com/NOAA-EMC/WW3/pull/1667) | - | In review | ST2 fix; using FPIMIN (= 0.009) instead of hardwired value of 0.008 | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1669](https://github.com/NOAA-EMC/WW3/pull/1669) | - | In review | W3SDS2: lower limit 1 for the frequency index IKHW of the mixing scale | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1671](https://github.com/NOAA-EMC/WW3/pull/1671) | - | In review | Fix inconsistencies of constants in Xnl library | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1680](https://github.com/NOAA-EMC/WW3/pull/1680) | - | In review | Merge dev/ufs-weather-model into develop | Jessica |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1677](https://github.com/NOAA-EMC/WW3/pull/1677) | - | In review | Update WW3 to Spack-Stack 2.1.1 | Jessica |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Saeideh/Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
