@@ -25,5 +25,9 @@ The following is the commit queue for the branch dev/ufs-weather-model which fol
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1652](https://github.com/NOAA-EMC/WW3/pull/1652) | 11/19 | merged | [v17] Fix GitHub CI workflow failures | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1640](https://github.com/NOAA-EMC/WW3/pull/1640) | 11/19 | merged | [v17] Fix incorrect propagation time step to solve the GFSv17 slowdown issue | Jessica |
 | [JessicaMeixner-NOAA](https://github.com/JessicaMeixner-NOAA) | [#1656](https://github.com/NOAA-EMC/WW3/pull/1656) | 11/19 | merged | (production/gfsv17) Add Nimbus changes to CMake file | Ming/Jessica |
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#1646](https://github.com/NOAA-EMC/WW3/pull/1646) | 12/4 | merged | PR1: Speed up source terms on PDLIB unstructured meshes | Ming |
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#1647](https://github.com/NOAA-EMC/WW3/pull/1647) | 12/7 | merged | PR3: Speed up gridded-output gather and netCDF restart write | Ming |
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#1648](https://github.com/NOAA-EMC/WW3/pull/1648) | 12/7 | merged | PR2: Speed up PDLIB explicit propagation; optional domain reorder | Ming |
+| [DeniseWorthen](https://github.com/DeniseWorthen) | [#1649](https://github.com/NOAA-EMC/WW3/pull/1649) | 12/7 | merged | PR4: Add optional local fill of coupled import fields (import_local) | Ming |
 | [danishyo](https://github.com/danishyo) | [#1402](https://github.com/NOAA-EMC/WW3/pull/1402)| - | Waiting for feedback from PR author| Fix zero boundary and orbital velocity issue in the cap| Saeideh|
 
