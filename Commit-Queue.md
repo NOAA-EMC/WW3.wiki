@@ -2,7 +2,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR Author | Pull request number | Estimated Commit Date | Status |	Description/Comments | Main EMC Code Manager for PR | 
 | :------------- |  :------------- |  :------------- | :------------- | :------------- | :------------- |
-| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1651](https://github.com/NOAA-EMC/WW3/pull/1651) | 11/4 | Merged | Fix compiler warnings in debug builds | Jessica |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1661](https://github.com/NOAA-EMC/WW3/pull/1661) | 12/10 | Merged | Fix uninitialized ST4 cutoff frequency in ww3_ounp | Jessica |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1673](https://github.com/NOAA-EMC/WW3/pull/1673) | 12/10 | Merged | Have workflow pinned to ubuntu 24.04 | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1659](https://github.com/NOAA-EMC/WW3/pull/1659) | 12/11 | Merged | Fix WMIOPO segfault by using local pointers for unified point output | Jessica |
