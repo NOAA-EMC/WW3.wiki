@@ -14,6 +14,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1669](https://github.com/NOAA-EMC/WW3/pull/1669) | - | In review | W3SDS2: lower limit 1 for the frequency index IKHW of the mixing scale | Ming |
 | [HendrikTolman-NOAA](https://github.com/HendrikTolman-NOAA) | [#1671](https://github.com/NOAA-EMC/WW3/pull/1671) | - | In review | Fix inconsistencies of constants in Xnl library | Ming |
 | [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1688](https://github.com/NOAA-EMC/WW3/pull/1680) | - | In review | Fix OpenMP race condition in W3SWL6 causing intermittent ST6 regression test failures | Saeideh |
+| [mingchen-NOAA](https://github.com/mingchen-NOAA) | [#1690](https://github.com/NOAA-EMC/WW3/pull/1690) | - | In review | Remove unused matrix_ncep regression test script | Saeideh |
 | [jcwarner-usgs](https://github.com/jcwarner-usgs) | [#1622](https://github.com/NOAA-EMC/WW3/pull/1622) | - | In review | added new vars, add vars to OARST, encode W3_CURSP for wavenumber dep | Saeideh/Ming |
 
 The following is the commit queue for the branch dev/ufs-weather-model which follows the ufs-weather-model's [commit queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue): 
